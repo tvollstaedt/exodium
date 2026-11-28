@@ -41,7 +41,9 @@ pub fn create_tables(conn: &Connection) -> DbResult<()> {
             manual_path           TEXT,
             last_played           TEXT,
             rating_votes          INTEGER,
-            music_file            TEXT
+            music_file            TEXT,
+            moby_score            REAL,
+            moby_id               INTEGER
         );
 
         CREATE TABLE IF NOT EXISTS playlists (

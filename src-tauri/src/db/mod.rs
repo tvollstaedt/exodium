@@ -21,7 +21,7 @@ pub type DbResult<T> = Result<T, DbError>;
 /// Version of the bundled catalog. Raise BEFORE `pnpm run gen-db` (the
 /// artefact stamps itself); an installed DB behind it is refreshed at
 /// startup by `refresh_catalog`, user state preserved. History in git.
-pub const CATALOG_VERSION: i64 = 17;
+pub const CATALOG_VERSION: i64 = 18;
 
 /// Open (or create) the Exodium database at the given path.
 pub fn open(path: &Path) -> DbResult<Connection> {
@@ -342,6 +342,13 @@ fn migrate(conn: &Connection) -> DbResult<()> {
     // the bundled catalog, which refresh_catalog copies column-wise.
     if !game_cols.iter().any(|c| c == "music_file") {
         conn.execute_batch("ALTER TABLE games ADD COLUMN music_file TEXT")?;
+    }
+    // MobyGames' score and game id (§27); catalogue columns like the above.
+    if !game_cols.iter().any(|c| c == "moby_score") {
+        conn.execute_batch("ALTER TABLE games ADD COLUMN moby_score REAL")?;
+    }
+    if !game_cols.iter().any(|c| c == "moby_id") {
+        conn.execute_batch("ALTER TABLE games ADD COLUMN moby_id INTEGER")?;
     }
 
     // Playlist support (curated eXo playlists + user playlists). The tables

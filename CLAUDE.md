@@ -2335,6 +2335,24 @@ Change PIN has three fields and waits for Enter. The kids
 screen shows the latest-played group first (any variant's `last_played`), the
 never played in playlist order, and reloads on `game-exited`.
 
+### 27. Two ratings: LaunchBox and MobyGames
+
+`rating`/`rating_votes` are LaunchBox's community stars from eXo's XML;
+"Top rated (LaunchBox)" sorts by them. They are thin - about 3,300 rated
+rows, 7 with 50 or more votes - so `moby_score`/`moby_id` add MobyGames'
+Moby Score (critic and player reviews, 0-10) for 1,690 games as a second
+sort, "Top rated (MobyGames)" (`moby`), unscored games last.
+
+The scores ship as `metadata/mobygames.csv`, keyed by collection FAMILY and
+shortcode (§1), so every language variant of a game shares its score.
+`generate_db` writes them into the catalogue and `refresh_catalog` carries
+them like any other catalogue column. MobyGames permits non-commercial use
+with credit, so the credit is not optional: Settings > About names the
+source, and the detail panel links each score to
+`https://www.mobygames.com/game/<moby_id>/`. The file's header says how it
+was collected; a refresh is a new file, a `CATALOG_VERSION` bump and
+`gen-db`. A row whose shortcode no longer exists is reported by `gen-db`.
+
 ## Conventions
 
 - **Every Tauri command that touches the DB, filesystem, or network MUST be

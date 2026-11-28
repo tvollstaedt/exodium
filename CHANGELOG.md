@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Browse: "Top rated (MobyGames)" sorts by MobyGames' Moby Score, next to
+  the LaunchBox community rating (now "Top rated (LaunchBox)"). 1,690 games
+  carry a score; the list view has a Moby column, and a game's details show
+  its score with a link to its MobyGames page. Settings > About names both
+  sources.
+
 ## 0.16.1 - 2026-11-11
 
 ### Fixed

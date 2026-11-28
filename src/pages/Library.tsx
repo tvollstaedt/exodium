@@ -43,7 +43,7 @@ import { Button } from "../components/Button";
 import { Select } from "../components/Select";
 import { showToast } from "../stores/toasts";
 import { openGameRequest, setOpenGameRequest, musicUnsupported, refreshMusicIndex } from "../stores/music";
-import { matchesLibraryQuery, jumpBarDisplayLabel, jumpBarIsWide } from "../util";
+import { matchesLibraryQuery, jumpBarDisplayLabel, jumpBarIsWide, mobySectionKey } from "../util";
 import { createLibraryPoll } from "../libraryPoll";
 import { ReadingRoom } from "../components/ReadingRoom";
 import { ViewToggle } from "../components/ViewToggle";
@@ -76,20 +76,22 @@ const sortOptions = [
   { value: "title_desc", label: "Title Z\u2013A" },
   { value: "year_desc", label: "Newest first" },
   { value: "year_asc", label: "Oldest first" },
-  { value: "rating", label: "Top rated" },
+  { value: "rating", label: "Top rated (LaunchBox)" },
+  { value: "moby", label: "Top rated (MobyGames)" },
   { value: "genre", label: "Genre A\u2013Z" },
 ];
 
 /** List-view columns (#21). `asc`/`desc` are order_clause arms; a column
  *  without `desc` sorts one way only (rating's bucket order is descending by
  *  design, genre mirrors the grid's sort select). Status is display-only. */
-const listColumns: { label: string; cls: string; asc?: string; desc?: string }[] = [
+const listColumns: { label: string; cls: string; asc?: string; desc?: string; title?: string }[] = [
   { label: "Title", cls: "row-title", asc: "title", desc: "title_desc" },
   { label: "Year", cls: "row-year", asc: "year_asc", desc: "year_desc" },
   { label: "Genre", cls: "row-genre", asc: "genre" },
   { label: "Developer", cls: "row-dev", asc: "developer", desc: "developer_desc" },
   { label: "Publisher", cls: "row-pub", asc: "publisher", desc: "publisher_desc" },
-  { label: "Rating", cls: "row-rating", asc: "rating" },
+  { label: "Rating", cls: "row-rating", asc: "rating", title: "LaunchBox community rating" },
+  { label: "Moby", cls: "row-moby", asc: "moby", title: "MobyGames score" },
   { label: "Size", cls: "row-size", asc: "size", desc: "size_desc" },
   { label: "Status", cls: "row-status" },
 ];
@@ -206,6 +208,8 @@ export function Library(props: { onUseForKids: (playlistId: number) => void }) {
         const n = Math.round(game.rating);
         return "★".repeat(Math.max(0, n)) + "☆".repeat(Math.max(0, 5 - n));
       }
+      case "moby":
+        return mobySectionKey(game.moby_score);
       case "genre": {
         // Parent of the FIRST genre entry ("Sports / Baseball" -> Sports),
         // same as get_section_keys server-side.
@@ -692,8 +696,8 @@ export function Library(props: { onUseForKids: (playlistId: number) => void }) {
   };
 
   const columnIndicator = (col: typeof listColumns[number]) => {
-    // "rating" is a descending bucket sort by design - show it as such.
-    if (sortBy() === col.asc) { return col.asc === "rating" ? " ▼" : " ▲"; }
+    // The rating sorts are descending by design - show them as such.
+    if (sortBy() === col.asc) { return col.asc === "rating" || col.asc === "moby" ? " ▼" : " ▲"; }
     if (col.desc && sortBy() === col.desc) { return " ▼"; }
     return "";
   };
@@ -1033,6 +1037,7 @@ export function Library(props: { onUseForKids: (playlistId: number) => void }) {
                   <button
                     class={`list-col ${col.cls}${col.asc ? " sortable" : ""}`}
                     disabled={!col.asc}
+                    title={col.title}
                     onClick={() => sortByColumn(col)}
                   >
                     {col.label}{columnIndicator(col)}

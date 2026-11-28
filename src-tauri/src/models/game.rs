@@ -15,6 +15,9 @@ pub struct Game {
     pub play_mode: Option<String>,
     pub rating: Option<f64>,
     pub rating_votes: Option<i64>,
+    /// MobyGames' Moby Score (0-10) and game id, from `metadata/mobygames.csv` (§27).
+    pub moby_score: Option<f64>,
+    pub moby_id: Option<i64>,
     pub description: Option<String>,
     pub notes: Option<String>,
     pub source: Option<String>,
