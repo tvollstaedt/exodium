@@ -183,6 +183,9 @@ fn xml_game_to_game(x: XmlGame, shortcode_segment: &str) -> Game {
             .as_deref()
             .and_then(|s| s.parse::<i64>().ok())
             .filter(|&v| v > 0),
+        // Filled from metadata/mobygames.csv, not the XML (§27).
+        moby_score: None,
+        moby_id: None,
         description: blank_to_none(x.notes),
         notes: None,
         source: blank_to_none(x.source),

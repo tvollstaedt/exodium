@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { matchesLibraryQuery, platformTag } from "./util";
+import { matchesLibraryQuery, platformTag, mobySectionKey, mobyGameUrl, jumpBarDisplayLabel } from "./util";
 
 describe("matchesLibraryQuery", () => {
   const game = { title: "Magic Carpet Plus", sort_title: "Magic Carpet Plus" };
@@ -64,5 +64,19 @@ describe("platformTag", () => {
     expect(platformTag("eXoScummVM")).toBe("ScummVM");
     expect(platformTag(null)).toBeNull();
     expect(platformTag("something")).toBeNull();
+  });
+});
+
+describe("MobyGames helpers", () => {
+  it("sections a score by its whole points, unscored as Unrated", () => {
+    expect(mobySectionKey(8.7)).toBe("8.x");
+    expect(mobySectionKey(8.0)).toBe("8.x");
+    expect(mobySectionKey(null)).toBe("Unrated");
+    expect(jumpBarDisplayLabel(mobySectionKey(7.3))).toBe("7.x");
+  });
+
+  it("links a score to its MobyGames page", () => {
+    expect(mobyGameUrl(719)).toBe("https://www.mobygames.com/game/719/");
+    expect(mobyGameUrl(null)).toBe("https://www.mobygames.com/");
   });
 });

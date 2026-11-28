@@ -10,7 +10,7 @@ const GAME_COLUMNS: &str =
      status, region, max_players, language, shortcode, torrent_source,
      in_library, installed, game_torrent_index, gamedata_torrent_index, download_size,
      has_thumbnail, dosbox_variant, favorited, thumbnail_key, manual_path, last_played,
-     rating_votes, music_file";
+     rating_votes, music_file, moby_score, moby_id";
 
 fn row_to_game(row: &Row) -> rusqlite::Result<Game> {
     Ok(Game {
@@ -52,6 +52,8 @@ fn row_to_game(row: &Row) -> rusqlite::Result<Game> {
         last_played: row.get(33)?,
         rating_votes: row.get(34)?,
         music_file: row.get(35)?,
+        moby_score: row.get(36)?,
+        moby_id: row.get(37)?,
         requires_base: false,
         installed_with: None,
     })
@@ -356,6 +358,10 @@ fn order_clause(sort_by: &str) -> String {
             "ORDER BY CAST(ROUND(COALESCE(rating, -1)) AS INTEGER) DESC, \
              COALESCE(rating_votes, 0) DESC, COALESCE(rating, -1) DESC, {TITLE_ORDER} ASC"
         ),
+        // MobyGames' score (§27); unscored games after every scored one.
+        "moby" => format!(
+            "ORDER BY moby_score IS NULL, moby_score DESC, {TITLE_ORDER} ASC"
+        ),
         "title_desc" => format!("ORDER BY {TITLE_ORDER} DESC"),
         "genre" => format!("ORDER BY COALESCE(genre, 'zzz') ASC, {TITLE_ORDER} ASC"),
         // Unknowns last via a boolean key, not a text sentinel: NOCASE
@@ -566,6 +572,9 @@ pub fn get_section_keys(conn: &Connection, f: &GameFilter) -> DbResult<Vec<Strin
         "year_desc" => ("COALESCE(CAST(year AS TEXT),'Unknown')", "key DESC"),
         "genre"     => ("COALESCE(genre,'Unknown')",               "key ASC"),
         "rating"    => ("CAST(ROUND(COALESCE(rating,-1)) AS INTEGER)", "key DESC"),
+        // Text, as every key is read as a String; ordered numerically.
+        "moby"      => ("CAST(CAST(COALESCE(moby_score,-1) AS INTEGER) AS TEXT)",
+                        "CAST(key AS INTEGER) DESC"),
         _           => return Ok(vec![]),
     };
 
@@ -591,6 +600,14 @@ pub fn get_section_keys(conn: &Connection, f: &GameFilter) -> DbResult<Vec<Strin
                 }
                 _ => "Unrated".to_string(),
             }
+        }).collect());
+    }
+
+    if f.sort_by == "moby" {
+        // Whole points as "8.x", exactly what util.ts's mobySectionKey() derives.
+        return Ok(raw.iter().map(|s| match s.parse::<i64>() {
+            Ok(n) if n >= 0 => format!("{n}.x"),
+            _ => "Unrated".to_string(),
         }).collect());
     }
 
@@ -1045,6 +1062,8 @@ mod tests {
             play_mode: None,
             rating: None,
             rating_votes: None,
+            moby_score: None,
+            moby_id: None,
             description: None,
             notes: None,
             source: None,
@@ -1136,6 +1155,28 @@ mod tests {
         // sort_title "Aardvark, The" files it under A, before Beta - title
         // order would put it under T, after.
         assert_eq!(titles, vec!["The Aardvark", "Beta"]);
+    }
+
+    /// "Top rated (MobyGames)" orders by score alone, unscored games last,
+    /// and its jump bar has one "N.x" section per whole point (§27).
+    #[test]
+    fn moby_sort_orders_by_score_with_unscored_last() {
+        let conn = open_test_db();
+        let mut top = make_game("Day of the Tentacle");
+        top.rating = Some(4.6);
+        let mut good = make_game("Gobliins 2");
+        good.rating = Some(5.0); // LaunchBox's order must not leak in
+        let unscored = make_game("Aardvark");
+        insert_games(&conn, &[unscored, good, top]).unwrap();
+        conn.execute("UPDATE games SET moby_score = 8.7, moby_id = 719 WHERE title = 'Day of the Tentacle'", []).unwrap();
+        conn.execute("UPDATE games SET moby_score = 7.3 WHERE title = 'Gobliins 2'", []).unwrap();
+
+        let f = GameFilter { query: "", genre: "", sort_by: "moby", collection: "", favorites_only: false, playlist_id: None, with_music: false };
+        let games = fetch_games_filtered(&conn, 1, 50, &f).unwrap();
+        let titles: Vec<&str> = games.iter().map(|g| g.title.as_str()).collect();
+        assert_eq!(titles, vec!["Day of the Tentacle", "Gobliins 2", "Aardvark"]);
+        assert_eq!((games[0].moby_score, games[0].moby_id), (Some(8.7), Some(719)));
+        assert_eq!(get_section_keys(&conn, &f).unwrap(), vec!["8.x", "7.x", "Unrated"]);
     }
 
     /// "Top rated" orders by vote count inside a star bucket: eXoDOS carries

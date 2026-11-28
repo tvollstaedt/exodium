@@ -1,7 +1,7 @@
 import { createSignal, createEffect, on, Show, For, type Component } from "solid-js";
 import {
   SlidersHorizontal, HardDrive, Globe, Package, Info, FolderOpen, Gamepad2, Music, Download,
-  Network, Activity, Heart, TriangleAlert, Lock, type LucideProps,
+  Network, Activity, Heart, TriangleAlert, Lock, Star, type LucideProps,
 } from "lucide-solid";
 import { Portal } from "solid-js/web";
 import { Dialog } from "@ark-ui/solid/dialog";
@@ -521,6 +521,16 @@ export function SettingsDialog(props: Props) {
                         <SectionTitle icon={Activity}>Diagnostics</SectionTitle>
                         <SettingRow label="Log folder" hint={logOpenError() || "Share exodium.log when a download stalls or the app misbehaves."}>
                           <Button variant="small" onClick={() => void handleOpenLogFolder()}>Open</Button>
+                        </SettingRow>
+                      </section>
+                      <section class="settings-section">
+                        <SectionTitle icon={Star}>Ratings</SectionTitle>
+                        <p class="settings-section-hint">Exodium shows two ratings. Each sort in Browse names its source.</p>
+                        <SettingRow label="LaunchBox" hint="Community star ratings from the LaunchBox Games Database, as eXo ships them.">
+                          <Button variant="small" onClick={() => openUrl("https://gamesdb.launchbox-app.com/")}>Open</Button>
+                        </SettingRow>
+                        <SettingRow label="MobyGames" hint="Moby Scores (critic and player ratings) from MobyGames, used non-commercially with credit. A game's score links to its MobyGames page.">
+                          <Button variant="small" onClick={() => openUrl("https://www.mobygames.com/")}>Open</Button>
                         </SettingRow>
                       </section>
                       <section class="settings-section">

@@ -172,6 +172,7 @@ export function GameRow(props: GameRowProps) {
       <span class="row-rating">
         <Show when={props.game.rating != null}>★ {props.game.rating!.toFixed(1)}</Show>
       </span>
+      <span class="row-moby">{props.game.moby_score != null ? props.game.moby_score.toFixed(1) : ""}</span>
       <span class="row-size">{props.game.download_size ? formatBytes(props.game.download_size) : ""}</span>
       <span class="row-status">
         <Show when={status()}>

@@ -429,6 +429,24 @@ fn import_media(conn: &rusqlite::Connection, metadata_dir: &Path) {
     }
 }
 
+/// Write metadata/mobygames.csv into the catalogue; a row matching no game
+/// fails the build, since its shortcode has gone or changed (§27).
+fn apply_moby_scores(conn: &rusqlite::Connection, metadata_dir: &Path) {
+    use exodium_lib::import::mobygames;
+    let text = std::fs::read_to_string(metadata_dir.join("mobygames.csv"))
+        .expect("metadata/mobygames.csv missing");
+    let scores = mobygames::parse_scores(&text).expect("metadata/mobygames.csv unreadable");
+    let unmatched = mobygames::apply_scores(conn, &scores).expect("applying MobyGames scores failed");
+    for row in &unmatched {
+        eprintln!("mobygames.csv: no game {}/{}", row.collection, row.shortcode);
+    }
+    assert!(unmatched.is_empty(), "{} mobygames.csv rows match no game", unmatched.len());
+    let scored: i64 = conn
+        .query_row("SELECT COUNT(*) FROM games WHERE moby_score IS NOT NULL", [], |r| r.get(0))
+        .unwrap();
+    println!("MobyGames scores: {} games, {} catalogue rows", scores.len(), scored);
+}
+
 /// Parse metadata/Playlists.xml.gz and seed kind='curated' playlist rows.
 ///
 /// The file is a concatenation of one LaunchBox XML document per playlist
@@ -1249,6 +1267,9 @@ fn main() {
             println!("WARN: metadata/{} not found, skipping variant mapping", index_file);
         }
     }
+
+    // MobyGames' scores (§27), once every shortcode is final.
+    apply_moby_scores(&conn, &metadata_dir);
 
     // Seed curated playlists from the bundled LaunchBox playlist metadata.
     seed_curated_playlists(&conn, &metadata_dir);

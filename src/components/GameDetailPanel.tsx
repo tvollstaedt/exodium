@@ -1,6 +1,7 @@
 import { createSignal, createMemo, createEffect, on, untrack, Show, For, onCleanup, onMount } from "solid-js";
 import { Portal } from "solid-js/web";
 import { convertFileSrc } from "@tauri-apps/api/core";
+import { openUrl } from "@tauri-apps/plugin-opener";
 import { AutoProgress } from "./ProgressBar";
 import { Lightbox } from "./Lightbox";
 import { ManualViewer } from "./ManualViewer";
@@ -16,7 +17,7 @@ import { chooseIigsOption as storeIigsOption, iigsRevision } from "../stores/app
 import type { AppleIigsInfo, GameEngineInfo, GameDiskUsage, ScummVmEngineInfo, ScummVmVariants } from "../api/tauri";
 import { IigsExtras } from "./IigsExtras";
 import { createWin9xStatus } from "./win9xStatus";
-import { formatBytes, parseLangEntries, langBadgeClass, languageName, performUninstall, performReset } from "../util";
+import { formatBytes, parseLangEntries, langBadgeClass, languageName, performUninstall, performReset, mobyGameUrl } from "../util";
 import { launchNote, emulatorName as describeEmulator, emulatorPackId, isScummVm, isAppleIigs, iigsControls, svmVariantLabel, type PanelNote } from "../launchNotes";
 import { showToast } from "../stores/toasts";
 import { bestThumbnailPath, thumbnailCandidates } from "../stores/thumbnails";
@@ -1152,7 +1153,7 @@ function DetailPanelView(props: Props & { closing: boolean }) {
   const hasInformation = () =>
     field("series") != null || field("region") != null
     || field("max_players") != null || field("rating") != null
-    || diskUsageText() != null;
+    || field("moby_score") != null || diskUsageText() != null;
   const allGenres = (): string | null => {
     const list = genreList();
     return list.length > 0 ? list.join(" · ") : null;
@@ -1597,10 +1598,24 @@ function DetailPanelView(props: Props & { closing: boolean }) {
                     <Field icon="players" label="Players" value={field("max_players")} />
                     <Field
                       icon="rating"
-                      label="Rating"
+                      label="LaunchBox"
                       value={field("rating") != null ? ratingStars(field("rating") as number) : null}
                       valueClass="game-detail-stars"
                     />
+                    <Show when={field("moby_score") != null}>
+                      <div class="game-detail-field">
+                        <FieldIcon name="rating" />
+                        <span class="game-detail-field-label">MobyGames</span>
+                        <button
+                          class="link-btn game-detail-moby"
+                          title="Open this game on MobyGames"
+                          data-testid="detail-moby-score"
+                          onClick={() => void openUrl(mobyGameUrl(field("moby_id") as number | undefined))}
+                        >
+                          {(field("moby_score") as number).toFixed(1)} / 10
+                        </button>
+                      </div>
+                    </Show>
                     <Field icon="disk" label="On disk" value={diskUsageText()} />
                   </div>
                 </div>

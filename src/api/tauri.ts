@@ -14,6 +14,9 @@ export interface Game {
   play_mode: string | null;
   rating: number | null;
   rating_votes: number | null;
+  /** MobyGames' Moby Score (0-10) and game id, from metadata/mobygames.csv. */
+  moby_score: number | null;
+  moby_id: number | null;
   description: string | null;
   notes: string | null;
   source: string | null;

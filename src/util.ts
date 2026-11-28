@@ -178,6 +178,18 @@ export function jumpBarDisplayLabel(label: string): string {
   return label;
 }
 
+/** Section of the "Top rated (MobyGames)" sort: the whole points of the
+ *  score ("8.x"), the same key get_section_keys derives server-side. */
+export function mobySectionKey(score: number | null): string {
+  return score == null ? "Unrated" : `${Math.floor(score)}.x`;
+}
+
+/** A game's MobyGames page, the source credited for its Moby Score; the
+ *  site's front page when the id is unknown. */
+export function mobyGameUrl(mobyId: number | null | undefined): string {
+  return mobyId != null ? `https://www.mobygames.com/game/${mobyId}/` : "https://www.mobygames.com/";
+}
+
 /** A bar of names (genres, publications) reads left-aligned; letters, years
  *  and star counts centre. */
 export function jumpBarIsWide(labels: readonly string[]): boolean {

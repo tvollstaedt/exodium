@@ -1,4 +1,5 @@
 pub mod extract;
+pub mod mobygames;
 pub mod xml;
 
 use std::io::BufReader;

@@ -1226,7 +1226,7 @@ body {
   display: grid;
   grid-template-columns:
     28px 24px 26px minmax(200px, 2.4fr) 44px minmax(110px, 1.3fr)
-    minmax(110px, 1.3fr) minmax(110px, 1.3fr) 58px 68px 104px;
+    minmax(110px, 1.3fr) minmax(110px, 1.3fr) 58px 44px 68px 104px;
   gap: 10px;
   align-items: center;
   padding: 0 6px;
@@ -1304,7 +1304,8 @@ body {
 .game-list-header .row-year,
 .game-list-header .row-size,
 .game-row .row-year,
-.game-row .row-size {
+.game-row .row-size,
+.game-row .row-moby {
   text-align: right;
 }
 
@@ -1413,7 +1414,7 @@ body {
   .game-row {
     grid-template-columns:
       28px 24px 26px minmax(200px, 2.4fr) 44px minmax(110px, 1.3fr)
-      minmax(110px, 1.3fr) 58px 68px 104px;
+      minmax(110px, 1.3fr) 58px 44px 68px 104px;
   }
 
   .game-list-header .row-pub,
@@ -1426,7 +1427,7 @@ body {
   .game-list-header,
   .game-row {
     grid-template-columns:
-      28px 24px 26px minmax(160px, 2.4fr) 44px minmax(100px, 1.3fr) 58px 68px 104px;
+      28px 24px 26px minmax(160px, 2.4fr) 44px minmax(100px, 1.3fr) 58px 44px 68px 104px;
   }
 
   .game-list-header .row-dev,
@@ -4039,6 +4040,13 @@ body.is-resizing-panel {
   display: contents;
   font-size: 11.5px;
   color: var(--text-primary);
+}
+
+/* A grid cell like the other values, not a stretched button. */
+.game-detail-moby {
+  font: inherit;
+  justify-self: start;
+  text-align: left;
 }
 
 /* Dimmer than the label it precedes: it marks the row, it does not name it. */

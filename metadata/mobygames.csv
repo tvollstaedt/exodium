@@ -1,0 +1,1701 @@
+# Moby Scores from MobyGames (https://www.mobygames.com), the "Top rated
+# (MobyGames)" sort. MobyGames permits non-commercial use of its data with
+# credit (forum answer by its then-owner, 2016:
+# https://www.mobygames.com/forum/4/thread/226802/mobygames-site-data/);
+# the app credits it in Settings -> About and links every score to the
+# game's MobyGames page (https://www.mobygames.com/game/<moby_id>/).
+# Collected 2026-11-27 from MobyGames' DOS game listings (title, year, Moby
+# Score, id) and matched to the catalogue by title and year, then by hand for
+# titles eXo names differently. A game MobyGames shows no score for is absent.
+# Key: collection family + shortcode (§1), so language variants share a score.
+collection,shortcode,moby_id,moby_score,year,title
+eXoDOS,007Licen,4586,6.1,1989,007: Licence to Kill
+eXoDOS,1000Migl,12691,5.9,1991,1000 Miglia
+eXoDOS,11thHour,567,6.6,1995,The 11th Hour
+eXoDOS,1830,2600,6.5,1995,1830: Railroads and Robber Barons
+eXoDOS,1869,2068,7.0,1992,1869
+eXoDOS,1942PAW,1170,7.7,1994,1942: The Pacific Air War
+eXoDOS,221baker,5838,6.9,1987,221B Baker St.
+eXoDOS,3Demon,832,5.4,1983,3-Demon
+eXoDOS,3sis,4054,6.6,1999,Three Sisters' Story
+eXoDOS,3SKULLS,3286,7.0,1996,3 Skulls of the Toltecs
+eXoDOS,4-DBoxin,162,7.4,1991,4-D Boxing
+eXoDOS,4crysTr,2073,7.1,1992,The Four Crystals of Trazere
+eXoDOS,4DSports,19025,7.4,1990,4D Sports Tennis
+eXoDOS,4x4Off-R,545,5.7,1988,4x4 Offroad Racing
+eXoDOS,5thflet,1689,6.4,1994,5th Fleet
+eXoDOS,688Attac,2099,6.7,1989,688 Attack Sub
+eXoDOS,7colors,11468,7.1,1991,7 Colors
+eXoDOS,7thguest,283,7.2,1993,The 7th Guest
+eXoDOS,A-10Tank,2467,7.7,1989,A-10 Tank Killer
+eXoDOS,a-train,822,7.5,1992,A-Train
+eXoDOS,AAARGH!,1641,6.2,1988,AAARGH!
+eXoDOS,AbramsBa,2906,6.7,1988,Abrams Battle Tank
+eXoDOS,Absolute,2260,6.4,1996,Absolute Pinball
+eXoDOS,Abuse,389,7.4,1995,Abuse
+eXoDOS,AbZero,4477,6.2,1995,Absolute Zero
+eXoDOS,AcesotD,1171,7.9,1994,Aces of the Deep
+eXoDOS,AcesotP,1419,7.9,1992,Aces of the Pacific
+eXoDOS,AcesOver,519,7.9,1993,Aces Over Europe
+eXoDOS,acidtetr,1092,6.8,1997,ACiD Tetris
+eXoDOS,acrhine,700,6.5,1995,Across the Rhine
+eXoDOS,ActionSo,5573,7.8,1995,Action Soccer
+eXoDOS,ActuaSoc,20600,6.6,1997,Actua Soccer: Club Edition
+eXoDOS,adark1,325,7.9,1992,Alone in the Dark
+eXoDOS,adark2,907,7.5,1993,Alone In The Dark 2
+eXoDOS,adark394,908,7.1,1995,Alone in the Dark 3
+eXoDOS,ADestiny,92,6.8,1990,Altered Destiny
+eXoDOS,adevoid,3468,5.7,1996,Angel Devoid: Face of the Enemy
+eXoDOS,ADOM,1781,7.6,1994,Ancient Domains of Mystery
+eXoDOS,Advantag,4961,6.9,1991,Advantage Tennis
+eXoDOS,AdvCapCo,497,5.9,1988,The Adventures of Captain Comic
+eXoDOS,advcivi,5297,6.6,1995,Advanced Civilization
+eXoDOS,Adventur,83,6.2,1983,Adventures in Math
+eXoDOS,advrobin,2918,6.5,1992,The Adventures of Robin Hood
+eXoDOS,AEGISGua,4917,7.1,1994,AEGIS: Guardian of the Fleet
+eXoDOS,aego,2194,7.4,1986,Alter Ego
+eXoDOS,afraid,9583,7.2,1994,Are You Afraid of the Dark? The Tale of Orpheo's Curse
+eXoDOS,AfterBu2,7009,5.7,1989,After Burner
+eXoDOS,Afterlif,202,7.2,1996,Afterlife
+eXoDOS,age2,4570,7.5,1991,A.G.E.
+eXoDOS,AI,1924,6.5,1996,Alien Incident
+eXoDOS,airball,44,6.9,1987,Airball
+eXoDOS,Airborne,1297,7.1,1988,Airborne Ranger
+eXoDOS,AirBucks,2693,6.3,1992,Air Bucks
+eXoDOS,Airlines,40391,5.3,1994,Airlines
+eXoDOS,AirPower,1358,7.0,1995,Air Power: Battle in the Skies
+eXoDOS,Airstrik,11470,6.0,1990,Airstrike USA
+eXoDOS,AirWarri,43956,7.4,1992,Air Warrior
+eXoDOS,AJACK,1231,6.5,1993,Jack in the Dark
+eXoDOS,albion,464,7.6,1996,Albion
+eXoDOS,Alcatraz,1444,5.7,1992,Alcatraz
+eXoDOS,alielogi,3960,7.3,1994,Alien Logic
+eXoDOS,AlienBre,4217,6.7,1993,Alien Breed
+eXoDOS,AlienBrT,4219,7.3,1994,Alien Breed: Tower Assault
+eXoDOS,AlienCar,522,7.5,1993,Alien Carnage
+eXoDOS,alienleg,1234,7.6,1994,Alien Legacy
+eXoDOS,AlienOdy,3641,7.2,1995,Alien Odyssey
+eXoDOS,AlienOly,19424,5.8,1994,Alien Olympics
+eXoDOS,AlienRam,5897,7.3,1996,Alien Rampage
+eXoDOS,ALIENS,1516,6.0,1995,Aliens: A Comic Book Adventure
+eXoDOS,AlienTri,1267,6.4,1996,Alien Trilogy
+eXoDOS,alienv,6051,5.5,1995,Alien Virus
+eXoDOS,alostt,3186,7.2,1997,Atlantis: The Lost Tales
+eXoDOS,alqadim,1169,7.5,1994,Al-Qadim: The Genie's Curse
+eXoDOS,AlteredB,2019,6.6,1990,Altered Beast
+eXoDOS,amaeden,3287,7.0,1992,Amazon: Guardians of Eden
+eXoDOS,ambrstar,3160,7.4,1992,Amberstar
+eXoDOS,ambsori,4946,7.0,1993,Ambush at Sorinor
+eXoDOS,Amok,5379,6.5,1996,Amok
+eXoDOS,AmzSaC,301,6.8,1989,The Amazing Spider-Man and Captain America in Dr. Doom's Revenge!
+eXoDOS,AmzSman,471,6.9,1990,The Amazing Spider-Man
+eXoDOS,Anci1,894,5.9,1991,Ancients 1: Death Watch
+eXoDOS,anciaw,23,7.2,1984,The Ancient Art of War
+eXoDOS,anciaws,188,7.2,1987,The Ancient Art of War at Sea
+eXoDOS,anciawsk,1595,6.9,1992,The Ancient Art of War in the Skies
+eXoDOS,andrques,3972,6.2,1982,Andromeda Conquest
+eXoDOS,angband,1789,7.3,1997,Angband
+eXoDOS,ANightma,1791,6.8,1989,A Nightmare on Elm Street
+eXoDOS,animal,21168,5.3,1997,Animal
+eXoDOS,anvldawn,2142,7.5,1995,Anvil of Dawn
+eXoDOS,Apache,1739,8.1,1995,Apache
+eXoDOS,Arachnop,6256,6.2,1991,Arachnophobia
+eXoDOS,ArcadePo,13706,7.1,1994,Arcade Pool
+eXoDOS,ArcadeVo,523,5.3,1987,Arcade Volleyball
+eXoDOS,ArcherMa,11925,7.9,1992,Archer Maclean's Pool
+eXoDOS,archibal,33482,6.5,1995,Archibald Applebrook's Abenteuer
+eXoDOS,Archimed,2881,8.0,1996,Archimedean Dynasty
+eXoDOS,archipel,6055,7.5,1989,Archipelagos
+eXoDOS,archonul,1086,6.9,1994,Archon Ultra
+eXoDOS,ArcticAd,716,6.0,1991,Arctic Adventure
+eXoDOS,Arcticfo,5474,6.8,1987,Arcticfox
+eXoDOS,arithgs1,65176,6.6,1981,Arithmetic Games Set 1
+eXoDOS,Arkanoi2,1088,7.2,1989,Arkanoid II: Revenge of Doh
+eXoDOS,Arkanoid,1087,7.2,1988,Arkanoid
+eXoDOS,ArKritzt,20295,5.9,1996,Ar'Kritz the Intruder
+eXoDOS,arktime,2156,6.6,1997,Ark of Time
+eXoDOS,ArmFist2,5096,7.3,1997,Armored Fist 2
+eXoDOS,armoall,101,5.9,1990,Armor Alley
+eXoDOS,armogedd,609,6.4,1992,Armour-Geddon
+eXoDOS,ArmoredF,1829,7.3,1994,Armored Fist
+eXoDOS,arthurqe,1252,7.2,1989,Arthur: The Quest for Excalibur
+eXoDOS,ascendy,257,7.6,1995,Ascendancy
+eXoDOS,ashempi,13229,7.1,1993,Ashes of Empire
+eXoDOS,AssaultR,20881,6.9,1996,Assault Rigs
+eXoDOS,AstroFir,1463,6.6,1994,AstroFire
+eXoDOS,astxcc,25413,7.1,1995,Astérix: Caesar's Challenge
+eXoDOS,atacswad,2336,6.6,1992,ATAC: The Secret War Against Drugs
+eXoDOS,atomix,1443,6.9,1990,Atomix
+eXoDOS,austerli,8419,6.9,1989,Austerlitz
+eXoDOS,autoduel,1296,6.5,1985,Autoduel
+eXoDOS,av8b,12933,6.9,1993,AV-8B Harrier Assault
+eXoDOS,AZRAEL,1852,7.5,1996,Azrael's Tear
+eXoDOS,B-17Flyi,1756,7.1,1992,B-17 Flying Fortress
+eXoDOS,B-1Nucle,4623,5.7,1980,B-1 Nuclear Bomber
+eXoDOS,BabyJoin,3831,6.0,1991,Baby Jo in 'Going Home'
+eXoDOS,BacktoBa,5473,6.4,1996,Back to Baghdad
+eXoDOS,BadBlood,2127,6.9,1990,Bad Blood
+eXoDOS,BadStree,291,6.6,1987,Bad Street Brawler
+eXoDOS,Balanceo,2514,6.6,1990,Balance of the Planet
+eXoDOS,BalaoPow,259,6.8,1985,Balance of Power
+eXoDOS,ballyhoo,1578,6.7,1986,Ballyhoo
+eXoDOS,Bananoid,1730,6.1,1991,Bananoid
+eXoDOS,bandking,2137,7.0,1989,Bandit Kings of Ancient China
+eXoDOS,Barbaria,253,5.7,1987,Barbarian (1987)
+eXoDOS,bardcons,2242,7.3,1991,The Bard's Tale Construction Set
+eXoDOS,bardtal1,819,7.2,1985,The Bard's Tale: Tales of the Unknown
+eXoDOS,bardtal2,1273,7.3,1988,The Bard's Tale II: The Destiny Knight
+eXoDOS,bardtal3,2509,5.8,1988,The Bard's Tale III: Thief of Fate
+eXoDOS,bargon,13178,7.2,1992,Bargon Attack
+eXoDOS,baris,8276,7.8,1993,Buzz Aldrin's Race into Space
+eXoDOS,Baryon,1318,6.4,1995,Baryon
+eXoDOS,bass,386,8.0,1994,Beneath a Steel Sky
+eXoDOS,bat,2200,6.9,1990,B.A.T.
+eXoDOS,batdest,1289,6.2,1992,Battles of Destiny
+eXoDOS,batlbugs,308,7.6,1994,Battle Bugs
+eXoDOS,batltec2,233,6.9,1990,BattleTech: The Crescent Hawks' Revenge
+eXoDOS,batltech,170,7.2,1988,BattleTech: The Crescent Hawk's Inception
+eXoDOS,BatmnFor,31028,6.0,1996,Batman Forever
+eXoDOS,BatRac95,5821,6.5,1995,Battlerace
+eXoDOS,batret,3620,6.6,1992,Batman Returns
+eXoDOS,batspire,1579,6.4,1997,An Elder Scrolls Legend: Battlespire
+eXoDOS,BatSpo97,1125,5.4,1997,BattleSport
+eXoDOS,BattleAr,6238,6.9,1996,Battle Arena Toshinden
+eXoDOS,Battleha,226,7.3,1988,Battlehawks 1942
+eXoDOS,bchess,1950,7.2,1988,Battle Chess
+eXoDOS,bchess2,1301,6.9,1990,Battle Chess II: Chinese Chess
+eXoDOS,bchess4k,3460,6.8,1992,Battle Chess 4000
+eXoDOS,bchessCD,1557,7.0,1992,Battle Chess: Enhanced CD-ROM
+eXoDOS,BCRacers,5566,7.2,1995,BC Racers
+eXoDOS,bcruis3k,42358,5.3,1996,Battlecruiser 3000AD
+eXoDOS,beamish,1916,7.2,1991,The Adventures of Willy Beamish
+eXoDOS,Beatsof,60501,7.2,2003,Beats of Rage
+eXoDOS,Bedlam2A,41201,5.9,1997,Bedlam 2: Absolute Bedlam
+eXoDOS,Beetleju,292,5.8,1990,Adventures of Beetlejuice: Skeletons in the Closet
+eXoDOS,beyzork,54,7.3,1987,Beyond Zork: The Coconut of Quendor
+eXoDOS,bforce,1478,6.4,1993,Blue Force
+eXoDOS,bgorgon,1410,6.9,1997,Birthright: The Gorgon's Alliance
+eXoDOS,bigred,3206,6.7,1995,The Big Red Adventure
+eXoDOS,BigRedRa,99,7.4,1996,Big Red Racing
+eXoDOS,Biing!Se,4385,7.0,1995,"Biing!: Sex, Intrigue and Scalpels"
+eXoDOS,BillElli,4958,6.6,1991,Bill Elliott's NASCAR Challenge
+eXoDOS,bintime,2780,5.6,1995,Battles in Time
+eXoDOS,bioforge,561,8.1,1995,BioForge
+eXoDOS,BioMenac,236,6.8,1993,Bio Menace
+eXoDOS,BirdsofP,3818,6.1,1992,Birds of Prey
+eXoDOS,bisle,5812,7.3,1991,Battle Isle
+eXoDOS,bisle2,3420,8.1,1994,Battle Isle 2200
+eXoDOS,Blacktho,1445,7.2,1994,Blackthorne
+eXoDOS,BladeWar,11947,5.8,1991,Blade Warrior
+eXoDOS,BlakCaul,194,6.5,1986,The Black Cauldron
+eXoDOS,BlakeStA,786,6.8,1993,Blake Stone: Aliens of Gold
+eXoDOS,BlakeStP,2946,6.6,1994,Blake Stone: Planet Strike
+eXoDOS,Blam!Mac,15732,6.7,1996,Blam! Machinehead
+eXoDOS,Blaster!,41400,6.4,1997,Blaster!
+eXoDOS,bldwych,3605,6.3,1991,Bloodwych
+eXoDOS,blkgold1,2510,7.0,1989,Black Gold
+eXoDOS,blkout89,498,6.9,1989,Block Out
+eXoDOS,Blood,980,8.2,1997,Blood
+eXoDOS,BloodMon,6173,7.4,1990,Blood Money
+eXoDOS,bloodnet,1036,7.0,1993,BloodNet: A Cyberpunk Gothic
+eXoDOS,Bloodwin,2475,4.5,1995,Bloodwings: Pumpkinhead's Revenge
+eXoDOS,blstdwar,3245,6.1,1993,Bloodstone: An Epic Dwarven Tale
+eXoDOS,BluBro,193,6.5,1991,The Blues Brothers
+eXoDOS,bludbowl,1492,6.0,1995,Blood Bowl
+eXoDOS,bludmagi,919,6.2,1996,Blood & Magic
+eXoDOS,BlueAnge,6769,6.3,1989,Blue Angels: Formation Flight Simulation
+eXoDOS,bluice,2788,5.7,1995,Blue Ice
+eXoDOS,bmaxagw,1476,6.8,1990,Blue Max: Aces of the Great War
+eXoDOS,BobbyFis,6528,6.5,1994,Bobby Fischer Teaches Chess
+eXoDOS,BodyBlow,1970,6.8,1993,Body Blows
+eXoDOS,bolo95,40544,7.4,1995,Bolo (1995)
+eXoDOS,Bomberma,5143,7.5,1990,Bomberman
+eXoDOS,boppin,2570,6.5,1994,Boppin'
+eXoDOS,border,476,7.4,1987,Border Zone
+eXoDOS,botsoc,40994,5.1,1997,Bot Soccer
+eXoDOS,BrainDea,2083,5.9,1995,Brain Dead 13
+eXoDOS,BramStok,30956,6.1,1993,Bram Stoker's Dracula
+eXoDOS,BRcdoom,489,7.5,1990,Buck Rogers: Countdown to Doomsday
+eXoDOS,breach3,4263,5.5,1995,Breach 3
+eXoDOS,Breaklin,40398,5.9,1994,Breakline
+eXoDOS,BrettHul,267,6.6,1995,Brett Hull Hockey 95
+eXoDOS,brix92,1063,7.0,1992,Brix (1992)
+eXoDOS,BRmatrix,483,7.5,1992,Buck Rogers: Matrix Cubed
+eXoDOS,BruceLee,191,6.9,1984,Bruce Lee
+eXoDOS,BrutalPa,2929,6.5,1995,Brutal: Paws of Fury
+eXoDOS,bsword1,499,8.3,1996,Circle of Blood
+eXoDOS,BubbBobb,787,7.9,1988,Bubble Bobble
+eXoDOS,BubbBRI,788,6.5,1996,Bubble Bobble also featuring Rainbow Islands
+eXoDOS,BudokanT,588,7.3,1989,Budokan: The Martial Spirit
+eXoDOS,BundMgr2,6165,7.8,1991,Bundesliga Manager Professional
+eXoDOS,Bureau13,6601,6.4,1995,Bureau 13
+eXoDOS,bureauc,474,7.6,1987,Bureaucracy
+eXoDOS,BURGER,3190,6.9,1996,Orion Burger
+eXoDOS,BurnoutC,4544,6.3,1998,Burnout: Championship Drag Racing
+eXoDOS,burntime,6166,7.4,1993,Burntime
+eXoDOS,Bushido,1351,6.1,1983,Bushido: The Way of the Warrior
+eXoDOS,bustmov2,5864,7.1,1996,Bust-A-Move Again
+eXoDOS,cadaver,1980,7.2,1991,Cadaver
+eXoDOS,Cadillac,10440,5.6,1995,Cadillacs and Dinosaurs: The Second Cataclysm
+eXoDOS,caesar,3146,6.2,1993,Caesar
+eXoDOS,caesar2,1588,7.4,1995,Caesar II
+eXoDOS,CalGam,1823,7.4,1988,California Games
+eXoDOS,CalGam2,1826,6.1,1990,California Games II
+eXoDOS,callahan,2150,7.5,1997,Callahan's Crosstime Saloon
+eXoDOS,camelot,1408,7.4,1990,Conquests of Camelot: The Search for the Grail
+eXoDOS,campa1,7214,6.6,1992,Campaign (Empire Software)
+eXoDOS,campa2,4881,5.7,1993,Campaign II
+eXoDOS,cannfod,210,7.4,1993,Cannon Fodder
+eXoDOS,cannfod2,437,7.1,1994,Cannon Fodder 2
+eXoDOS,capblud,134,6.4,1988,Captain Blood
+eXoDOS,CaptainC,1326,6.9,1990,Captain Comic II: Fractured Reality
+eXoDOS,captiver,5330,7.0,1992,Captive
+eXoDOS,captlsm,1344,7.5,1995,Capitalism
+eXoDOS,captlsmp,4591,7.0,1996,Capitalism Plus
+eXoDOS,CarDrive,395,7.3,1992,Car and Driver
+eXoDOS,caricomm,6943,7.4,1989,Carrier Command
+eXoDOS,CariStri,3001,6.2,1992,Carrier Strike
+eXoDOS,cariwar2,5252,7.0,1993,Carriers at War II
+eXoDOS,Carmaged,367,8.0,1998,Carmageddon: Max Pack
+eXoDOS,CarriWar,5251,6.8,1992,Carriers at War
+eXoDOS,castleb,1523,7.6,1991,Castle of Dr. Brain
+eXoDOS,castles,177,7.0,1991,Castles
+eXoDOS,castles2,1874,7.3,1992,Castles II: Siege & Conquest
+eXoDOS,Castleva,2062,6.9,1990,Castlevania
+eXoDOS,CastleWo,3115,6.9,1984,Castle Wolfenstein
+eXoDOS,Cataco3D,3120,6.3,1991,Catacomb 3-D
+eXoDOS,cavewars,8311,7.2,1996,Cavewars
+eXoDOS,cblood,1046,6.2,1994,Commander Blood
+eXoDOS,CCarratW,70876,6.3,1996,Complete Carriers at War
+eXoDOS,ccorpse,2264,7.2,1991,Cruise for a Corpse
+eXoDOS,CDManVe,1238,6.2,1989,CD-Man Version 2.0
+eXoDOS,CDogs,4140,7.5,1997,C-Dogs
+eXoDOS,cedge,247,7.0,1990,Circuit's Edge
+eXoDOS,celttale,1914,7.2,1995,Celtic Tales: Balor of the Evil Eye
+eXoDOS,centdor,213,7.2,1990,Centurion: Defender of Rome
+eXoDOS,centint,4679,6.0,1994,Central Intelligence
+eXoDOS,CEO,6042,7.0,1995,C.E.O.
+eXoDOS,champmn,469,6.6,1992,Championship Manager
+eXoDOS,champmn2,463,6.9,1995,Championship Manager 2
+eXoDOS,ChaosCon,16340,6.2,1995,Chaos Control
+eXoDOS,ChasmThe,2691,6.8,1997,Chasm: The Rift
+eXoDOS,chessms2,10,7.1,1986,The Chessmaster 2000
+eXoDOS,chessms3,12,7.5,1991,The Chessmaster 3000
+eXoDOS,chesssys,38713,7.2,1993,Complete Chess System
+eXoDOS,chewy,2339,6.8,1997,Chewy: Esc from F5
+eXoDOS,ChexQ,1913,6.9,1996,Chex Quest
+eXoDOS,chipchal,5012,7.2,1990,Chip's Challenge
+eXoDOS,chmpmn93,1757,6.1,1993,Championship Manager 93/94
+eXoDOS,chmpmn97,1940,7.0,1997,Championship Manager: Season 97/98
+eXoDOS,ChukTAF2,2328,7.5,1989,Chuck Yeager's Advanced Flight Trainer 2.0
+eXoDOS,ChukYAC,108,7.5,1991,Chuck Yeager's Air Combat
+eXoDOS,ChukYAFT,4812,7.6,1987,Chuck Yeager's Advanced Flight Trainer
+eXoDOS,CirRacer,14257,6.3,1997,Circuit Racer
+eXoDOS,CiscoHea,7502,5.8,1991,Cisco Heat: All American Police Car Race
+eXoDOS,CITE,3842,6.2,1997,The City of Lost Children
+eXoDOS,civwart,279,6.1,1995,The Civil War (1995)
+eXoDOS,CKeen1,216,7.0,1990,Commander Keen 1: Marooned on Mars
+eXoDOS,CKeen2,217,7.0,1990,Commander Keen 2: The Earth Explodes
+eXoDOS,CKeen3,218,7.2,1990,Commander Keen 3: Keen Must Die!
+eXoDOS,CKeen4,219,7.9,1991,Commander Keen 4: Secret of the Oracle
+eXoDOS,CKeen5,220,7.8,1991,Commander Keen 5: The Armageddon Machine
+eXoDOS,CKeen6,1581,7.6,1991,Commander Keen 6: Aliens Ate My Baby Sitter!
+eXoDOS,CKeenDr,1666,6.6,1991,Commander Keen: Keen Dreams
+eXoDOS,ckrynn,833,7.5,1990,Champions of Krynn
+eXoDOS,clashsw2,1933,7.0,1993,"Clash of Steel: World War II, Europe 1939-45"
+eXoDOS,clubdead,646,5.8,1994,MTV's Club Dead
+eXoDOS,clyderev,1160,5.6,1995,Clyde's Revenge
+eXoDOS,Coaster,2160,6.5,1993,Coaster
+eXoDOS,cobmiss,3404,6.9,1992,Cobra Mission
+eXoDOS,cohort2,2914,5.6,1993,Cohort II
+eXoDOS,Coman3,1346,7.9,1997,Comanche 3
+eXoDOS,ComanCD,5078,7.9,1994,Comanche CD
+eXoDOS,CombatAi,4601,5.2,1995,Combat Air Patrol
+eXoDOS,comcon,338,8.2,1995,Command & Conquer
+eXoDOS,comconra,485,8.0,1996,Command & Conquer: Red Alert
+eXoDOS,commadvs,23005,6.2,1993,Command Adventures: Starship
+eXoDOS,commhq,1450,7.4,1990,Command H.Q.
+eXoDOS,compdipl,443,6.8,1984,Computer Diplomacy
+eXoDOS,ConanThe,6182,7.3,1991,Conan: The Cimmerian
+eXoDOS,confkor,5250,6.0,1992,Conflict: Korea - The First Year 1950-51
+eXoDOS,conflict,837,7.0,1990,Conflict
+eXoDOS,conqestE,2280,6.0,1997,Conquest Earth: First Encounter
+eXoDOS,conqestJ,11701,6.0,1992,Conquest of Japan
+eXoDOS,conqestN,4159,7.2,1996,Conquest of the New World
+eXoDOS,conqking,1287,6.3,1992,Conquered Kingdoms
+eXoDOS,conqurAD,4658,6.1,1995,Conqueror: A.D. 1086
+eXoDOS,construc,3876,7.8,1997,Constructor
+eXoDOS,continuu,939,7.4,1990,Continuum
+eXoDOS,Contra,4863,6.6,1988,Contra
+eXoDOS,contzack,5011,6.9,1992,Contraption Zack
+eXoDOS,CoolSpot,682,7.2,1994,Cool Spot
+eXoDOS,CoolWorl,9687,5.7,1992,Cool World
+eXoDOS,Corridor,887,5.8,1994,Corridor 7: Alien Invasion
+eXoDOS,corrupt,1029,6.9,1988,Corruption
+eXoDOS,CosmosCo,910,7.3,1992,Cosmo's Cosmic Adventure
+eXoDOS,cotsword,3467,5.4,1996,Chronicles of the Sword
+eXoDOS,CougarFo,25302,6.0,1990,Cougar Force
+eXoDOS,countact,26122,6.1,1997,Counter Action
+eXoDOS,countdwn,1978,7.3,1990,Countdown
+eXoDOS,coversp,23826,5.0,1991,Cover Girl Strip Poker
+eXoDOS,covertac,490,7.4,1990,Sid Meier's Covert Action
+eXoDOS,CrazyCar,781,6.0,1987,Crazy Cars
+eXoDOS,Creature,2122,7.2,1994,Creature Shock
+eXoDOS,creeprs,2076,7.2,1993,Creepers
+eXoDOS,CrimePat,459,6.9,1994,Crime Patrol
+eXoDOS,CrimeWav,442,6.4,1990,Crime Wave
+eXoDOS,crisiskr,2782,7.0,1992,Crisis in the Kremlin
+eXoDOS,cronmast,245,7.4,1995,Chronomaster
+eXoDOS,Crus1995,40585,6.2,1995,Crusade (1995)
+eXoDOS,CrusRegr,852,7.6,1996,Crusader: No Regret
+eXoDOS,CrusRemo,851,7.9,1995,Crusader: No Remorse
+eXoDOS,CrystalC,953,6.9,1991,Crystal Caves
+eXoDOS,curse,503,7.3,1989,Curse of the Azure Bonds
+eXoDOS,cutthrot,87,7.0,1984,Cutthroats
+eXoDOS,Cyberbyk,27076,4.5,1995,Cyberbykes: Shadow Racer VR
+eXoDOS,Cyberdog,1055,6.8,1994,Cyberdogs
+eXoDOS,cyberia,810,6.9,1994,Cyberia
+eXoDOS,cyberia2,809,6.5,1995,Cyberia 2: Resurrection
+eXoDOS,CyberMag,791,7.5,1995,CyberMage: Darklight Awakening
+eXoDOS,CyberRac,2540,6.2,1993,CyberRace
+eXoDOS,cybrjud,9621,7.0,1996,CyberJudas
+eXoDOS,Cybwar,3307,6.0,1994,Cyberwar
+eXoDOS,Cycleman,4704,6.3,1994,Cyclemania
+eXoDOS,CyClones,747,7.0,1994,CyClones
+eXoDOS,D,4410,5.3,1996,D
+eXoDOS,dame,4976,6.4,1996,The Dame Was Loaded
+eXoDOS,damegate,4931,6.3,1993,Daemonsgate
+eXoDOS,DangDavD,195,6.6,1990,Dangerous Dave in the Deserted Pirate's Hideout
+eXoDOS,DangDavH,1464,6.9,1991,Dangerous Dave in the Haunted Mansion
+eXoDOS,DangDavR,5306,6.7,1993,Dangerous Dave's Risky Rescue
+eXoDOS,Darker,13833,5.3,1995,Darker
+eXoDOS,darkhalf,6054,5.3,1992,The Dark Half
+eXoDOS,darkland,258,7.5,1992,Darklands
+eXoDOS,darklegi,1350,7.6,1994,Dark Legions
+eXoDOS,Darkligh,2389,6.7,1997,Darklight Conflict
+eXoDOS,Darkseed,302,6.6,1992,Dark Seed
+eXoDOS,DasBootG,419,6.7,1990,Das Boot: German U-Boat Simulation
+eXoDOS,DasHexag,40963,7.4,1996,Das Hexagon-Kartell
+eXoDOS,Daughter,2534,5.2,1992,Daughter of Serpents
+eXoDOS,DavidLea,11959,7.1,1992,David Leadbetter's Greens
+eXoDOS,DavidWol,1610,7.0,1989,David Wolf: Secret Agent
+eXoDOS,DawnPat,1935,7.6,1994,Dawn Patrol
+eXoDOS,DaysofTh,1432,5.9,1990,Days of Thunder
+eXoDOS,DCCTenis,41754,5.3,1996,Davis Cup Complete Tennis
+eXoDOS,dcktracy,5007,6.4,1991,Dick Tracy: The Crime-Solving Adventure
+eXoDOS,ddayai,4895,6.9,1995,D-Day: America Invades
+eXoDOS,ddayboe,16484,6.6,1994,D-Day: The Beginning of the End
+eXoDOS,Ddragon,247270,6.7,1988,Double Dragon
+eXoDOS,Ddragon2,1840,6.1,1989,Double Dragon II: The Revenge
+eXoDOS,ddumps,652,7.5,1997,Down in the Dumps
+eXoDOS,deadlin2,377,5.5,1996,Deadline (1996)
+eXoDOS,deadline,30,7.3,1984,Deadline (1984)
+eXoDOS,death,175,8.1,1994,Death Gate
+eXoDOS,DeathRal,256,7.7,1996,Death Rally
+eXoDOS,DeathSwo,1033,6.3,1988,Death Sword
+eXoDOS,Deathtra,1758,6.9,1989,DeathTrack
+eXoDOS,DeDerby,565,7.4,1996,Destruction Derby
+eXoDOS,DeDerby2,2546,7.0,1996,Destruction Derby 2
+eXoDOS,defc5,5441,5.5,1995,Defcon 5
+eXoDOS,defcrown,181,6.8,1987,Defender of the Crown
+eXoDOS,DejaVu,1069,7.1,1985,Deja Vu: A Nightmare Comes True!!
+eXoDOS,delirium,2088,5.9,1995,Escape from Delirium
+eXoDOS,DeltaV,3970,6.1,1994,Delta V
+eXoDOS,DeluxeSk,8926,7.1,2000,Deluxe Ski Jump
+eXoDOS,demwin,986,6.6,1989,Demon's Winter
+eXoDOS,Descent,692,8.1,1995,Descent
+eXoDOS,Descent2,694,8.2,1996,Descent II
+eXoDOS,desert,610,7.1,1990,It Came From The Desert
+eXoDOS,DesStr,1461,7.2,1994,Desert Strike: Return to the Gulf
+eXoDOS,desund,2859,4.9,1998,Descent to Undermountain
+eXoDOS,Detroit,2694,6.9,1994,Detroit
+eXoDOS,Deus,5001,6.2,1996,Deus
+eXoDOS,dgalone,3787,6.7,1989,Don't Go Alone
+eXoDOS,dgener,1274,7.6,1991,D/Generation
+eXoDOS,DieHard,5469,7.0,1989,Die Hard
+eXoDOS,dig,354,7.9,1995,The Dig
+eXoDOS,diggers,27354,6.6,1994,Diggers
+eXoDOS,diggers2,9602,6.1,1995,Diggers 2: Extractors
+eXoDOS,dimecity,5610,7.0,1995,Dime City
+eXoDOS,dinopark,2798,6.4,1993,DinoPark Tycoon
+eXoDOS,DisneysA,2069,7.6,1994,Disney's Aladdin
+eXoDOS,DisneysB,46990,6.7,1992,Disney's Beauty and the Beast: Be Our Guest
+eXoDOS,DisneysD,1733,6.5,1990,Disney's Duck Tales: The Quest for Gold
+eXoDOS,DIVIL,1147,7.4,1993,Litil Divil
+eXoDOS,dkkrynn,2219,7.3,1991,Death Knights of Krynn
+eXoDOS,Dlair3,1505,6.1,1992,Dragon's Lair III: The Curse of Mordread
+eXoDOS,Dlair89,1504,6.1,1989,Dragon's Lair
+eXoDOS,Dlair93,1503,5.8,1993,Dragon's Lair CD-ROM
+eXoDOS,dlore,3776,6.9,1994,Dragon Lore: The Legend Begins
+eXoDOS,dlore2,6101,6.0,1996,Dragon Lore II: The Heart of the Dragon Man
+eXoDOS,dominium,39025,6.8,1992,Dominium
+eXoDOS,dominus,3913,6.7,1994,Dominus
+eXoDOS,Doofus,220937,6.3,1994,Doofus
+eXoDOS,DOOM,1068,8.3,1993,DOOM
+eXoDOS,DOOM2D,11546,6.9,1996,DOOM 2D
+eXoDOS,DOOMII,299,8.4,1994,DOOM II: Hell on Earth
+eXoDOS,dott,719,8.7,1993,Maniac Mansion: Day of the Tentacle
+eXoDOS,dracunl,460,6.9,1993,Dracula Unleashed
+eXoDOS,dragonlo,1469,6.5,1990,Dragon Lord
+eXoDOS,DragonSt,882,7.6,1990,DragonStrike
+eXoDOS,dragonwa,2026,6.3,1988,Dragon Wars
+eXoDOS,drakkhen,1969,6.3,1990,Drakkhen
+eXoDOS,drascula,14108,6.7,1996,Drascula: The Vampire Strikes Back
+eXoDOS,DREAMSto,6882,7.1,1997,DREAMS to Reality
+eXoDOS,dreamweb,1905,7.6,1994,Dreamweb
+eXoDOS,Drilling,41388,5.4,1997,The Worlds of Billy
+eXoDOS,drkhrtuu,934,7.5,1990,The Dark Heart of Uukrul
+eXoDOS,drkqueen,2757,7.3,1992,The Dark Queen of Krynn
+eXoDOS,druglord,2023,7.1,1991,Druglord
+eXoDOS,druiddm,3426,6.5,1995,Druid: Daemons of the Mind
+eXoDOS,dsphere,2257,7.7,1994,Dragonsphere
+eXoDOS,dsun,1802,7.5,1993,Dark Sun: Shattered Lands
+eXoDOS,duhack,992,6.5,1993,Dungeon Hack
+eXoDOS,Duke3D,365,8.5,1996,Duke Nukem 3D
+eXoDOS,Duke3DAt,6010,8.2,1996,Duke Nukem 3D: Atomic Edition
+eXoDOS,DukeN11,14344,6.6,1991,Duke Nukum: Episode 1 - Shrapnel City
+eXoDOS,DukeN12,14345,6.9,1991,Duke Nukum: Episode 2 - Mission: Moonbase
+eXoDOS,DukeN2,1009,7.4,1993,Duke Nukem II
+eXoDOS,dumast1,834,7.4,1992,Dungeon Master
+eXoDOS,dumast2,914,7.0,1995,Dungeon Master II: The Legend of Skullkeep
+eXoDOS,dune,380,7.9,1992,Dune
+eXoDOS,dune2,241,7.9,1992,Dune II: The Building of a Dynasty
+eXoDOS,dungkeep,156,8.1,1997,Dungeon Keeper
+eXoDOS,dw1,184,8.1,1995,Discworld
+eXoDOS,dw2,1370,7.8,1996,Discworld II: Mortality Bytes!
+eXoDOS,DWars,768,5.6,1994,Drug Wars
+eXoDOS,DylanGli,32777,6.1,1992,Dylan Dog: Murderers
+eXoDOS,eart2140,350,6.8,1997,Earth 2140
+eXoDOS,Earthris,2151,6.3,1990,Earthrise
+eXoDOS,ecoq2,619,7.6,1993,EcoQuest II: Lost Secret of the Rainforest
+eXoDOS,ecstati2,811,7.5,1997,Ecstatica II
+eXoDOS,ecstatic,741,7.9,1994,Ecstatica
+eXoDOS,edblugry,2915,6.4,1993,Edward Grabowski's The Blue & The Gray
+eXoDOS,EF2000Sp,4478,8.1,1996,EF2000: Special Edition
+eXoDOS,EightBal,9689,6.5,1993,Eight Ball Deluxe
+eXoDOS,El-Fish,314,6.7,1993,El-Fish
+eXoDOS,ElectroM,752,6.0,1993,Electroman
+eXoDOS,Elf,3603,6.3,1992,Elf
+eXoDOS,elite,1324,7.0,1987,Elite
+eXoDOS,elitep,3433,7.7,1991,Elite Plus
+eXoDOS,elvira1,4050,7.0,1990,Elvira: Mistress of the Dark
+eXoDOS,elvira2,1779,7.5,1991,Elvira II: The Jaws of Cerberus
+eXoDOS,emanuel,3838,4.2,1989,Emmanuelle: A Game of Eroticism
+eXoDOS,empidlx,869,7.4,1993,Empire Deluxe
+eXoDOS,empire2,873,6.6,1995,Empire II: The Art of War
+eXoDOS,EmpireSo,4016,6.6,1994,Empire Soccer 94
+eXoDOS,encha,56,7.4,1983,Enchanter
+eXoDOS,enchant,2409,5.7,1992,Curse of Enchantia
+eXoDOS,eob1,835,7.7,1991,Eye of the Beholder
+eXoDOS,eob2,307,8.0,1991,Eye of the Beholder II: The Legend of Darkmoon
+eXoDOS,eob3,859,6.6,1993,Eye of The Beholder III: Assault on Myth Drannor
+eXoDOS,Epic,2080,7.0,1992,Epic
+eXoDOS,EpicPC95,263,7.9,1995,Epic Pinball: The Complete Collection
+eXoDOS,Eradicat,770,6.7,1996,Eradicator
+eXoDOS,ericun,431,7.4,1993,Eric the Unready
+eXoDOS,ErlWeav1,3367,7.1,1987,Earl Weaver Baseball
+eXoDOS,ErlWeav2,37316,6.6,1991,Earl Weaver Baseball II
+eXoDOS,ESarena,803,7.4,1994,The Elder Scrolls: Arena
+eXoDOS,escahell,1321,6.2,1990,Escape from Hell
+eXoDOS,ESdagger,778,7.9,1996,The Elder Scrolls: Daggerfall
+eXoDOS,ESPNExtr,7126,6.3,1996,ESPN Extreme Games
+eXoDOS,ess,50218,7.5,1989,E.S.S.
+eXoDOS,eternam,1368,7.7,1992,Eternam
+eXoDOS,EuroCh,16146,7.1,1993,European Champions
+eXoDOS,European,2018,5.5,1992,European Championship 1992
+eXoDOS,EvasiveA,3882,6.5,1993,Evasive Action
+eXoDOS,evidence,21975,6.0,1996,Evidence: The Last Report
+eXoDOS,EWJ,2927,7.3,1995,Earthworm Jim
+eXoDOS,explorat,4223,6.6,1995,Exploration
+eXoDOS,extase,23277,7.5,1991,Extase
+eXoDOS,ExtremeA,1396,7.6,1997,Extreme Assault
+eXoDOS,ExtremeP,278,7.2,1995,Extreme Pinball
+eXoDOS,ExtTenni,34251,4.9,1999,Extreme Tennis
+eXoDOS,eyestorm,9492,5.4,1993,Eye of the Storm
+eXoDOS,F-117ANi,655,7.6,1991,F-117A Nighthawk Stealth Fighter 2.0
+eXoDOS,F-14Tomc,5481,6.8,1990,F-14 Tomcat
+eXoDOS,F-19Stea,512,7.4,1988,F-19 Stealth Fighter
+eXoDOS,F-22Ligh,2576,7.1,1996,F-22 Lightning II
+eXoDOS,F15SE2DX,1737,7.1,1992,F-15 Strike Eagle II (Deluxe Edition)
+eXoDOS,F15SE3,445,7.8,1992,F-15 Strike Eagle III
+eXoDOS,f16cp,6421,7.9,1989,F-16 Combat Pilot
+eXoDOS,f1manag,15510,7.1,1996,F1 Manager
+eXoDOS,f1managp,41270,7.5,1997,F1 Manager Professional
+eXoDOS,F29Retal,6233,7.3,1990,F29 Retaliator
+eXoDOS,fable,1893,6.7,1996,Fable
+eXoDOS,FaceOff!,4590,6.9,1989,Face Off!
+eXoDOS,FadetoBl,3015,7.5,1995,Fade to Black
+eXoDOS,Falcon,1627,7.3,1987,Falcon
+eXoDOS,Falcon3,1629,8.3,1991,Falcon 3.0
+eXoDOS,FalconGo,3123,7.1,1994,Falcon Gold
+eXoDOS,fallout1,223,8.3,1997,Fallout (1997)
+eXoDOS,fantempi,2146,7.1,1993,Fantasy Empires
+eXoDOS,fantgen,1294,7.9,1996,Fantasy General
+eXoDOS,fascinat,9399,6.7,1991,Fascination (1991)
+eXoDOS,FastAtta,2804,6.9,1996,Fast Attack: High Tech Submarine Warfare
+eXoDOS,FBLimit,24231,7.7,1994,Football Limited
+eXoDOS,fieldglo,3821,7.3,1994,Fields of Glory
+eXoDOS,fievelw,9620,6.3,1993,An American Tail: Fievel Goes West
+eXoDOS,FIFA96,468,8.2,1995,FIFA Soccer 96
+eXoDOS,FIFAInte,2078,7.4,1994,FIFA International Soccer
+eXoDOS,FIFASocc,8307,7.7,1996,FIFA Soccer 97
+eXoDOS,FightDSE,4893,6.4,1996,Fighter Duel: Special Edition
+eXoDOS,FighterW,4674,5.7,1995,Fighter Wing
+eXoDOS,FinalDOO,1561,7.3,1996,Final DOOM
+eXoDOS,FireHawk,64,7.0,1990,Fire Hawk: Thexder - The Second Contact
+eXoDOS,FireIce,6075,6.6,1993,Fire & Ice: The Daring Adventures of Cool Coyote
+eXoDOS,FirePowe,1640,7.0,1988,Fire Power
+eXoDOS,FiroKlaw,3144,5.9,1996,Firo & Klawd
+eXoDOS,FirstSam,11586,7.4,1992,First Samurai
+eXoDOS,flash,14651,5.9,1994,Flash Traffic: City of Angels
+eXoDOS,Flashbac,555,7.9,1993,Flashback: The Quest for Identity
+eXoDOS,FleetDef,4540,7.7,1994,Fleet Defender Gold
+eXoDOS,FlightAs,2805,6.8,1990,Flight Assignment: Airline Transport Pilot
+eXoDOS,FlightLi,24331,5.8,1996,Flight Light Plus
+eXoDOS,Flightof,2637,7.4,1990,Flight of the Intruder
+eXoDOS,FlightUn,806,7.9,1995,Flight Unlimited
+eXoDOS,floor13,6067,6.8,1991,Floor 13
+eXoDOS,FlyCorpG,2296,7.5,1997,Flying Corps: Gold
+eXoDOS,FlyingTi,1536,6.2,1994,Flying Tigers
+eXoDOS,fool,1383,7.5,1989,The Fool's Errand
+eXoDOS,FormulaO,15930,6.1,1994,Formula One
+eXoDOS,foundrea,399,5.8,1990,Fountain of Dreams
+eXoDOS,FPSBas94,4437,7.2,1994,Front Page Sports: Baseball '94
+eXoDOS,FPSFBall,18574,7.7,1992,Front Page Sports: Football
+eXoDOS,FPSFP96,4657,7.1,1995,Front Page Sports: Football Pro '96 Season
+eXoDOS,fqueen,352,7.4,1995,Flight of the Amazon Queen
+eXoDOS,fragalle,4351,6.7,1997,Fragile Allegiance
+eXoDOS,FrankoTh,19197,5.7,1996,Franko: The Crazy Revenge
+eXoDOS,FrankTho,4840,6.2,1996,Frank Thomas Big Hurt Baseball
+eXoDOS,freddy,1785,7.8,1993,Freddy Pharkas: Frontier Pharmacist
+eXoDOS,freedc,160,5.8,1991,Free D.C!
+eXoDOS,fronline,4347,6.6,1994,Front Lines
+eXoDOS,frontier,351,6.9,1995,Frontier: First Encounters
+eXoDOS,frontir2,802,7.2,1993,Frontier: Elite II
+eXoDOS,FtballG,2919,6.8,1995,Football Glory
+eXoDOS,fuck1,7021,3.9,1998,Fuck Quest
+eXoDOS,fullt,940,8.2,1995,Full Throttle
+eXoDOS,FutureDi,40554,6.8,1995,Future Dimension
+eXoDOS,FuzzysWo,1138,6.7,1995,Fuzzy's World Of Miniature Space Golf
+eXoDOS,FWars,2205,6.6,1990,Future Wars: Adventures In Time
+eXoDOS,FXFighte,3900,7.6,1995,FX Fighter
+eXoDOS,Galactix,737,6.6,1992,Galactix (1992)
+eXoDOS,gatesf,429,7.3,1991,Gateway to the Savage Frontier
+eXoDOS,gateway,317,7.9,1992,Frederik Pohl's Gateway
+eXoDOS,gateway2,318,7.7,1993,Gateway II: Homeworld
+eXoDOS,GATO,224,6.0,1984,GATO
+eXoDOS,Gauntlet,1837,6.9,1988,Gauntlet
+eXoDOS,geisha,3844,5.1,1990,Geisha
+eXoDOS,genderwr,4605,6.5,1996,Gender Wars
+eXoDOS,genem,1121,7.1,1996,Gene Machine
+eXoDOS,genewars,2753,6.9,1996,Genewars
+eXoDOS,ghenkhn,1926,7.4,1989,Genghis Khan (1989)
+eXoDOS,ghenkhn2,1927,7.0,1993,Genghis Khan II: Clan of the Gray Wolf
+eXoDOS,Ghostbu2,481,5.7,1989,Ghostbusters II
+eXoDOS,GhostsNG,582,5.6,1987,Ghosts 'N Goblins
+eXoDOS,gk1,116,8.5,1993,Gabriel Knight: Sins of the Fathers
+eXoDOS,GK2,118,8.2,1995,The Beast Within: A Gabriel Knight Mystery
+eXoDOS,globconq,7519,7.0,1992,Global Conquest
+eXoDOS,globeffe,13808,7.0,1992,Global Effect
+eXoDOS,gloriana,3816,7.2,1997,Gloriana
+eXoDOS,gnb1na,5241,7.4,1992,Great Naval Battles I: North Atlantic 1939-43
+eXoDOS,gnb2g,5268,7.8,1994,Great Naval Battles Vol. II: Guadalcanal 1942-43
+eXoDOS,gnb3fp,5269,7.7,1995,"Great Naval Battles Vol. III: Fury in the Pacific, 1941-44"
+eXoDOS,gnb4bs,4837,6.9,1995,"Great Naval Battles Vol. IV: Burning Steel, 1939-1942"
+eXoDOS,Goal!,11222,7.0,1993,Goal!
+eXoDOS,gob1,1154,7.3,1991,Gobliiins
+eXoDOS,gob2,2625,7.3,1993,Gobliins 2: The Prince Buffoon
+eXoDOS,gob3,2870,7.8,1994,Goblins Quest 3
+eXoDOS,Gods,501,7.6,1992,Gods
+eXoDOS,godthund,1019,7.4,1993,God of Thunder
+eXoDOS,goldamer,1451,6.7,1989,Gold of the Americas: The Conquest of the New World
+eXoDOS,GoldenAx,199,7.3,1990,Golden Axe
+eXoDOS,GoldenEa,54825,6.3,1991,Golden Eagle
+eXoDOS,GoldRush,440,7.2,1988,Gold Rush!
+eXoDOS,GoneFish,19557,6.3,1994,Gone Fishin'
+eXoDOS,GPrix2,1493,8.4,1996,Grand Prix II
+eXoDOS,GPrixC,1446,7.3,1988,Grand Prix Circuit
+eXoDOS,GPrixU,321,6.3,1992,Grand Prix Unlimited
+eXoDOS,grandchs,55732,7.4,1992,Grandmaster Chess
+eXoDOS,greatesc,3521,6.1,1987,The Great Escape
+eXoDOS,GSHP2KCD,891,7.8,1993,Gunship 2000 (CD-ROM Edition)
+eXoDOS,GTA,417,7.6,1997,Grand Theft Auto & GTA: London
+eXoDOS,GTRacing,18622,6.3,1997,GT Racing 97
+eXoDOS,guild,1323,7.2,1987,The Guild of Thieves
+eXoDOS,Gunboat,10921,6.9,1990,Gunboat
+eXoDOS,Gunship,335,7.3,1986,Gunship
+eXoDOS,GutsnGar,31185,5.9,1997,Guts 'n' Garters in DNA Danger
+eXoDOS,GuySpyan,6716,6.0,1992,Guy Spy and the Crystals of Armageddon
+eXoDOS,hammgod,4108,7.0,1994,Hammer of the Gods
+eXoDOS,hannibal,9931,7.0,1993,Hannibal
+eXoDOS,HardBall,4885,7.7,1995,HardBall 5
+eXoDOS,Hardline,1792,5.9,1996,Hardline
+eXoDOS,hardnova,4076,6.9,1990,Hard Nova
+eXoDOS,harhavoc,4346,6.5,1991,Hare Raising Havoc
+eXoDOS,Harley-D,4518,5.8,1989,Harley-Davidson: The Road to Sturgis
+eXoDOS,harpoon,8308,7.9,1989,Harpoon
+eXoDOS,harpoon2,27106,7.5,1996,Harpoon II: Admiral's Edition
+eXoDOS,HARVEST,324,6.6,1996,Harvester
+eXoDOS,HBall3,2622,7.2,1992,HardBall III
+eXoDOS,HBall4,2623,7.2,1994,HardBall 4
+eXoDOS,heaveart,1974,7.1,1992,Heaven & Earth
+eXoDOS,heimdal2,1135,6.7,1994,Heimdall 2: Into the Hall of Worlds
+eXoDOS,heimdall,2072,6.8,1992,Heimdall
+eXoDOS,heirthro,4858,6.4,1994,Heirs to the Throne
+eXoDOS,hell,1824,6.7,1994,Hell: A Cyberpunk Thriller
+eXoDOS,Hellfire,795,5.4,1995,Hellfire Zone
+eXoDOS,Heretic,21987,7.9,1994,Heretic
+eXoDOS,HereticS,1929,7.6,1996,Heretic: Shadow of the Serpent Riders
+eXoDOS,Heroesof,3941,6.3,1992,The Heroes of the 357th
+eXoDOS,herolanc,3601,6.1,1989,Heroes of the Lance
+eXoDOS,heromm,668,7.4,1995,Heroes of Might and Magic
+eXoDOS,heromm2d,1513,8.3,1998,Heroes of Might and Magic II (Deluxe Edition)
+eXoDOS,heroques,1316,6.3,1991,HeroQuest
+eXoDOS,HexenBey,1938,7.7,1995,Hexen: Beyond Heretic
+eXoDOS,hexxagn,1039,7.0,1993,Hexxagon
+eXoDOS,hexxagn2,1047,6.9,1993,Hexxagon II
+eXoDOS,hexxhere,2042,6.7,1994,Hexx: Heresy of the Wizard
+eXoDOS,HGG,88,7.8,1984,The Hitchhiker's Guide to the Galaxy
+eXoDOS,hhijinx,470,7.3,1987,Hollywood Hijinx
+eXoDOS,Hi-Octan,2208,7.5,1995,Hi-Octane
+eXoDOS,hiddagen,4963,7.5,1989,Hidden Agenda
+eXoDOS,HighwayH,1076,6.2,1995,Highway Hunter
+eXoDOS,hillsfar,506,6.3,1989,Hillsfar
+eXoDOS,HINDTheR,620,7.7,1996,HIND: The Russian Combat Helicopter Simulation
+eXoDOS,hiredgun,6742,7.1,1993,Hired Guns
+eXoDOS,hist1914,5815,8.0,1993,The Great War 1914-1918
+eXoDOS,hkmahpro,2479,7.1,1992,Hong Kong Mahjong Pro
+eXoDOS,hoboken,1559,8.0,1994,Superhero League of Hoboken
+eXoDOS,hoc,164,7.5,1991,Heart of China
+eXoDOS,HocusPoc,515,7.0,1994,Hocus Pocus
+eXoDOS,HoleN1,23664,6.6,1989,Hole-In-One Miniature Golf
+eXoDOS,holilemm,1604,7.4,1993,Holiday Lemmings (Complete Pack)
+eXoDOS,HomeAlon,9063,6.5,1991,Home Alone
+eXoDOS,hook,20230,6.8,1992,Hook
+eXoDOS,HorrorZo,595,5.8,1990,Horror Zombies from the Crypt
+eXoDOS,hoylebk1,759,7.0,1989,Hoyle Official Book of Games: Volume 1
+eXoDOS,hoylebk3,2124,6.9,1991,Hoyle Official Book of Games: Volume 3
+eXoDOS,hseastra,4256,6.5,1995,High Seas Trader
+eXoDOS,hugo2,1158,5.9,1991,Hugo II: Whodunit?
+eXoDOS,hugo3jd,4962,6.2,1992,Hugo III: Jungle of Doom
+eXoDOS,HugoHous,1023,5.9,1990,Hugo's House of Horrors
+eXoDOS,humans,6733,7.4,1992,The Humans
+eXoDOS,HURL,3350,6.5,1995,H.U.R.L.
+eXoDOS,hyper3D,5715,7.8,1995,Hyper 3-D Pinball
+eXoDOS,Hyperspe,3429,6.7,1991,Hyperspeed
+eXoDOS,ibrain,1524,7.6,1992,The Island of Dr. Brain
+eXoDOS,IBWoR,10397,6.0,1997,Iron & Blood: Warriors of Ravenloft
+eXoDOS,Iceman,436,6.5,1989,Codename: ICEMAN
+eXoDOS,iF-16Fig,641,7.2,1997,IF-16 Fighting Falcon
+eXoDOS,Ignition,807,7.7,1997,Ignition
+eXoDOS,igor,2170,7.1,1995,Igor: Objective Uikokahonia
+eXoDOS,ihnmaims,617,7.5,1995,"I Have No Mouth, and I Must Scream"
+eXoDOS,imperig,280,6.9,1997,Imperium Galactica
+eXoDOS,ImpRom96,6300,6.5,1996,Imperium Romanum
+eXoDOS,inca1,4198,7.0,1992,Inca (1992)
+eXoDOS,inca2,4553,6.8,1994,Inca II: Nations of Immortality
+eXoDOS,Indianap,5,7.6,1989,Indianapolis 500: The Simulation
+eXoDOS,IndiJTD,1838,5.6,1988,Indiana Jones and the Temple of Doom
+eXoDOS,indy4,316,8.6,1992,Indiana Jones and the Fate of Atlantis
+eXoDOS,IndyCarR,983,8.1,1993,IndyCar Racing
+eXoDOS,IndyCR2,4082,7.8,1996,IndyCar Racing II
+eXoDOS,IndyCru,534,7.9,1989,Indiana Jones and the Last Crusade: The Graphic Adventure
+eXoDOS,InExtrem,3292,6.1,1993,In Extremis
+eXoDOS,Inferno,3409,7.5,1994,Inferno
+eXoDOS,infidel,62,6.9,1983,Infidel
+eXoDOS,IniJLCA,1146,5.4,1989,Indiana Jones and the Last Crusade: The Action Game
+eXoDOS,InnerWor,30009,7.4,1996,Inner Worlds
+eXoDOS,inordes,40552,5.7,1995,Inordinate Desire
+eXoDOS,Internat,40955,4.9,1996,International Moto X
+eXoDOS,Interpha,14569,7.6,1989,Interphase
+eXoDOS,IntOGC,18446,6.4,1993,International Open Golf Championship
+eXoDOS,IntotheE,294,6.1,1987,Into the Eagle's Nest
+eXoDOS,intovoid,4728,5.7,1997,Into the Void
+eXoDOS,IntTennO,4446,6.8,1994,International Tennis Open
+eXoDOS,IronAssa,27730,6.7,1995,Iron Assault
+eXoDOS,ironcros,4800,6.4,1994,Iron Cross
+eXoDOS,IronMan,9650,6.3,1996,Iron Man / X-O Manowar in Heavy Metal
+eXoDOS,ISHAR1,1003,7.4,1992,Ishar: Legend of the Fortress
+eXoDOS,ISHAR2,7701,7.2,1993,Ishar 2: Messengers of Doom
+eXoDOS,ISHAR3,7702,6.4,1994,Ishar 3: The Seven Gates of Infinity
+eXoDOS,ishidows,4253,7.2,1990,Ishido: The Way of Stones
+eXoDOS,isledead,6379,4.8,1993,Isle of the Dead
+eXoDOS,ite,4008,7.3,1994,Inherit the Earth: Quest for the Orb
+eXoDOS,iuc,2086,6.5,1993,Innocent Until Caught
+eXoDOS,iuc2,2091,6.9,1995,Innocent Until Caught 2: Presumed Guilty
+eXoDOS,IvanIro,4444,7.1,1990,Ivan 'Ironman' Stewart's Super Off Road
+eXoDOS,JackG18,7988,7.4,1988,Jack Nicklaus' Greatest 18 Holes of Major Championship Golf
+eXoDOS,JackGCD,3688,6.8,1992,Jack Nicklaus Golf & Course Design: Signature Edition
+eXoDOS,JackUGCD,1275,6.3,1990,Jack Nicklaus' Unlimited Golf & Course Design
+eXoDOS,jaggall,1038,8.0,1995,Jagged Alliance
+eXoDOS,jaggalld,2457,7.7,1996,Jagged Alliance: Deadly Games
+eXoDOS,JamesPon,581,6.9,1993,James Pond 2: Codename: RoboCod
+eXoDOS,JazzCD,10516,7.5,1994,Jazz Jackrabbit CD-ROM
+eXoDOS,JazzJack,902,7.7,1994,Jazz Jackrabbit
+eXoDOS,JCAH64D,2711,8.3,1997,Jane's Combat Simulations: AH-64D Longbow Gold
+eXoDOS,JCATF,1563,7.3,1997,Jane's Combat Simulations: Advanced Tactical Fighters - Gold Edition
+eXoDOS,jcshogun,1241,7.0,1989,James Clavell's Shogun (1989)
+eXoDOS,Jetpack,10449,7.2,1993,Jetpack
+eXoDOS,Jetstrik,10758,5.4,1994,Jetstrike
+eXoDOS,JFight2O,5216,7.8,1990,JetFighter II: Advanced Tactical Fighter
+eXoDOS,JFight3C,5219,7.1,1997,JetFighter III Platinum
+eXoDOS,JFightFB,4744,6.8,1998,JetFighter: Full Burn
+eXoDOS,JFighttA,5214,7.3,1988,JetFighter: The Adventure
+eXoDOS,JillgU,775,7.2,1992,Jill of the Jungle: Jill Goes Underground
+eXoDOS,JillJung,774,6.8,1992,Jill of the Jungle
+eXoDOS,JillStP,776,7.1,1992,Jill of the Jungle: Jill Saves the Prince
+eXoDOS,JimmyCon,5873,7.0,1991,Jimmy Connors Pro Tennis Tour
+eXoDOS,JimmyWhi,7528,7.3,1991,Jimmy White's 'Whirlwind' Snooker
+eXoDOS,Jjet,886,7.2,1990,Jumpjet
+eXoDOS,JoeMacCa,888,6.8,1991,Joe & Mac: Caveman Ninja
+eXoDOS,JoeMonta,7555,7.0,1990,Joe Montana Football
+eXoDOS,JohnnyBa,31064,6.5,1996,Johnny Bazookatone
+eXoDOS,jonefast,370,7.3,1992,Jones in the Fast Lane (Enhanced CD-ROM)
+eXoDOS,jorlando,3133,7.3,1997,Jack Orlando
+eXoDOS,jourqb,1240,6.9,1989,Journey: The Quest Begins
+eXoDOS,jrrtf1,3870,6.9,1990,"J.R.R. Tolkien's The Lord of the Rings, Vol. I"
+eXoDOS,jrrtf2,1480,6.4,1992,"J.R.R. Tolkien's The Lord of the Rings, Vol. II: The Two Towers"
+eXoDOS,jrrtror,9404,6.9,1991,J.R.R. Tolkien's Riders of Rohan
+eXoDOS,jrrtwime,1477,6.6,1989,J.R.R. Tolkien's War in Middle Earth
+eXoDOS,JudgeDre,7151,5.5,1997,Judge Dredd
+eXoDOS,JungleSt,792,7.0,1995,Jungle Strike
+eXoDOS,Jurassic,2913,7.1,1993,Jurassic Park
+eXoDOS,juraswar,23036,6.5,1997,Jurassic War
+eXoDOS,k2shad,6945,5.8,1996,Kingdom II: Shadoan
+eXoDOS,ka50hoku,26054,7.0,1995,Ka-50 Hokum
+eXoDOS,Kajko,42485,5.8,1995,Kajko i Kokosz
+eXoDOS,Karateka,1268,6.9,1986,Karateka
+eXoDOS,kasparov,4406,7.4,1993,Kasparov's Gambit
+eXoDOS,KCD,6099,7.6,1992,B.A.T. 2: The Koshan Conspiracy
+eXoDOS,kchicago,26,6.4,1987,The King of Chicago
+eXoDOS,KckOff97,11451,6.8,1997,Kick Off 97
+eXoDOS,KeithVa,3849,7.1,1989,Keith Van Eron's Pro Soccer
+eXoDOS,KensLaby,388,5.4,1993,Ken's Labyrinth
+eXoDOS,keysmara,1031,5.9,1990,The Keys to Maramon
+eXoDOS,KGB,2894,7.2,1992,KGB
+eXoDOS,KickOff,12603,6.6,1996,Kick Off 96
+eXoDOS,KickOff2,2790,6.2,1990,Kick Off 2
+eXoDOS,Kiloblas,1074,5.5,1992,Kiloblaster
+eXoDOS,kingboun,1473,6.7,1990,King's Bounty
+eXoDOS,kinggerm,38642,6.4,1994,Kingdoms of Germany
+eXoDOS,kingmagi,678,6.9,1996,Kingdom O' Magic
+eXoDOS,kingmake,11794,6.8,1994,Kingmaker
+eXoDOS,KingpinA,27383,5.8,1995,Kingpin: Arcade Sports Bowling
+eXoDOS,Kingsoft,1729,6.8,1988,Kings of the Beach
+eXoDOS,kingtabl,13626,6.6,1993,King's Table: The Legend of Ragnarok
+eXoDOS,kknd,520,7.1,1997,KKND: Krush Kill 'N Destroy
+eXoDOS,kmoon,850,8.2,1994,Under a Killing Moon
+eXoDOS,KnightFo,54063,6.3,1989,Knight Force
+eXoDOS,Knightso,28,6.2,1990,Knights of the Sky
+eXoDOS,knitleg,1572,6.6,1989,Knights of Legend
+eXoDOS,KOff94,12831,6.1,1994,Kick Off 3
+eXoDOS,KQ1,122,6.8,1987,King's Quest I: Quest for the Crown (1987)
+eXoDOS,KQ12001,6418,6.9,2001,King's Quest I: Quest for the Crown (2001 Remake)
+eXoDOS,kq1vga,439,6.6,1990,King's Quest I: Quest for the Crown (SCI Remake)
+eXoDOS,KQ2,123,6.7,1987,King's Quest II: Romancing the Throne
+eXoDOS,KQ3,126,7.4,1986,King's Quest III: To Heir is Human
+eXoDOS,KQ4,129,7.4,1988,King's Quest IV: The Perils of Rosella
+eXoDOS,KQ5,130,7.7,1990,King's Quest V: Absence Makes the Heart Go Yonder!
+eXoDOS,KQ6CD,131,8.2,1992,"King's Quest VI: Heir Today, Gone Tomorrow"
+eXoDOS,KQ7,135,7.2,1994,King's Quest VII: The Princeless Bride
+eXoDOS,krondor,285,7.9,1993,Betrayal at Krondor
+eXoDOS,kronolog,4861,5.4,1993,Kronolog: The Nazi Paradox
+eXoDOS,KryptonE,3281,7.1,1996,Krypton Egg
+eXoDOS,Kult,562,6.7,1989,Chamber of the Sci-Mutant Priestess
+eXoDOS,kxentar,1665,7.1,1994,Knights of Xentar
+eXoDOS,kyra1,394,7.6,1992,The Legend of Kyrandia: Book One
+eXoDOS,kyra2,871,8.2,1994,The Legend of Kyrandia: Book Two - The Hand of Fate
+eXoDOS,kyra3,872,7.7,1994,The Legend of Kyrandia: Book Three - Malcolm's Revenge
+eXoDOS,LABlaste,41025,4.7,1996,L.A. Blaster
+eXoDOS,labtime,2441,6.8,1993,The Labyrinth of Time
+eXoDOS,Lakersve,614,7.0,1989,Lakers versus Celtics and the NBA Playoffs
+eXoDOS,lalaw,32088,6.3,1992,L.A. Law: The Computer Game
+eXoDOS,Lamborgh,783,6.2,1992,Lamborghini: American Challenge
+eXoDOS,landd1,109,7.3,1988,Life & Death
+eXoDOS,landd2,4474,7.5,1990,Life & Death II: The Brain
+eXoDOS,lasesqua,180,7.1,1992,Laser Squad
+eXoDOS,LastRite,6383,5.3,1997,Last Rites
+eXoDOS,lawnmow,898,6.6,1993,The Lawnmower Man
+eXoDOS,lba,748,8.3,1994,Relentless: Twinsen's Adventure
+eXoDOS,lbow1,461,7.6,1989,Laura Bow 1: The Colonel's Bequest
+eXoDOS,leatherg,480,6.1,1992,Leather Goddesses of Phobos 2: Gas Pump Girls Meet the Pulsating Inconvenience from Planet X!
+eXoDOS,legacy,697,7.5,1993,The Legacy: Realm of Terror
+eXoDOS,Legendof,55488,6.1,1993,Legend of Myra
+eXoDOS,legval,2041,6.8,1992,Legends of Valour
+eXoDOS,lemm2,1603,7.7,1993,Lemmings 2: The Tribes
+eXoDOS,lemm3,1752,7.5,1994,The Lemmings Chronicles
+eXoDOS,lemm3d,2926,7.3,1995,Lemmings 3D
+eXoDOS,lemmings,683,7.8,1991,Lemmings
+eXoDOS,lemperer,1930,6.5,1991,L'Empereur
+eXoDOS,lethalt,1866,5.9,1993,Lethal Tender
+eXoDOS,LethalWe,6956,6.1,1992,Lethal Weapon
+eXoDOS,LewLeon,58976,7.1,1997,Leo the Lion
+eXoDOS,lexicros,750,7.1,1991,Lexi-Cross
+eXoDOS,lexpress,1172,7.9,1997,The Last Express
+eXoDOS,lhouse,266,7.0,1996,Lighthouse: The Dark Being
+eXoDOS,LHXAttac,615,7.8,1990,LHX: Attack Chopper
+eXoDOS,Liero,2411,7.4,1998,Liero
+eXoDOS,Lightspe,1681,6.8,1990,Lightspeed
+eXoDOS,LinksLS1,6208,8.2,1996,Links LS 1997
+eXoDOS,LinksThe,492,7.6,1990,Links: The Challenge of Golf
+eXoDOS,Lion,4479,7.1,1995,Lion
+eXoDOS,LLGD,491,7.3,1997,Lands of Lore: Guardians of Destiny
+eXoDOS,LLToC,846,8.3,1993,Lands of Lore: The Throne of Chaos
+eXoDOS,lmanking,3173,6.5,1990,Les Manley In: Search For The King
+eXoDOS,lmanla,3351,7.0,1991,Les Manley In: Lost In L.A.
+eXoDOS,Lnks386C,3757,8.2,1995,Links 386 CD
+eXoDOS,Loadstar,9066,5.6,1995,Loadstar: The Legend of Tully Bodine
+eXoDOS,Locus,4654,4.9,1995,Locus
+eXoDOS,LodeRu83,243,7.3,1983,Lode Runner
+eXoDOS,LodeRu94,1131,7.0,1994,Lode Runner: The Legend Returns
+eXoDOS,logical,541,7.1,1991,Log!cal
+eXoDOS,Lollypop,4808,7.5,1994,Lollypop
+eXoDOS,LOM3,3820,6.3,1995,Lords of Midnight
+eXoDOS,longbow,1967,7.9,1991,Conquests of the Longbow: The Legend of Robin Hood
+eXoDOS,loom,176,8.0,1990,Loom
+eXoDOS,lordofrm,4303,7.3,1994,Lords of the Realm
+eXoDOS,lordorm2,998,7.5,1996,Lords of the Realm II
+eXoDOS,losteden,1054,7.3,1995,Lost Eden
+eXoDOS,losttime,6098,7.0,1993,Lost in Time
+eXoDOS,LotusThe,2020,7.3,1993,Lotus: The Ultimate Challenge
+eXoDOS,LowBlow,2017,6.5,1990,Low Blow
+eXoDOS,LSL1,379,7.7,1987,Leisure Suit Larry in the Land of the Lounge Lizards
+eXoDOS,LSL2,409,7.1,1988,Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)
+eXoDOS,LSL3,412,7.4,1989,Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals
+eXoDOS,LSL5,408,7.1,1991,Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work
+eXoDOS,LSL6CD,407,7.6,1993,Leisure Suit Larry 6: Shape Up or Slip Out!
+eXoDOS,lure,1134,7.0,1992,Lure of the Temptress
+eXoDOS,lurkingh,475,7.5,1987,The Lurking Horror
+eXoDOS,m1tank,1499,7.9,1989,M1 Tank Platoon
+eXoDOS,Mach3,249,6.7,1987,Mach 3
+eXoDOS,machprin,3902,7.3,1995,Machiavelli The Prince
+eXoDOS,MaddenNF,3004,7.5,1996,Madden NFL '97
+eXoDOS,MadDogII,857,6.6,1994,Mad Dog II: The Lost Gold
+eXoDOS,MadDogMc,457,6.2,1993,Mad Dog McCree
+eXoDOS,MadMix,203,6.7,1988,Mad Mix Game
+eXoDOS,madtv,2831,7.6,1991,Mad TV
+eXoDOS,madtv2,3819,6.4,1996,Mad TV 2
+eXoDOS,maelstro,1864,5.8,1992,Maelstrom
+eXoDOS,magcand1,1025,6.9,1989,The Magic Candle
+eXoDOS,magcand2,1032,6.8,1991,The Magic Candle II: The Four and Forty
+eXoDOS,magcand3,8098,6.4,1992,The Magic Candle III
+eXoDOS,MagCarp,361,8.3,1995,Magic Carpet Plus
+eXoDOS,MagCarp2,790,8.2,1995,Magic Carpet 2: The Netherworlds
+eXoDOS,MagicPoc,508,7.4,1992,Magic Pockets
+eXoDOS,MajorStr,235,6.9,1993,Major Stryker
+eXoDOS,Malicefo,6140,8.1,1997,Malice: 23rd Century Ultraconversion for Quake
+eXoDOS,ManchUPL,16109,6.6,1994,Manchester United Premier League Champions
+eXoDOS,ManchUtD,13154,7.1,1994,Manchester United: The Double
+eXoDOS,ManicKar,2563,6.9,1996,Manic Karts
+eXoDOS,ManOfWar,3002,5.4,1997,Man of War
+eXoDOS,marbmast,11651,7.6,1997,Marble Master
+eXoDOS,MarcoPol,7735,5.3,1995,Marco Polo
+eXoDOS,MarioAnd,27804,6.7,1991,Mario Andretti's Racing Challenge
+eXoDOS,MarioTea,3914,6.3,1992,Mario Teaches Typing
+eXoDOS,martianm,222,7.4,1991,Martian Memorandum
+eXoDOS,massdest,9081,6.5,1997,Mass Destruction
+eXoDOS,mastmagi,200,7.7,1994,Master of Magic
+eXoDOS,mastori,212,7.3,1993,Master of Orion
+eXoDOS,mastori2,182,7.9,1996,Master of Orion II: Battle at Antares
+eXoDOS,MathResc,3100,7.0,1992,Math Rescue
+eXoDOS,max,249397,8.0,1996,M.A.X.: Mechanized Assault & Exploration
+eXoDOS,MCKids,12794,5.9,1992,M.C. Kids
+eXoDOS,mcritic,1651,8.0,1995,Mission Critical
+eXoDOS,MDK,344,8.2,1997,MDK
+eXoDOS,MechW2M,1710,8.1,1996,MechWarrior 2: Mercenaries
+eXoDOS,megafort,5039,7.5,1991,Megafortress
+eXoDOS,megaloma,2464,6.9,1992,Mega lo Mania
+eXoDOS,MegaMan,889,5.2,1990,Mega Man
+eXoDOS,MegaManX,1334,7.2,1995,Mega Man X
+eXoDOS,MegaRac2,1049,6.5,1996,MegaRace 2
+eXoDOS,MegaRace,592,6.8,1994,MegaRace
+eXoDOS,MegaTra1,426,6.9,1990,MegaTraveller 1: The Zhodani Conspiracy
+eXoDOS,MegaTra2,2060,6.9,1991,MegaTraveller 2: Quest for the Ancients
+eXoDOS,menough,29122,4.3,1994,Man Enough
+eXoDOS,menzo,1375,6.9,1994,Menzoberranzan
+eXoDOS,mercprin,4354,7.4,1993,Merchant Prince
+eXoDOS,MetalGea,3092,6.6,1990,Metal Gear
+eXoDOS,MetalLac,10776,5.9,1993,Metal & Lace: The Battle of the Robo Babes
+eXoDOS,MetalMut,607,7.1,1991,Metal Mutant
+eXoDOS,MetltecB,1401,6.8,1994,Metaltech: Battledrome
+eXoDOS,MetltecE,1402,7.3,1994,Metaltech: Earthsiege
+eXoDOS,MFofGo,50077,7.4,1991,The Many Faces of Go
+eXoDOS,MH1,24,6.5,1988,Manhunter: New York
+eXoDOS,MH2,25,6.4,1989,Manhunter 2: San Francisco
+eXoDOS,mi1,616,8.6,1990,The Secret of Monkey Island
+eXoDOS,mi2,289,8.5,1991,Monkey Island 2: LeChuck's Revenge
+eXoDOS,MichaelJ,4919,7.0,1993,Michael Jordan in Flight
+eXoDOS,MicrCos,2098,5.9,1994,Microcosm
+eXoDOS,MicroMa2,627,7.3,1995,Micro Machines 2: Turbo Tournament
+eXoDOS,MicroMac,3887,6.9,1994,Micro Machines
+eXoDOS,Midwinte,1479,7.3,1989,Midwinter
+eXoDOS,MiG-29Fu,23350,7.0,1991,MiG-29 Fulcrum
+eXoDOS,MiG-29MS,23784,6.6,1991,MiG-29M Super Fulcrum
+eXoDOS,MillAlDe,688,6.2,1995,Millennia: Altered Destinies
+eXoDOS,Millenni,10796,6.5,1991,Millennium: Return to Earth
+eXoDOS,mindvoy,94,7.7,1985,A Mind Forever Voyaging
+eXoDOS,misland,2567,7.3,1990,Maupiti Island
+eXoDOS,MK,599,7.7,1994,Mortal Kombat
+eXoDOS,MK2,600,7.6,1994,Mortal Kombat II
+eXoDOS,MK3,601,7.5,1995,Mortal Kombat 3
+eXoDOS,MKTril,2036,7.5,1997,Mortal Kombat Trilogy
+eXoDOS,MM2,1620,7.1,1988,Might and Magic II: Gates to Another World
+eXoDOS,MM3,1621,8.1,1991,Might and Magic III: Isles of Terra
+eXoDOS,MM4,3423,7.8,1992,Might and Magic IV: Clouds of Xeen
+eXoDOS,MM5,3424,7.8,1993,Might and Magic V: Darkside of Xeen
+eXoDOS,MM6,4321,7.6,1994,Might and Magic: World of Xeen
+eXoDOS,MMansion,714,7.6,1988,Maniac Mansion
+eXoDOS,moebius,1623,6.6,1987,Moebius: The Orb of Celestial Harmony
+eXoDOS,MonsterB,1008,7.1,1993,Monster Bash
+eXoDOS,MonteRet,5878,6.9,1998,Montezuma's Return
+eXoDOS,MontyPyt,1482,6.5,1991,Monty Python's Flying Circus
+eXoDOS,Monument,2529,6.7,1991,Monuments of Mars
+eXoDOS,moonahdk,2702,7.3,1992,Moonstone: A Hard Days Knight
+eXoDOS,moonmist,1364,7.3,1986,Moonmist
+eXoDOS,Moonwalk,1412,5.7,1989,Moonwalker
+eXoDOS,MortalCo,10260,5.9,1995,Mortal Coil: Adrenalin Intelligence
+eXoDOS,MotorCit,10122,7.7,1994,Motor City
+eXoDOS,MSFlght4,2103,7.3,1989,Microsoft Flight Simulator (v4.0)
+eXoDOS,MSFlght5,1674,7.1,1995,Microsoft Flight Simulator (v5.1)
+eXoDOS,MSSpace,2102,6.9,1994,Microsoft Space Simulator
+eXoDOS,mstreets,221,7.6,1989,Mean Streets
+eXoDOS,MUDS-Mea,1771,7.5,1990,M.U.D.S: Mean Ugly Dirty Sport
+eXoDOS,mufairy,6880,7.5,1991,Mixed-Up Fairy Tales
+eXoDOS,mugoose1,758,7.2,1987,Mixed-Up Mother Goose
+eXoDOS,MutantPe,1281,6.0,1996,Mutant Penguins
+eXoDOS,MuzzleVe,4736,6.7,1996,Muzzle Velocity
+eXoDOS,mwarrior,105,7.2,1989,MechWarrior
+eXoDOS,mysttow,1882,7.0,1994,Mystic Towers
+eXoDOS,NAM,1015,5.0,1998,NAM
+eXoDOS,NASCAR,1571,7.9,1994,NASCAR Racing
+eXoDOS,NASCAR2,1607,7.8,1996,NASCAR Racing 2
+eXoDOS,National,2406,6.1,1993,National Lampoon's Chess Maniac 5 Billion and 1
+eXoDOS,NavyStri,2566,6.6,1996,Navy Strike
+eXoDOS,NBAJamTo,2981,7.3,1995,NBA Jam Tournament Edition
+eXoDOS,NBALiv95,2507,8.1,1995,NBA Live 95
+eXoDOS,NBALiv96,8867,7.9,1996,NBA Live 96
+eXoDOS,NBALive9,3112,7.8,1996,NBA Live 97
+eXoDOS,NCAACham,4796,6.9,1996,NCAA Championship Basketball
+eXoDOS,NCAARod2,4703,7.2,1994,NCAA: Road to the Final Four 2
+eXoDOS,nemesisw,3413,7.3,1996,Nemesis: The Wizardry Adventure
+eXoDOS,nethack,820,7.3,1987,NetHack
+eXoDOS,NetQRACC,3132,7.2,1996,Network Q RAC Rally Championship
+eXoDOS,NetworkQ,27962,7.3,1993,Network Q RAC Rally
+eXoDOS,netzone,22009,6.2,1996,NET:Zone
+eXoDOS,Neuro,687,6.6,1989,Neuromancer
+eXoDOS,NFLCoac,59698,6.9,1993,NFL Coaches Club Football
+eXoDOS,NFLQBC96,9660,7.1,1995,NFL Quarterback Club 96
+eXoDOS,NHL94,42100,8.0,1993,NHL Hockey
+eXoDOS,NHL95,265,8.1,1994,NHL Hockey 95
+eXoDOS,NHL96,112,8.0,1995,NHL 96
+eXoDOS,NHL97,4772,8.2,1996,NHL 97
+eXoDOS,NigelMan,14681,5.2,1993,Nigel Mansell's World Championship
+eXoDOS,NightRai,197,6.6,1992,Night Raid
+eXoDOS,NightShi,1508,7.1,1990,Night Shift
+eXoDOS,Nihilist,40975,6.1,1996,Nihilist
+eXoDOS,Ninja,1050,6.1,1986,Ninja
+eXoDOS,NinjaGa2,2466,6.9,1991,Ninja Gaiden II: The Dark Sword of Chaos
+eXoDOS,NIRA,37774,6.0,1999,NIRA: Intense Import Drag Racing
+eXoDOS,Nitemar,2595,5.1,1994,Nitemare 3D
+eXoDOS,noctis,7484,7.3,2001,Noctis
+eXoDOS,noctrop,1511,7.1,1994,Noctropolis
+eXoDOS,NoGreate,2895,6.6,1991,No Greater Glory: The American Civil War
+eXoDOS,Nomad93,2855,7.2,1993,Nomad
+eXoDOS,nordbert,472,7.2,1987,Nord and Bert Couldn't Make Head or Tail of It
+eXoDOS,NORMAL,1999,7.4,1996,Normality
+eXoDOS,NorsebyN,3215,7.0,1997,Norse by Norse West: The Return of the Lost Vikings
+eXoDOS,NorthSo,6926,6.6,1990,North & South
+eXoDOS,Nova9Ret,2731,7.4,1991,Nova 9: The Return of Gir Draxon
+eXoDOS,Novastor,271,7.2,1994,Novastorm
+eXoDOS,Novatron,1465,5.9,1982,Novatron
+eXoDOS,NuclearW,206,6.8,1989,Nuclear War
+eXoDOS,OceanTra,2289,6.7,1996,Ocean Trader
+eXoDOS,Oddworld,1058,8.3,1997,Oddworld: Abe's Oddysee
+eXoDOS,Offensiv,30897,5.6,1996,Offensive
+eXoDOS,OilsWell,1416,5.9,1990,Oil's Well (1990)
+eXoDOS,OlympicG,13832,5.9,1996,Olympic Games: Atlanta 1996
+eXoDOS,OlympicS,42340,6.0,1996,Olympic Soccer
+eXoDOS,One-NilS,558,6.3,1992,One-Nil Soccer Manager
+eXoDOS,OneMustF,234,7.7,1994,One Must Fall 2097
+eXoDOS,OneStepB,8996,7.2,1993,One Step Beyond
+eXoDOS,ONSIDECo,20281,6.9,1996,ONSIDE Complete Soccer
+eXoDOS,OntheBal,21960,8.0,1993,On the Ball: World Cup Edition
+eXoDOS,OpBodyC,1828,4.8,1994,Operation Body Count
+eXoDOS,OpCrusad,4440,7.4,1994,Operation Crusader
+eXoDOS,OpEuroPV,1934,5.8,1994,Operation Europe: Path to Victory 1939-45
+eXoDOS,OpWolf,3475,6.6,1989,Operation Wolf
+eXoDOS,oregont,746,7.0,1990,The Oregon Trail
+eXoDOS,Origamo,23888,6.5,1994,Origamo
+eXoDOS,orionc,3250,6.2,1995,The Orion Conspiracy
+eXoDOS,Oscar,6076,6.6,1994,Oscar
+eXoDOS,ostealth,2236,7.0,1990,007 James Bond: The Stealth Affair
+eXoDOS,OTB,2791,7.5,1994,On the Ball
+eXoDOS,OutofThi,564,8.2,1991,Out of this World
+eXoDOS,OutRun,16,6.8,1989,Out Run
+eXoDOS,Overki92,917,6.4,1992,OverKill (1992)
+eXoDOS,Overlord,4032,6.8,1990,Overlord (1990)
+eXoDOS,ovrlrd94,513,7.5,1994,Overlord (1994)
+eXoDOS,OxydMag,70233,7.2,1993,Oxyd Magnum!
+eXoDOS,PacificS,2123,7.3,1994,Pacific Strike
+eXoDOS,Pacin-T,1137,7.4,1994,Pac-In-Time
+eXoDOS,Paganitz,911,6.9,1991,Paganitzu
+eXoDOS,PaladinI,10064,5.5,1992,Paladin II
+eXoDOS,pandora,1454,8.4,1996,The Pandora Directive
+eXoDOS,Pango,56670,7.2,1983,Pango
+eXoDOS,PanzerGe,1021,7.6,1994,Panzer General
+eXoDOS,Paperboy,4577,6.3,1988,Paperboy
+eXoDOS,Paraglid,25637,4.7,1991,Paragliding
+eXoDOS,passass,9501,6.2,1997,Perfect Assassin
+eXoDOS,PattonSt,9637,6.3,1991,Patton Strikes Back: The Battle of the Bulge
+eXoDOS,PBWiz2k,23212,6.9,1996,Pinball Wizard 2000
+eXoDOS,pepper,6312,7.5,1993,Pepper's Adventures in Time
+eXoDOS,PerfectG,2645,7.0,1994,Perfect General II
+eXoDOS,PerfGen,4060,7.2,1991,The Perfect General
+eXoDOS,permday,119966,7.0,2001,Permanent Daylight
+eXoDOS,PeterPan,7092,6.6,1993,Peter Pan: A Story Painting Adventure
+eXoDOS,PeteSamp,7250,7.0,1997,Pete Sampras Tennis 97
+eXoDOS,PGA486,4439,7.5,1994,PGA Tour Golf 486
+eXoDOS,PGAEurop,140766,7.7,1996,PGA European Tour
+eXoDOS,PGATour9,20476,7.8,1995,PGA Tour 96
+eXoDOS,PGATourG,452,7.6,1990,PGA Tour Golf
+eXoDOS,phantas2,1216,6.8,1996,Phantasmagoria 2: A Puzzle of Flesh
+eXoDOS,phantasi,647,6.4,1987,Phantasie
+eXoDOS,Phantasm,1164,6.7,1995,Phantasmagoria
+eXoDOS,PharaohT,3200,6.3,1990,Pharaoh's Tomb
+eXoDOS,phearts,473,7.3,1987,Plundered Hearts
+eXoDOS,phobos1,31,7.4,1986,Leather Goddesses of Phobos
+eXoDOS,pice,376,7.3,1995,Prisoner of Ice
+eXoDOS,PinballW,24135,5.9,1995,Pinball World
+eXoDOS,pinblld,703,7.4,1993,Pinball Dreams
+eXoDOS,pinblld2,2105,7.2,1994,Pinball Dreams II
+eXoDOS,pinbllf,571,8.1,1994,Pinball Fantasies
+eXoDOS,pinblli,573,7.6,1995,Pinball Illusions
+eXoDOS,pinbllm,6873,7.2,1995,Pinball Mania
+eXoDOS,PipeDrea,2112,7.1,1989,Pipe Dream
+eXoDOS,Pirates,166,7.7,1993,Pirates! Gold
+eXoDOS,PitFigh,1266,5.2,1991,Pit-Fighter
+eXoDOS,PizzaTyc,1827,7.0,1994,Pizza Tycoon
+eXoDOS,plan9,1293,6.7,1992,Plan 9 From Outer Space
+eXoDOS,planedge,765,7.4,1991,Planet's Edge: The Point of no Return
+eXoDOS,planetf,51,7.5,1983,Planetfall
+eXoDOS,PlanetS,4799,6.1,1994,Planet Soccer
+eXoDOS,PlayerMa,175146,5.6,1995,Player Manager 2
+eXoDOS,polanie,27959,6.6,1996,Polanie
+eXoDOS,pooldark,505,7.3,1991,Pools of Darkness
+eXoDOS,poolrad,502,7.2,1988,Pool of Radiance
+eXoDOS,Popcorn,204,6.8,1988,Popcorn
+eXoDOS,PoPosit,6433,7.3,1996,Team F1
+eXoDOS,Populous,613,7.0,1989,Populous
+eXoDOS,Populs2,1727,7.5,1991,Populous II: Trials of the Olympian Gods
+eXoDOS,portal,2164,6.7,1986,Portal
+eXoDOS,PowDrive,13017,6.1,1995,Power Drive
+eXoDOS,Powerdro,23104,7.1,1990,Powerdrome
+eXoDOS,PowerF1,14819,7.0,1997,Power F1
+eXoDOS,PowerMon,1993,7.4,1992,PowerMonger
+eXoDOS,PowSlav,101485,6.2,1996,Powerslave
+eXoDOS,Ppersia,196,8.2,1990,Prince of Persia
+eXoDOS,PPersia2,78,7.7,1993,Prince of Persia 2: The Shadow & The Flame
+eXoDOS,PPGolf,4752,5.5,1995,Picture Perfect Golf
+eXoDOS,PQ1,146,7.3,1987,Police Quest: In Pursuit of the Death Angel
+eXoDOS,PQ1_VGA,2031,7.3,1992,Police Quest: In Pursuit of the Death Angel (SCI Remake)
+eXoDOS,PQ2,147,7.2,1988,Police Quest 2: The Vengeance
+eXoDOS,PQ3,148,7.4,1991,Police Quest 3: The Kindred
+eXoDOS,PQ4,149,6.9,1993,Police Quest 4: Open Season
+eXoDOS,pqswat,150,6.7,1995,Police Quest: SWAT
+eXoDOS,PrayforD,4537,6.1,1996,Pray For Death
+eXoDOS,Predator,6174,5.6,1991,Predator 2
+eXoDOS,Prehist2,525,7.6,1993,Prehistorik 2
+eXoDOS,Prehisto,524,7.1,1991,Prehistorik
+eXoDOS,PrimalRa,5565,7.3,1995,Primal Rage
+eXoDOS,Priv2SE,363,7.6,1996,Privateer 2: The Darkening
+eXoDOS,PrmMan2,8201,7.3,1993,Premier Manager 2
+eXoDOS,PrmMan3,9417,7.1,1994,Premier Manager 3
+eXoDOS,Professi,41210,6.4,1997,Professional Underground League of Pain
+eXoDOS,ProjectP,5607,7.7,1997,Project Paradise
+eXoDOS,ProjectX,7515,6.5,1994,Project-X
+eXoDOS,prophsha,6065,6.9,1992,Prophecy Of The Shadow
+eXoDOS,ProPinTS,676,7.9,1997,Pro Pinball: Timeshock!
+eXoDOS,ProPinW,3935,7.7,1995,Pro Pinball: The Web
+eXoDOS,ProstGra,20599,5.9,1998,Prost Grand Prix 1998
+eXoDOS,Proto,6041,7.3,1995,Prototype
+eXoDOS,protost,3448,6.6,1993,Protostar: War on the Frontier
+eXoDOS,psychicd,3503,5.7,1995,Psychic Detective
+eXoDOS,psychoif,2364,4.3,1988,Psycho
+eXoDOS,PsychoPi,4944,7.8,1995,Psycho Pinball
+eXoDOS,PTT,12590,6.9,1989,Pro Tennis Tour
+eXoDOS,Pushover,1777,7.9,1992,Pushover
+eXoDOS,puttmoon,1198,7.6,1993,Putt-Putt Goes to the Moon
+eXoDOS,puttpara,1017,7.3,1992,Putt-Putt Joins the Parade
+eXoDOS,Pyrotech,1276,6.7,1995,Pyrotechnica
+eXoDOS,QADQuint,20298,5.4,1996,QAD: Quintessential Art of Destruction
+eXoDOS,qeye,2220,6.9,1998,Queen: The eYe
+eXoDOS,QG1NEW,16075,7.9,1992,Quest for Glory I: So You Want To Be A Hero (SCI Remake)
+eXoDOS,QG1OLD,168,8.2,1989,Quest for Glory: So You Want to Be a Hero
+eXoDOS,QG2,169,7.8,1990,Quest For Glory II: Trial By Fire
+eXoDOS,QG3E,173,7.7,1992,Quest For Glory III: Wages of War
+eXoDOS,QG4CD,119,7.7,1993,Quest For Glory IV: Shadows of Darkness
+eXoDOS,Quadrax,25831,7.0,1994,Quadrax
+eXoDOS,Quake,374,8.1,1996,Quake
+eXoDOS,Quarant,96,6.9,1994,Quarantine
+eXoDOS,Quarant2,2740,6.7,1996,Quarantine II: Road Warrior
+eXoDOS,QuarterP,37188,5.7,1993,QuarterPole
+eXoDOS,RadixBey,932,6.1,1995,Radix: Beyond the Void
+eXoDOS,RadWarri,583,5.6,1987,Rad Warrior
+eXoDOS,RagstoRi,15388,7.2,1993,Rags to Riches: The Financial Market Simulation
+eXoDOS,rama,1255,7.2,1996,Rama
+eXoDOS,Rampage,124,6.6,1988,Rampage
+eXoDOS,Rampart,3345,7.4,1992,Rampart
+eXoDOS,RaptorCa,511,7.9,1994,Raptor: Call of the Shadows
+eXoDOS,rarkani1,3437,7.4,1992,Realms of Arkania: Blade of Destiny
+eXoDOS,rarkani3,3439,7.6,1996,Realms of Arkania III: Shadows over Riva
+eXoDOS,Rastan,1883,6.6,1990,Rastan
+eXoDOS,RAVAGER,3279,7.2,1994,Dark Sun II: Wake of the Ravager
+eXoDOS,ravenlo2,3314,7.6,1995,Ravenloft: Stone Prophet
+eXoDOS,ravenlof,3315,7.5,1994,Ravenloft: Strahd's Possession
+eXoDOS,Rayman,2247,7.9,1996,Rayman
+eXoDOS,rdragon,98,7.6,1990,Rise of the Dragon
+eXoDOS,ReachFtS,2789,6.9,1993,Reach for the Skies
+eXoDOS,Realmsof,913,7.4,1995,Realms of Chaos
+eXoDOS,RECALL,4651,4.9,1996,Dive: The Conquest of Silver Eye
+eXoDOS,RedBaron,1766,7.7,1990,Red Baron
+eXoDOS,RedGhost,30310,5.3,1995,Red Ghost
+eXoDOS,RedneckD,4125,4.6,1997,Redneck Deer Huntin'
+eXoDOS,RedRam,936,7.3,1997,Redneck Rampage
+eXoDOS,RedRamRA,2427,6.9,1998,Redneck Rampage Rides Again
+eXoDOS,RedStorm,1655,7.4,1989,Red Storm Rising
+eXoDOS,ReLoade,5984,5.4,1997,Re-Loaded
+eXoDOS,RenBfJS,701,6.7,1995,Renegade: Battle for Jacob's Star
+eXoDOS,Resurrec,6764,6.8,1996,Resurrection: Rise 2
+eXoDOS,Retribut,10736,6.5,1994,Retribution
+eXoDOS,Reunion,597,7.1,1994,Reunion
+eXoDOS,Revoluti,6765,4.9,1996,Revolution X
+eXoDOS,rexneb,539,7.2,1992,Rex Nebular and the Cosmic Gender Bender
+eXoDOS,RickDan2,605,6.9,1990,Rick Dangerous 2
+eXoDOS,RickDang,2932,6.0,1989,Rick Dangerous
+eXoDOS,riddle,1996,7.9,1995,Ripley's Believe It or Not!: The Riddle of Master Lu
+eXoDOS,RING,34735,4.6,1996,Ring Cycle
+eXoDOS,ripper,3198,7.3,1996,Ripper
+eXoDOS,RiseotR,1533,5.3,1994,Rise of the Robots
+eXoDOS,RiskyWoo,2063,6.8,1992,Risky Woods
+eXoDOS,roadwar,1728,6.9,1987,Roadwar 2000
+eXoDOS,robinson,4797,6.9,1994,Robinson's Requiem
+eXoDOS,RoboCop,1409,6.3,1989,RoboCop (1989)
+eXoDOS,roboody,1608,7.3,1985,Robot Odyssey
+eXoDOS,rockrang,45,6.9,1988,Rocket Ranger
+eXoDOS,rockstar,548,7.7,1989,Rockstar!
+eXoDOS,rogue,1743,7.0,1984,Rogue
+eXoDOS,Rom3K3,1928,7.7,1993,Romance of the Three Kingdoms III: Dragon of Destiny
+eXoDOS,romepath,2232,6.8,1993,Rome: Pathway to Power
+eXoDOS,ROTH,1418,8.0,1996,Realms of the Haunting
+eXoDOS,RotTDW,418,7.3,1995,Rise of the Triad: Dark War
+eXoDOS,RoyalFlu,40534,6.6,1994,Royal Flush
+eXoDOS,rphantom,2011,7.0,1993,Return of the Phantom
+eXoDOS,RugbyWor,5883,7.1,1995,Rugby World Cup 95
+eXoDOS,RuleEng1,24516,6.7,1991,Rules of Engagement
+eXoDOS,RuleEng2,8089,6.6,1993,Rules of Engagement 2
+eXoDOS,rw1,2559,6.6,1992,Ringworld: Revenge of the Patriarch
+eXoDOS,rw2,4552,6.3,1994,Return to Ringworld
+eXoDOS,rzork,1219,6.9,1993,Return to Zork
+eXoDOS,SabansIz,8572,5.7,1997,Saban's Iznogoud
+eXoDOS,Saboteur,251,5.9,1987,Saboteur II
+eXoDOS,SabreTea,1474,6.2,1994,Sabre Team
+eXoDOS,samnmax,745,8.4,1993,Sam & Max Hit the Road
+eXoDOS,Sandwarr,8164,6.3,1997,Sandwarriors
+eXoDOS,SangoFig,1384,7.5,1993,Sango Fighter
+eXoDOS,santaelk,4802,6.4,1996,Santa Fe Mysteries: The Elk Moon Murder
+eXoDOS,SavageWa,1971,6.1,1995,Savage Warriors
+eXoDOS,sc101,1027,7.6,1990,Spellcasting 101: Sorcerers Get All The Girls
+eXoDOS,sc201,1083,7.3,1991,Spellcasting 201: The Sorcerer's Appliance
+eXoDOS,sc301,1028,7.4,1992,Spellcasting 301: Spring Break
+eXoDOS,scomet,132,7.6,1994,Call of Cthulhu: Shadow of the Comet
+eXoDOS,Scorched,402,7.5,1991,Scorched Earth
+eXoDOS,Scorcher,2935,5.9,1996,Scorcher
+eXoDOS,Screamer,621,7.7,1995,Screamer
+eXoDOS,Screamr2,375,7.6,1996,Screamer 2
+eXoDOS,ScrmRal,2973,7.8,1997,Screamer Rally
+eXoDOS,SeaLegen,4786,6.4,1996,Sea Legends
+eXoDOS,SealTeam,1488,7.3,1993,SEAL Team
+eXoDOS,seastalk,63,6.6,1984,Seastalker: Dive Deep into Danger
+eXoDOS,SecretAg,982,7.0,1992,Secret Agent
+eXoDOS,secsilbl,504,6.6,1990,Secret of The Silver Blades
+eXoDOS,SecWepCD,228,7.6,1991,Secret Weapons of the Luftwaffe
+eXoDOS,SeekandD,1360,7.1,1995,Seek and Destroy
+eXoDOS,SensEC92,13071,7.1,1993,Sensible Soccer: European Champions - 92/93 Edition
+eXoDOS,SensGolf,2530,5.3,1994,Sensible Golf
+eXoDOS,SensWoS,2945,7.5,1995,Sensible World of Soccer
+eXoDOS,senti,4063,4.5,1997,Sentient
+eXoDOS,sentw1fm,755,7.4,1988,Sentinel Worlds I: Future Magic
+eXoDOS,SerfCity,425,7.9,1994,Serf City: Life is Feudal
+eXoDOS,Settlr2G,20461,8.1,1997,The Settlers II: Gold Edition
+eXoDOS,SevenCit,1740,6.7,1993,Seven Cities of Gold: Commemorative Edition
+eXoDOS,SF,9465,5.6,1988,Street Fighter
+eXoDOS,SF2,6239,5.6,1992,Street Fighter II
+eXoDOS,shadcast,550,7.7,1993,ShadowCaster
+eXoDOS,shadland,14455,6.9,1992,Shadowlands
+eXoDOS,ShadowKn,1952,6.9,1990,Shadow Knights
+eXoDOS,ShadowPr,9598,6.9,1993,Shadow President
+eXoDOS,ShadowWa,387,7.6,1997,Shadow Warrior
+eXoDOS,shadyser,1653,6.4,1993,The Shadow of Yserbius
+eXoDOS,shannara,3208,7.5,1995,Shannara
+eXoDOS,Shattere,3875,7.5,1996,Shattered Steel
+eXoDOS,shcd1,392,7.1,1991,Sherlock Holmes: Consulting Detective Volume I
+eXoDOS,shcd2,16290,6.5,1992,Sherlock Holmes: Consulting Detective Volume II
+eXoDOS,shcd3,22096,6.9,1993,Sherlock Holmes: Consulting Detective Volume III
+eXoDOS,shcrt,4407,7.6,1996,The Lost Files of Sherlock Holmes: The Case of the Rose Tattoo
+eXoDOS,shcss,3441,8.0,1992,The Lost Files of Sherlock Holmes: The Case of the Serrated Scalpel
+eXoDOS,Shellsho,27903,5.8,1996,Shellshock
+eXoDOS,ShermanM,14566,6.7,1989,Sherman M4
+eXoDOS,Shinobi,1884,5.8,1989,Shinobi
+eXoDOS,Shnghai2,2055,8.0,1990,Shanghai II: Dragon's Eye
+eXoDOS,shrcj,479,7.2,1988,Sherlock: The Riddle of the Crown Jewels
+eXoDOS,Shufflep,3507,6.7,1989,Shufflepuck Cafe
+eXoDOS,ShuttleT,9967,6.3,1992,Shuttle: The Space Flight Simulator
+eXoDOS,SidAls,3116,7.9,1993,Sid & Al's Incredible Toons
+eXoDOS,Siege92,5205,7.0,1992,Siege
+eXoDOS,signsun,17380,5.4,1997,Sign of the Sun
+eXoDOS,SilHnt,5356,7.6,1996,Silent Hunter
+eXoDOS,Silpheed,167,7.4,1989,Silpheed
+eXoDOS,SilServ,1812,7.3,1985,Silent Service
+eXoDOS,SilServ2,261,7.7,1990,Silent Service II
+eXoDOS,Silverba,274,6.9,1993,Silverball
+eXoDOS,SILVERLD,22013,5.1,1995,Silverload
+eXoDOS,simant,1809,7.3,1991,SimAnt
+eXoDOS,SimCity,848,7.7,1989,SimCity
+eXoDOS,SimCity2,657,8.1,1995,SimCity 2000: CD Collection
+eXoDOS,SimCityE,1222,7.5,1993,SimCity Enhanced CD-ROM
+eXoDOS,simearth,1835,7.4,1990,Sim Earth: The Living Planet
+eXoDOS,SimFarm,1845,6.7,1993,Sim Farm
+eXoDOS,SimIsle,3618,7.5,1995,SimIsle: Missions in the Rainforest
+eXoDOS,SimLife,1045,6.4,1992,SimLife
+eXoDOS,simon1,495,8.1,1993,Simon the Sorcerer
+eXoDOS,simon2,1851,7.9,1995,"Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe"
+eXoDOS,SimpArc,2111,6.8,1991,The Simpsons Arcade Game
+eXoDOS,SimpBvS,4386,6.4,1991,The Simpsons: Bart vs. the Space Mutants
+eXoDOS,SkateorD,48,6.3,1988,Skate or Die
+eXoDOS,SkiorDie,496,7.4,1990,Ski or Die
+eXoDOS,SkyNET,1012,7.5,1996,SkyNET
+eXoDOS,SkyRds,1007,7.2,1993,SkyRoads
+eXoDOS,SkyRdsX,1111,7.1,1994,SkyRoads: Xmas Special
+eXoDOS,SlamCity,10487,6.0,1995,Slam City with Scottie Pippen
+eXoDOS,SlamNJam,6569,6.3,1997,Slam 'N Jam '96 featuring Magic & Kareem
+eXoDOS,Sleepwal,12765,5.8,1993,Sleepwalker
+eXoDOS,SlicksnS,855,7.2,1993,Slicks 'n' Slide
+eXoDOS,Slipstre,642,7.3,1995,Slipstream 5000
+eXoDOS,SMCivili,585,8.1,1991,Sid Meier's Civilization
+eXoDOS,SMColoni,366,8.0,1994,Sid Meier's Colonization
+eXoDOS,SMRailT,70,7.9,1990,Sid Meier's Railroad Tycoon
+eXoDOS,SMRailTD,4037,7.9,1993,Sid Meier's Railroad Tycoon Deluxe
+eXoDOS,SoccerKi,529,7.6,1995,Soccer Kid
+eXoDOS,SoD3D,311,7.5,1992,Spear of Destiny
+eXoDOS,softporn,138980,6.2,1981,Softporn Adventure
+eXoDOS,SokoBan,1715,7.6,1987,Soko-Ban
+eXoDOS,solarwin,915,7.3,1993,Solar Winds: Galaxy & The Escape
+eXoDOS,solijour,1986,7.1,1992,Solitaire's Journey
+eXoDOS,SolverT,4834,6.0,2001,Solver: The Bank Quest
+eXoDOS,Sopwith,1380,6.6,1984,Sopwith
+eXoDOS,sorc,57,7.2,1984,Sorcerer
+eXoDOS,sorceria,1010,6.9,1990,Sorcerian
+eXoDOS,spac1889,1738,6.6,1990,Space 1889
+eXoDOS,SpaceCru,2593,6.3,1992,Space Crusade
+eXoDOS,SpaceDud,9487,5.3,1996,Space Dude
+eXoDOS,SpaceHar,1434,6.2,1989,Space Harrier
+eXoDOS,SpaceJam,33110,5.9,1996,Space Jam
+eXoDOS,spacemax,55339,7.3,1992,Space M+A+X (1992)
+eXoDOS,SpacePir,769,5.7,1994,Space Pirates
+eXoDOS,SpaceRac,250,7.2,1988,Space Racer
+eXoDOS,spacrogu,1635,7.5,1989,Space Rogue
+eXoDOS,SpcHulk,1484,7.0,1993,Space Hulk
+eXoDOS,SpecialF,5816,7.1,1992,Special Forces
+eXoDOS,Speedbl,1466,7.0,1988,Speedball
+eXoDOS,Speedbl2,273,7.1,1991,Speedball 2: Brutal Deluxe
+eXoDOS,SpeedRac,23227,6.6,1993,Speed Racer in The Challenge of Racer X
+eXoDOS,SpeedRag,4405,4.8,1996,SpeedRage
+eXoDOS,spelbrek,58,6.9,1985,Spellbreaker
+eXoDOS,speljamp,2687,6.9,1992,Spelljammer: Pirates of Realmspace
+eXoDOS,Spellcro,3450,6.8,1997,Spellcross
+eXoDOS,SperStaH,5587,7.4,1987,Superstar Ice Hockey
+eXoDOS,spiradv,6371,7.1,1991,Spirit of Adventure
+eXoDOS,spirexc,2539,7.3,1990,Spirit Of Excalibur
+eXoDOS,Splitter,41079,6.3,1997,Splitterwelten
+eXoDOS,Spot90,13124,7.4,1990,Spot
+eXoDOS,SPUD1,7914,5.9,1996,Spud!
+eXoDOS,spycraft,966,7.6,1996,Spycraft: The Great Game
+eXoDOS,SQ1VGA,187,7.5,1991,Space Quest I: Roger Wilco in the Sarien Encounter (SCI Remake)
+eXoDOS,SQ2,128,7.0,1987,Space Quest II: Vohaul's Revenge
+eXoDOS,SQ3,142,7.8,1989,Space Quest III: The Pirates of Pestulon
+eXoDOS,SQ4,143,7.7,1991,Space Quest IV: Roger Wilco and the Time Rippers
+eXoDOS,SSCAE,1963,6.8,1990,Super Solvers: Challenge of the Ancient Empires
+eXoDOS,SSF2,10119,6.2,1996,Super Street Fighter II
+eXoDOS,SSF2T,1159,8.0,1995,Super Street Fighter II Turbo
+eXoDOS,SSN21Se,1685,7.6,1994,SSN-21 Seawolf
+eXoDOS,SSPTrist,27816,6.0,1991,Solid State Pinball: Tristan
+eXoDOS,SStrDust,6761,7.1,1996,Super Stardust
+eXoDOS,st25,952,7.6,1992,Star Trek: 25th Anniversary
+eXoDOS,STAR,3438,7.8,1994,Realms of Arkania II: Star Trail
+eXoDOS,StarComm,1280,6.2,1997,Star Command: Revolution
+eXoDOS,StarCon,205,7.2,1990,Star Control
+eXoDOS,StarCon2,179,7.9,1992,Star Control II
+eXoDOS,StarCon3,125,6.4,1996,Star Control 3
+eXoDOS,starcros,59,7.4,1982,Starcross
+eXoDOS,StarCrus,1490,7.6,1994,Star Crusader
+eXoDOS,StarFlt1,2580,7.7,1985,Star Fleet I: The War Begins!
+eXoDOS,StarFlt2,3410,6.2,1989,Star Fleet II: Krellan Commander
+eXoDOS,starfly,115,8.0,1986,Starflight
+eXoDOS,starfly2,85,7.4,1989,Starflight 2: Trade Routes of the Cloud Nebula
+eXoDOS,StarGene,739,6.7,1996,Star General
+eXoDOS,Stargoos,836,6.9,1989,Stargoose Warrior
+eXoDOS,Stargunn,922,7.0,1996,Stargunner
+eXoDOS,StarLegi,4336,6.4,1992,Star Legions
+eXoDOS,Starlord,3430,7.1,1993,Starlord (1993)
+eXoDOS,StarRang,17417,6.5,1995,Star Rangers
+eXoDOS,StarReac,7688,6.6,1994,Star Reach
+eXoDOS,StarWars,3929,6.7,1988,Star Wars
+eXoDOS,statfall,478,7.6,1987,Stationfall
+eXoDOS,stds9har,2254,6.6,1996,Star Trek: Deep Space Nine - Harbinger
+eXoDOS,Stellar7,938,7.0,1990,Stellar 7
+eXoDOS,stjudge,3492,8.1,1993,Star Trek: Judgment Rites
+eXoDOS,stjudgec,948,5.9,1995,Star Trek: Judgment Rites (Limited CD-ROM Collector's Edition)
+eXoDOS,StlPan1,2690,8.0,1995,Steel Panthers
+eXoDOS,StlPan2,2724,7.4,1996,Steel Panthers II - Modern Battles
+eXoDOS,StlPan3,2775,6.8,1997,Steel Panthers III: Brigade Command - 1939-1999
+eXoDOS,stonkeep,1876,7.6,1995,Stonekeep
+eXoDOS,STORM96,49823,6.5,1996,S.T.O.R.M.
+eXoDOS,StormMas,1949,6.8,1992,Storm Master
+eXoDOS,Stormovi,8401,7.2,1990,Stormovik: SU-25 Soviet Attack Fighter
+eXoDOS,StreetRa,7163,7.1,1997,Street Racer
+eXoDOS,StreetRo,447,6.4,1991,Street Rod 2: The Next Generation
+eXoDOS,STrekPin,2297,5.7,1998,Star Trek Pinball
+eXoDOS,STrekV,1660,6.3,1989,Star Trek V: The Final Frontier
+eXoDOS,Strider,3762,5.8,1989,Strider
+eXoDOS,Strife,960,7.2,1996,Strife
+eXoDOS,StrikCo,1365,7.9,1993,Strike Commander
+eXoDOS,StrikeAc,7118,7.1,1990,Strike Aces
+eXoDOS,StrikeBa,40859,6.6,1996,Strike Base
+eXoDOS,Striker1,12380,7.1,1993,Striker (1992)
+eXoDOS,Striker9,4151,6.8,1995,Striker '95
+eXoDOS,StrikeSq,9899,5.6,1993,Strike Squad
+eXoDOS,Strikr96,4759,6.2,1996,Striker '96
+eXoDOS,Strongho,482,7.3,1993,Stronghold
+eXoDOS,StrtRods,434,7.0,1989,Street Rod
+eXoDOS,stunity,957,8.0,1995,Star Trek: The Next Generation - A Final Unity
+eXoDOS,StuntDri,6903,7.4,1990,Stunt Driver
+eXoDOS,StuntIsl,885,7.7,1992,Stunt Island
+eXoDOS,Stunts,329,7.8,1990,Stunts
+eXoDOS,StuntTra,782,6.6,1989,Stunt Track Racer
+eXoDOS,Subtrade,10140,7.1,1992,Subtrade: Return to Irata
+eXoDOS,SubwarCD,2806,7.9,1994,Subwar 2050 (CD-ROM)
+eXoDOS,Supaplex,2106,7.9,1991,Supaplex
+eXoDOS,Superfro,7463,6.8,1994,Superfrog
+eXoDOS,SuperKar,3272,7.6,1995,SuperKarts
+eXoDOS,SuperTet,606,7.2,1991,Super Tetris
+eXoDOS,SurfaceT,4536,5.3,1996,Surface Tension
+eXoDOS,suspect,93,7.3,1984,Suspect
+eXoDOS,suspende,60,7.3,1983,Suspended: A Cryogenic Nightmare
+eXoDOS,SWDForc,500,8.2,1995,Star Wars: Dark Forces
+eXoDOS,SWIV3D,771,7.1,1996,SWIV 3D
+eXoDOS,SwordofA,3852,7.2,1989,Sword of Aragon
+eXoDOS,Swordoft,246,7.6,1990,Sword of the Samurai
+eXoDOS,SWRA,272,7.2,1993,Star Wars: Rebel Assault
+eXoDOS,SWRA2,5800,7.6,1995,Star Wars: Rebel Assault II - The Hidden Empire
+eXoDOS,SWTieCD,706,8.3,1995,Star Wars: TIE Fighter (Collector's CD-ROM)
+eXoDOS,SWXWCD,536,8.1,1994,Star Wars: X-Wing (Collector's CD-ROM)
+eXoDOS,Syndicat,281,8.1,1994,Syndicate Plus
+eXoDOS,SyndWars,551,7.9,1996,Syndicate Wars
+eXoDOS,synner,9029,6.4,1996,Synnergist
+eXoDOS,SystemSh,681,8.3,1994,System Shock
+eXoDOS,syyrah,7693,6.2,1997,Syyrah: The Warp Hunter
+eXoDOS,t2chess,2525,4.9,1993,Terminator 2: Judgment Day - Chess Wars
+eXoDOS,TacManag,16608,7.0,1994,Tactical Manager
+eXoDOS,tagent,6423,7.4,1995,Teenagent
+eXoDOS,TaitosSu,3881,6.0,1991,Taito's Super Space Invaders
+eXoDOS,takebevh,25499,5.0,1991,The Taking of Beverly Hills
+eXoDOS,TankComm,30365,6.7,1995,Tank Commander
+eXoDOS,TankTheM,1626,7.2,1989,Tank: The M1A1 Abrams Battle Tank Simulation
+eXoDOS,TaskForc,401,7.2,1992,Task Force 1942
+eXoDOS,TeamYank,6240,6.9,1990,Team Yankee
+eXoDOS,TegelsM,11769,5.9,1992,Tegel's Mercenaries
+eXoDOS,Tempest2,927,6.8,1996,Tempest 2000
+eXoDOS,TennisEl,25802,6.5,1997,Tennis Elbow
+eXoDOS,Term2029,3303,7.2,1994,The Terminator 2029 - Deluxe CD Edition
+eXoDOS,TermFS,2239,7.3,1995,The Terminator: Future Shock
+eXoDOS,Terminat,1447,6.4,1991,Terminator 2: Judgment Day
+eXoDOS,TermRamp,2520,6.9,1993,The Terminator: Rampage
+eXoDOS,TermVel,635,7.5,1995,Terminal Velocity
+eXoDOS,TerraNov,516,8.1,1996,Terra Nova: Strike Force Centauri
+eXoDOS,Tesserae,8002,7.2,1993,Tesserae
+eXoDOS,Tetris86,6209,7.6,1986,Tetris (1986)
+eXoDOS,Tetris87,1630,7.6,1987,Tetris (1987)
+eXoDOS,TFX,773,8.0,1993,TFX
+eXoDOS,TGame92,8810,4.9,1992,The Games '92: España
+eXoDOS,TGameSmC,2109,7.5,1992,The Games: Summer Challenge
+eXoDOS,TGameSmE,7040,7.5,1988,The Games: Summer Edition
+eXoDOS,TGameWnC,2110,7.3,1991,The Games: Winter Challenge
+eXoDOS,th!nk,55365,7.1,1992,Th!nk Cross
+eXoDOS,TheaDeth,20615,5.9,1994,Theatre of Death
+eXoDOS,Theatreo,34155,6.3,1997,Theatre of Pain
+eXoDOS,TheaWar,2786,6.8,1992,Theatre of War
+eXoDOS,TheCarlL,454,6.7,1992,The Carl Lewis Challenge
+eXoDOS,TheCatac,410,6.5,1992,The Catacomb Abyss
+eXoDOS,theclue,2568,7.1,1994,The Clue!
+eXoDOS,TheCoolC,6989,6.7,1992,The Cool Croc Twins
+eXoDOS,TheCycle,43,7.0,1989,The Cycles: International Grand Prix Racing
+eXoDOS,TheEvenM,3169,7.6,1993,The Even More Incredible Machine
+eXoDOS,TheFanta,3142,6.3,1994,The Fantastic Adventures of Dizzy
+eXoDOS,TheFordS,1073,5.5,1987,The Ford Simulator
+eXoDOS,TheFortr,4041,5.6,1994,The Fortress of Dr. Radiaki
+eXoDOS,TheGrand,2647,7.1,1994,The Grandest Fleet
+eXoDOS,TheHidde,3800,6.3,1994,The Hidden Below
+eXoDOS,TheHorde,6142,7.7,1994,The Horde
+eXoDOS,thehulk,1943,6.0,1984,Questprobe featuring The Hulk
+eXoDOS,TheirFin,227,7.8,1989,Their Finest Hour: The Battle of Britain
+eXoDOS,TheLastB,767,6.1,1994,The Last Bounty Hunter
+eXoDOS,TheLastN,1423,7.2,1988,The Last Ninja
+eXoDOS,TheLionK,2077,7.8,1994,The Lion King
+eXoDOS,TheLostV,1547,7.9,1993,The Lost Vikings
+eXoDOS,ThemHosp,674,7.9,1997,Theme Hospital
+eXoDOS,ThemPark,675,7.8,1994,Theme Park
+eXoDOS,ThePatri,5949,7.4,1993,The Patrician
+eXoDOS,ThePlayr,11857,6.8,1989,The Playroom
+eXoDOS,ThePunis,120,6.6,1990,The Punisher
+eXoDOS,ThePureW,2779,6.4,1995,The Pure Wargame
+eXoDOS,TheRaven,9043,6.1,1995,The Raven Project
+eXoDOS,TheRocke,527,6.7,1991,The Rocketeer
+eXoDOS,TheScott,10382,6.8,1995,The Scottish Open: Virtual Golf
+eXoDOS,TheTermi,1778,6.3,1991,The Terminator
+eXoDOS,TheThree,27,7.1,1987,The Three Stooges
+eXoDOS,TheWarCo,28272,5.6,1995,The War College: Universal Military Simulator 3
+eXoDOS,Thexder,49,7.0,1987,Thexder
+eXoDOS,Thunders,8448,7.3,1995,Thunderstrike 2
+eXoDOS,ThunStri,5831,7.6,1990,Thunderstrike
+eXoDOS,TimeComm,342,7.6,1996,Time Commando
+eXoDOS,timegate,4622,7.3,1995,Time Gate: Knight's Chase
+eXoDOS,timelore,762,7.1,1988,Times of Lore
+eXoDOS,timmorta,2532,7.3,1991,The Immortal
+eXoDOS,TIncM1,2473,7.7,1993,The Incredible Machine
+eXoDOS,TIncM2,1605,8.0,1994,The Incredible Machine 2
+eXoDOS,Titusthe,211,7.1,1992,Titus the Fox: To Marrakech and Back
+eXoDOS,Tlandry,27738,6.2,1993,Tom Landry Strategy Football
+eXoDOS,TMNT,6932,5.5,1989,Teenage Mutant Ninja Turtles
+eXoDOS,TNFS,2177,8.0,1995,The Need for Speed
+eXoDOS,TNFSSE,654,7.8,1996,The Need for Speed: Special Edition
+eXoDOS,TombRaiG,348,7.9,1998,Tomb Raider Gold
+eXoDOS,Tongueof,1067,6.8,1989,Tongue of the Fatman
+eXoDOS,TonyLaRu,3616,7.6,1993,Tony La Russa Baseball II
+eXoDOS,TonyLRUB,22175,7.2,1991,Tony La Russa's Ultimate Baseball
+eXoDOS,Toobin,4644,6.9,1989,Toobin'
+eXoDOS,TOONSTRK,518,8.0,1996,Toonstruck
+eXoDOS,TopGunFi,1109,7.1,1996,Top Gun: Fire at Will!
+eXoDOS,torin,1228,7.6,1995,Torin's Passage
+eXoDOS,TORNADO,6297,7.7,1993,Tornado
+eXoDOS,TotalCon,40940,6.0,1996,Total Control
+eXoDOS,TotalFo,23163,6.6,1996,Total Football Management
+eXoDOS,touche,1114,7.0,1995,Touché: The Adventures of the Fifth Musketeer
+eXoDOS,TowerTop,3874,7.6,1988,Tower Toppler
+eXoDOS,towsouls,40783,5.6,1995,Tower of Souls
+eXoDOS,tquest,1026,7.9,1991,Timequest
+eXoDOS,TrackAtt,3454,6.5,1996,Track Attack
+eXoDOS,TrafficD,300,6.9,1994,Traffic Department 2192
+eXoDOS,Transarc,3932,7.2,1993,Arctic Baron (Transarctica)
+eXoDOS,Transpor,2283,8.3,1994,Transport Tycoon
+eXoDOS,transyl1,133318,6.1,1986,Transylvania
+eXoDOS,TranTDLX,535,7.8,1995,Transport Tycoon Deluxe
+eXoDOS,TreasSav,507,7.1,1992,Treasures of the Savage Frontier
+eXoDOS,TRedOct,2210,5.3,1990,The Hunt for Red October (1990)
+eXoDOS,trinity,477,7.6,1986,Trinity
+eXoDOS,TriplePl,10409,7.5,1996,Triple Play 97
+eXoDOS,Trolls,6522,7.3,1992,Trolls
+eXoDOS,TstDriv,107,6.6,1987,Test Drive
+eXoDOS,TstDriv2,2107,6.7,1991,Test Drive II: The Collection
+eXoDOS,TstDriv3,158,6.9,1990,Test Drive III: The Passion
+eXoDOS,TstDrivO,1298,6.5,1997,Test Drive: Off-Road
+eXoDOS,tsummon,800,6.9,1992,The Summoning
+eXoDOS,Tube,2233,7.0,1995,Tube
+eXoDOS,TubularW,1560,7.1,1994,Tubular Worlds
+eXoDOS,TUCKER,4364,5.8,1996,Bud Tucker in Double Trouble
+eXoDOS,TunnelB1,5301,6.8,1996,Tunnel B1
+eXoDOS,tunntrol,3398,7.5,1990,Tunnels & Trolls: Crusaders of Khazan
+eXoDOS,Turrican,6468,7.3,1995,Turrican II: The Final Fight
+eXoDOS,Twilit2k,2476,7.2,1991,Twilight: 2000
+eXoDOS,twinsen,1765,8.2,1997,Twinsen's Odyssey
+eXoDOS,Tyrian,586,7.8,1995,Tyrian
+eXoDOS,Tyrian20,923,7.4,1999,Tyrian 2000
+eXoDOS,UBodyBlo,3297,6.5,1994,Ultimate Body Blows
+eXoDOS,UEFACha,41198,6.6,1997,UEFA Champions League 1996-97
+eXoDOS,UEFAEuro,20013,7.4,1996,UEFA Euro 96 England
+eXoDOS,UFO,2138,6.6,1989,UFO
+eXoDOS,Ugh!,1043,7.0,1992,Ugh!
+eXoDOS,UltDoom,707,8.4,1995,The Ultimate DOOM
+eXoDOS,UltiDoma,11809,7.0,1994,Ultimate Domain
+eXoDOS,Ultima1,12111,6.9,1987,Ultima I: The First Age of Darkness
+eXoDOS,Ultima2,880,6.5,1982,Ultima II: The Revenge of the Enchantress
+eXoDOS,Ultima3,878,7.4,1985,Ultima III: Exodus
+eXoDOS,ultima4,884,7.9,1987,Ultima IV: Quest of the Avatar
+eXoDOS,ultima5,808,8.2,1988,Ultima V: Warriors of Destiny
+eXoDOS,ultima6,104,8.2,1990,Ultima VI: The False Prophet
+eXoDOS,ultima71,608,8.3,1992,Ultima VII: The Black Gate + Forge of Virtue
+eXoDOS,ultima72,704,7.9,1993,Ultima VII: Part Two - Serpent Isle + The Silver Seed
+eXoDOS,ultima8,723,7.6,1994,Ultima VIII: Pagan
+eXoDOS,ultimau1,690,8.3,1992,Ultima Underworld: The Stygian Abyss
+eXoDOS,ultimau2,691,7.9,1993,Ultima Underworld II: Labyrinth of Worlds
+eXoDOS,UltPinB,39391,6.0,1996,Ultimate Pinball
+eXoDOS,Ultrabot,1399,7.1,1993,Ultrabots
+eXoDOS,UltSocM1,20697,6.5,1995,Ultimate Soccer Manager
+eXoDOS,UltSocM2,20701,6.7,1996,Ultimate Soccer Manager 2
+eXoDOS,UMSIINa,3431,6.3,1991,UMS II: Nations at War
+eXoDOS,UnchWat1,1903,7.1,1991,Uncharted Waters
+eXoDOS,UnchWat2,1904,7.0,1995,Uncharted Waters 2: New Horizons
+eXoDOS,univcore,7091,6.3,1994,Universe (1994)
+eXoDOS,unlimadv,710,7.3,1993,Unlimited Adventures
+eXoDOS,Unnatura,8656,7.1,1993,Unnatural Selection
+eXoDOS,Unnece95,2837,6.5,1994,Unnecessary Roughness '95
+eXoDOS,Unnece96,4480,7.2,1995,Unnecessary Roughness '96
+eXoDOS,Unnecess,10477,6.9,1993,Unnecessary Roughness
+eXoDOS,USNavFiG,1562,7.8,1995,U.S. Navy Fighters Gold
+eXoDOS,USSTicon,5399,7.0,1995,USS Ticonderoga: Life and Death on the High Seas
+eXoDOS,UtoptCoN,5985,7.5,1992,Utopia: The Creation of a Nation
+eXoDOS,veildark,1271,7.7,1993,Veil of Darkness
+eXoDOS,vers,6889,6.5,1997,Versailles 1685
+eXoDOS,Vette!,799,6.5,1989,Vette!
+eXoDOS,Vikings,38618,6.7,1993,Vikings: Fields of Conquest - Kingdoms of England II
+eXoDOS,VinylGod,1381,6.3,1995,Vinyl Goddess From Mars
+eXoDOS,Virtos94,111,4.8,1994,Virtuoso
+eXoDOS,VirtualK,3877,5.9,1995,Virtual Karts
+eXoDOS,VirtualP,3328,7.7,1995,Virtual Pool
+eXoDOS,VirtualS,1475,7.5,1996,Virtual Snooker
+eXoDOS,Volfied,432,7.4,1991,Volfied
+eXoDOS,voy1,1661,5.4,1994,Voyeur
+eXoDOS,VOYEURII,3971,5.6,1996,Voyeur II
+eXoDOS,VRChes95,26289,7.1,1995,Virtual Chess
+eXoDOS,VRS1,391,6.9,1991,Virtual Reality Studio
+eXoDOS,VRSoccer,1190,7.1,1995,VR Soccer '96
+eXoDOS,WackyFun,20210,5.5,1992,Wacky Funsters! The Geekwad's Guide to Gaming
+eXoDOS,WackyWhe,433,7.0,1994,Wacky Wheels
+eXoDOS,WallRome,11902,6.8,1993,Walls of Rome
+eXoDOS,WaltDisn,4011,6.8,1995,Disney's The Jungle Book
+eXoDOS,WarCon2,5266,7.6,1994,Wargame Construction Set II: Tanks!
+eXoDOS,WarcrafD,1339,8.2,1995,Warcraft II: Tides of Darkness
+eXoDOS,WarCraft,371,7.4,1994,Warcraft: Orcs & Humans
+eXoDOS,WarDiary,41033,5.3,1997,War Diary
+eXoDOS,WargameC,1937,7.2,1996,Wargame Construction Set III: Age of Rifles 1846-1905
+eXoDOS,WarInc,11029,6.7,1997,War Inc.
+eXoDOS,Warinthe,14101,6.7,1993,War in the Gulf
+eXoDOS,Warlords,6845,7.6,1990,Warlords
+eXoDOS,Warlrd2,451,7.4,1993,Warlords II
+eXoDOS,Warlrd2D,4597,7.5,1995,Warlords II Deluxe
+eXoDOS,Warofthe,1481,7.1,1990,War of the Lance
+eXoDOS,wastland,287,7.1,1988,Wasteland
+eXoDOS,Waterwor,2299,5.3,1997,Waterworld
+eXoDOS,waxworks,1269,7.0,1992,WaxWorks
+eXoDOS,wayne,12708,5.6,1993,Wayne's World
+eXoDOS,WayneGH2,55348,6.9,1991,Wayne Gretzky Hockey 2
+eXoDOS,WayneGH3,41044,7.4,1992,Wayne Gretzky Hockey 3
+eXoDOS,WayneGre,38724,6.1,1995,Wayne Gretzky and the NHLPA All-Stars
+eXoDOS,WC,3,8.1,1990,Wing Commander
+eXoDOS,WC2DLX,823,8.1,1992,Wing Commander II: Deluxe Edition
+eXoDOS,WC3HotT,826,8.2,1994,Wing Commander III: Heart of the Tiger
+eXoDOS,WC4PoF,343,8.2,1996,Wing Commander IV: The Price of Freedom
+eXoDOS,WCAcad,42,6.0,1993,Wing Commander Academy
+eXoDOS,WCGHDB,40235,6.7,1994,World Cup Golf: Hyatt Dorado Beach
+eXoDOS,WCLB,448,7.2,1988,World Class Leader Board
+eXoDOS,WCPriv,611,7.9,1994,Wing Commander Privateer (CD-ROM)
+eXoDOS,WCU94,612,6.6,1994,World Cup USA 94
+eXoDOS,wdreams,2550,6.1,1989,Weird Dreams
+eXoDOS,Welltris,2121,7.0,1989,Welltris
+eXoDOS,Werewolf,552,6.7,1995,Werewolf vs. Comanche
+eXoDOS,Wetlands,862,6.5,1995,Wetlands
+eXoDOS,whalvoy1,10545,6.7,1995,Whale's Voyage
+eXoDOS,whalvoy2,32145,7.1,1995,Whale's Voyage II: Die Übermacht
+eXoDOS,WhenTwoW,7689,5.8,1993,When Two Worlds War
+eXoDOS,Whiplash,685,7.2,1995,Whiplash
+eXoDOS,Whizz94,13242,6.4,1994,Whizz
+eXoDOS,WhoFrame,2,5.6,1988,Who Framed Roger Rabbit
+eXoDOS,WhoShotJ,890,6.4,1994,Who Shot Johnny Rock?
+eXoDOS,WillHarv,1250,6.6,1988,Will Harvey's Zany Golf
+eXoDOS,Willow,4574,5.9,1988,Willow
+eXoDOS,WilyWorm,896,5.3,1985,Willy the Worm
+eXoDOS,WingComm,494,6.7,1994,Wing Commander Armada
+eXoDOS,WingNuts,48633,6.0,1997,Wing Nuts: Battle in the Sky
+eXoDOS,WingsofF,2215,6.9,1989,Wings of Fury
+eXoDOS,WingsofG,2152,7.4,1995,Wings of Glory
+eXoDOS,WinterOl,9596,5.9,1993,Winter Olympics: Lillehammer '94
+eXoDOS,WipEout,4205,7.1,1995,WipEout (1995)
+eXoDOS,wishbrin,95,7.4,1985,Wishbringer
+eXoDOS,Witchav2,3514,6.5,1996,Witchaven II: Blood Vengeance
+eXoDOS,Witchave,3318,6.5,1995,Witchaven
+eXoDOS,witness,61,6.8,1983,The Witness
+eXoDOS,wizar6,724,7.7,1990,Wizardry VI: Bane of the Cosmic Forge
+eXoDOS,wizar7,715,7.9,1992,Wizardry VII: Crusaders of the Dark Savant
+eXoDOS,wizarcro,1011,6.8,1987,Wizard's Crown
+eXoDOS,Wizball,526,6.7,1987,Wizball
+eXoDOS,wizcas,7387,6.3,1981,The Wizard's Castle (1981)
+eXoDOS,wland,97,7.4,1990,Wonderland
+eXoDOS,wlsonemp,7402,6.9,1993,Worlds of Legend: Son of the Empire
+eXoDOS,Wolf,754,7.6,1994,Wolf
+eXoDOS,Wolf3D,306,7.9,1992,Wolfenstein 3D
+eXoDOS,WolfPack,313,6.4,1990,Wolf Pack
+eXoDOS,WoodenSh,32352,6.4,1996,Wooden Ships & Iron Men
+eXoDOS,WordResc,912,6.6,1992,Word Rescue
+eXoDOS,Wordtris,16807,6.6,1991,Wordtris
+eXoDOS,worladen,5058,6.9,1995,World of Aden: Thunderscape
+eXoDOS,WorldatW,6701,7.6,1995,Stalingrad
+eXoDOS,WorldCir,2071,7.8,1991,World Circuit
+eXoDOS,WorldHoc,909,5.1,1995,World Hockey '95
+eXoDOS,WorldRal,9982,6.9,1996,World Rally Fever: Born on the Road
+eXoDOS,WorldWid,2545,4.4,1997,World Wide Rally
+eXoDOS,WormDLX,340,7.6,1994,Worms De Luxe
+eXoDOS,WormsRe,15504,7.4,1996,Worms United
+eXoDOS,WreckinC,19069,5.9,1998,Wreckin Crew
+eXoDOS,wscs,4847,7.1,1993,Where in Space Is Carmen Sandiego?
+eXoDOS,WSTekWar,2420,5.6,1995,William Shatner's TekWar
+eXoDOS,wultima,1624,7.4,1990,Worlds of Ultima: The Savage Empire
+eXoDOS,wultima2,1625,7.6,1991,Ultima Worlds of Adventure 2: Martian Dreams
+eXoDOS,wwcs,163,7.1,1985,Where in the World Is Carmen Sandiego?
+eXoDOS,wwcscd,8195,7.4,1993,Where in the World Is Carmen Sandiego? Deluxe Edition
+eXoDOS,wwcse,4848,7.1,1989,Where in the World is Carmen Sandiego? Enhanced
+eXoDOS,WWFArc,4835,7.1,1995,WWF WrestleMania: The Arcade Game
+eXoDOS,WWFinYou,6648,6.0,1996,WWF in Your House
+eXoDOS,WWIIBat,2891,6.8,1993,World War II: Battles of the South Pacific
+eXoDOS,xanth,319,7.4,1993,Companions of Xanth
+eXoDOS,Xargon,1057,6.9,1993,Xargon
+eXoDOS,XCarExpe,6481,6.5,1997,XCar: Experimental Racing
+eXoDOS,XCOMAp,349,7.5,1997,X-COM: Apocalypse
+eXoDOS,XCOMTe,543,8.1,1995,X-COM: Terror from the Deep
+eXoDOS,XCOMUF,521,8.4,1994,X-COM: UFO Defense
+eXoDOS,Xenon,1553,6.2,1988,Xenon
+eXoDOS,Xenon2Me,277,7.6,1990,Xenon 2: Megablast
+eXoDOS,Xenophag,899,5.4,1995,Xenophage: Alien Bloodsport
+eXoDOS,XF5700Ma,9496,6.0,1992,XF5700 Mantis Experimental Fighter
+eXoDOS,XiYouJi,6465,7.2,1994,Xi You Ji
+eXoDOS,XMenChi,3753,7.0,1997,X-Men: Children of the Atom
+eXoDOS,XS,1251,5.8,1997,XS
+eXoDOS,Yo!Joe!B,4588,6.8,1993,Yo! Joe! Beat the Ghosts
+eXoDOS,yvanome,242,7.2,1989,Ys: The Vanished Omens
+eXoDOS,Z1996,346,7.2,1996,Z
+eXoDOS,Zak,305,7.8,1988,Zak McKracken and the Alien Mindbenders
+eXoDOS,zeliard,189,7.0,1990,Zeliard
+eXoDOS,Zephyr,4673,5.3,1994,Zephyr
+eXoDOS,znemesis,560,8.1,1996,Zork Nemesis: The Forbidden Lands
+eXoDOS,zombvill,10044,4.3,1997,Zombieville
+eXoDOS,Zone66,918,7.2,1993,Zone 66
+eXoDOS,ZoneRaid,1040,5.8,1995,Zone Raiders
+eXoDOS,Zool2,5945,7.1,1994,Zool 2
+eXoDOS,Zool93,5776,6.7,1993,Zool
+eXoDOS,Zoop95,8817,6.7,1995,Zoop
+eXoDOS,zork1,50,7.6,1982,Zork I: The Great Underground Empire
+eXoDOS,zork2,52,7.3,1982,Zork II: The Wizard of Frobozz
+eXoDOS,zork3,53,7.2,1982,Zork III: The Dungeon Master
+eXoDOS,zorkzero,55,7.0,1989,Zork Zero: The Revenge of Megaboz
+eXoDOS,Zorro,749,5.1,1995,Zorro
+eXoDOS,zzt,393,6.9,1991,ZZT
+eXoScummVM,"Curse Of Monkey Island, The (CD Windows)",4972,7.9,1997,The Curse of Monkey Island
+eXoScummVM,Dragon History (Floppy DOS),44689,7.4,1995,Draci Historie
+eXoScummVM,EcoQuest 1 - The Search for Cetus (Multi-Platform),584,7.4,1991,EcoQuest: The Search for Cetus
+eXoScummVM,Kingdom - The Far Reaches (CD DOS),4788,6.1,1995,Kingdom: The Far Reaches
+eXoScummVM,Leisure Suit Larry 7 - Love for Sail (CD DOS),381,7.4,1996,Leisure Suit Larry: Love for Sail!
+eXoScummVM,Might and Magic Book One - The Secret of the Inner Sanctum (DOS),1619,6.8,1987,Might and Magic: Book One - Secret of the Inner Sanctum
+eXoScummVM,Space Quest 5 - The Next Mutation (Floppy DOS),144,8.1,1993,Space Quest V: The Next Mutation
+eXoScummVM,Space Quest 6 - The Spinal Frontier (CD DOS),145,7.5,1995,Space Quest 6: Roger Wilco in the Spinal Frontier
+eXoScummVM,Ween The Prophecy (Multi-Platform),6218,6.7,1992,The Prophecy
+eXoWin3x,Dagger3x,462,7.5,1992,The Dagger of Amon Ra
+eXoWin3x,Jones3x,1004,7.0,1992,Jones in the Fast Lane: CD-ROM
+eXoWin9x,MechWarrior 2 - 31st Century Combat (1995),106,8.3,1995,MechWarrior 2: 31st Century Combat

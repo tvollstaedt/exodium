@@ -312,6 +312,8 @@ mod tests {
             play_mode: None,
             rating: None,
             rating_votes: None,
+            moby_score: None,
+            moby_id: None,
             description: None,
             notes: None,
             source: None,

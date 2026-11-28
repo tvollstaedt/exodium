@@ -61,6 +61,7 @@ eXoDOS ships with a Windows-only LaunchBox frontend and requires downloading the
 - ✅ A theme player - a game's theme streams from its archive when you open its details, and Browse doubles as a jukebox over the games that have one
 - ✅ Per-game settings - CRT shader, fullscreen, CPU cycles, and a free-form DOSBox config editor
 - ✅ Favorites, playlists, and a personal library of installed games
+- ✅ Two ratings to sort by: the LaunchBox community rating eXo ships, and [MobyGames](https://www.mobygames.com)' Moby Score for 1,690 games, each score linked to its MobyGames page
 - ✅ Pause and resume downloads one by one or all at once, and cancel everything in one go
 - ✅ Kids mode - a locked screen with just the games of one playlist, everything else behind a PIN
 - ✅ Select many games at once - Cmd/Ctrl- or Shift-click, drag a frame, or Select all - and add them to a playlist, download or favorite them together
