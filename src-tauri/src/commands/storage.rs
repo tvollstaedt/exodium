@@ -217,6 +217,21 @@ fn account(data_dir: &Path, root: &Path, entry: &walkdir::DirEntry, tally: &mut 
     }
 }
 
+/// Whether a top-level entry of the data folder is Exodium's. With the game
+/// root in a subfolder the data folder may be shared (`~/Games`), and another
+/// program's files there are not Exodium's to count - they are "other files
+/// on this disk". The names are what `factory_reset` deletes.
+fn is_exodium_entry(data_dir: &Path, root: &Path, entry: &walkdir::DirEntry) -> bool {
+    if root == data_dir || entry.depth() != 1 {
+        return true;
+    }
+    let name = entry.file_name().to_string_lossy();
+    entry.path() == root
+        || name.eq_ignore_ascii_case("content")
+        || name == ".content-downloads"
+        || name == "librqbit-fastresume"
+}
+
 /// One stat per file is the cost, and a large library is 100k+ files - so
 /// the depth-2 subtrees are walked on all cores.
 fn walk(data_dir: &Path, root: &Path) -> Vec<CategoryUsage> {
@@ -226,7 +241,11 @@ fn walk(data_dir: &Path, root: &Path) -> Vec<CategoryUsage> {
     let mut jobs: Vec<(PathBuf, Option<usize>)> = Vec::new();
     let mut shallow = Tally::default();
     let root_depth = if root == data_dir { 0 } else { 1 };
-    for entry in walkdir::WalkDir::new(data_dir).max_depth(2 + root_depth).into_iter().filter_map(Result::ok) {
+    let top = walkdir::WalkDir::new(data_dir)
+        .max_depth(2 + root_depth)
+        .into_iter()
+        .filter_entry(|e| is_exodium_entry(data_dir, root, e));
+    for entry in top.filter_map(Result::ok) {
         let depth = entry.depth();
         let is_dir = entry.file_type().is_dir();
         let under_exo = entry
@@ -545,5 +564,47 @@ mod tests {
         assert!(get(Category::Other).bytes >= 8192, "the fragment counts as leftovers");
         assert!(get(Category::Caches).bytes >= 4096);
         assert_eq!(get(Category::Other).items, 0);
+    }
+
+    /// A shared data folder (`~/Games`) holds other programs' files beside
+    /// the game root; they are not Exodium's and must not be counted.
+    #[test]
+    fn walk_skips_other_programs_in_a_shared_data_folder() {
+        let tmp = tempfile::tempdir().unwrap();
+        let data = tmp.path();
+        let root = data.join("eXoDOS");
+        std::fs::create_dir_all(root.join("eXo/eXoDOS/SQ5")).unwrap();
+        std::fs::write(root.join("eXo/eXoDOS/SQ5/SQ5.EXE"), vec![1u8; 4096]).unwrap();
+        std::fs::create_dir_all(data.join("content/videocache")).unwrap();
+        std::fs::write(data.join("content/videocache/a.mp4"), vec![1u8; 4096]).unwrap();
+        std::fs::create_dir_all(data.join(".content-downloads")).unwrap();
+        std::fs::write(data.join(".content-downloads/part"), vec![1u8; 4096]).unwrap();
+        std::fs::create_dir_all(data.join("Blizzard/World of Warcraft")).unwrap();
+        std::fs::write(data.join("Blizzard/World of Warcraft/Wow.exe"), vec![1u8; 1 << 20]).unwrap();
+        std::fs::write(data.join("notes.txt"), vec![1u8; 1 << 20]).unwrap();
+
+        let usage = walk(data, &root);
+        let total: u64 = usage.iter().map(|u| u.bytes).sum();
+        let get = |c: Category| usage.iter().find(|u| u.id == c).unwrap();
+        assert!(get(Category::Games).bytes >= 4096);
+        assert!(get(Category::Caches).bytes >= 4096);
+        assert!(get(Category::Other).bytes >= 4096, "a pack download in progress is Exodium's");
+        assert!(total < 1 << 20, "foreign files were counted: {total} bytes");
+    }
+
+    /// With the game root AT the data folder, everything in it is the
+    /// collection's, as before.
+    #[test]
+    fn walk_counts_everything_when_the_root_is_the_data_folder() {
+        let tmp = tempfile::tempdir().unwrap();
+        let data = tmp.path();
+        std::fs::create_dir_all(data.join("eXo/eXoDOS/SQ5")).unwrap();
+        std::fs::write(data.join("eXo/eXoDOS/SQ5/SQ5.EXE"), vec![1u8; 4096]).unwrap();
+        std::fs::create_dir_all(data.join("Extras")).unwrap();
+        std::fs::write(data.join("Extras/readme.txt"), vec![1u8; 4096]).unwrap();
+        let usage = walk(data, data);
+        let get = |c: Category| usage.iter().find(|u| u.id == c).unwrap();
+        assert!(get(Category::Games).bytes >= 4096);
+        assert!(get(Category::Other).bytes >= 4096);
     }
 }
