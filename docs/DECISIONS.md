@@ -617,3 +617,9 @@
 - Why: eXo's 1995-1997 release rebuilt everything: 32 MiB pieces, a generic per-game launcher, netboot files on G:, 168 games gone, only 15 of 496 shared archives unchanged.
 - Gotcha: remote multiplayer (`x98_26`) is out of scope and no longer detectable; an old game VHD under the new `Play.conf` is untested; the poster pack v2 is built but not published (`content-v10`, before the app release, `--latest=false`).
 
+## 2026-11-28 - Upstream torrents are watched by a script, not by the app (#18)
+- Decision: `scripts/torrent_watch.py` scrapes retro-exo.com's pages for `.torrent` links, compares infohashes with `torrents/*.torrent` and `scripts/torrent_watch_seen.json`, and a weekly workflow opens or updates one issue; exit 2 (could not look) opens its own issue.
+- Rejected: an in-app update notice and the HTTP manifest (the app can only act on a torrent its own release bundles, and the merge import already runs at startup); a watch that exits 0 when every page failed (it did on the first local run: a missing CA store looked like "nothing new").
+- Why: the 1995-1997 Win9x torrent appeared unannounced and replaced the one we bundled; nothing noticed it.
+- Gotcha: the language-pack torrents are linked from no page, so they are listed by name in `DIRECT`; the old `eXoWin9x.torrent` URL still serves the retired torrent and sits in the seen file.
+

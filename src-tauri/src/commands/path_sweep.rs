@@ -495,6 +495,19 @@ fn path_sweep() {
         .flatten()
         .collect();
 
+    // eXo's own list of language variants that are patches, and the English
+    // trees they sit on, by lowercase top folder.
+    let mut overlay_stems: HashMap<String, std::collections::HashSet<String>> = HashMap::new();
+    for lang in ["!german", "!spanish", "!polish"] {
+        let text = fs::read_to_string(meta.join(format!("multilanguage_{}.txt", lang.trim_start_matches('!')))).unwrap_or_default();
+        overlay_stems.insert(lang.to_string(), text.lines().map(|l| l.trim().to_ascii_lowercase()).filter(|l| !l.is_empty()).collect());
+    }
+    let english: HashMap<String, &Listing> = listings
+        .iter()
+        .filter(|(k, _)| k.starts_with("exodos|"))
+        .filter_map(|(_, l)| Some((l.files.first()?.split('/').next()?.to_ascii_lowercase(), l)))
+        .collect();
+
     // A root with a space: the quoting rule is part of what is checked.
     let root = tmp.path().join("My Games");
     let working = root.join("eXo");
@@ -538,20 +551,29 @@ fn path_sweep() {
             findings.push(Finding { class: "ARCHIVE_FOLDER_DIFFERS_IN_CASE", pack: pack.into(), game: title.clone(), detail: format!("{} vs {}", tops.join(","), shortcode) });
         }
         let realign = |name: &str| -> String {
+            if name.eq_ignore_ascii_case(&shortcode) {
+                return shortcode.clone();
+            }
             match name.split_once('/') {
                 Some((first, rest)) if first.eq_ignore_ascii_case(&shortcode) => format!("{shortcode}/{rest}"),
                 _ => name.to_string(),
             }
         };
-        let parents = listing.files.iter().map(|f| f.rsplit_once('/').map(|(d, _)| d).unwrap_or(""));
-        for d in listing.dirs.iter().map(|d| d.trim_end_matches('/')).chain(parents) {
-            if !d.is_empty() {
-                let _ = fs::create_dir_all(dest.join(realign(d)));
-            }
-        }
+        // An overlay variant (§10a) is the English tree plus the patch.
+        let base = lang
+            .filter(|ld| overlay_stems.get(*ld).is_some_and(|set| set.contains(&stem.to_ascii_lowercase())))
+            .and_then(|_| english.get(&shortcode.to_ascii_lowercase()).copied());
         let _ = fs::create_dir_all(&working);
-        for f in &listing.files {
-            let _ = fs::File::create(dest.join(realign(f)));
+        for l in base.into_iter().chain([listing]) {
+            let parents = l.files.iter().map(|f| f.rsplit_once('/').map(|(d, _)| d).unwrap_or(""));
+            for d in l.dirs.iter().map(|d| d.trim_end_matches('/')).chain(parents) {
+                if !d.is_empty() {
+                    let _ = fs::create_dir_all(dest.join(realign(d)));
+                }
+            }
+            for f in &l.files {
+                let _ = fs::File::create(dest.join(realign(f)));
+            }
         }
         let conf_path = root.join(&rel);
         fs::create_dir_all(conf_path.parent().unwrap()).unwrap();

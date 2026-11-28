@@ -1,0 +1,45 @@
+name: Torrent watch
+
+# Weekly look at retro-exo.com: opens (or updates) one issue when eXo publishes
+# a torrent Exodium does not bundle, or rebuilds one it does (issue #18).
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Compare published and bundled torrents
+        id: watch
+        continue-on-error: true
+        run: python3 scripts/torrent_watch.py --report "$RUNNER_TEMP/report.md"
+
+      - name: Report
+        if: steps.watch.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Upstream torrent changes"
+          if [ ! -s "$RUNNER_TEMP/report.md" ]; then
+            # The script could not look (exit 2): say so, never stay silent.
+            printf 'The torrent watch could not reach retro-exo.com. See the run log: %s/%s/actions/runs/%s\n' \
+              "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" > "$RUNNER_TEMP/report.md"
+            title="Torrent watch could not look"
+          fi
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+            --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh issue create --title "$title" --body-file "$RUNNER_TEMP/report.md"
+          fi

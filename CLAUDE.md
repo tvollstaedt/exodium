@@ -711,12 +711,23 @@ it anyway: it records which torrent an install was built against, and once a
 newer torrent ships with an app update the old baseline is unrecoverable.
 
 There WAS a `check_for_updates` command comparing those hashes; it was removed
-in 0.10.0. Detection without a migration is worse than no detection - the only
-advice it could give was "run Factory Reset", which costs the user favorites,
-playlists, install state, per-game settings and play history. Do not
-reintroduce the notification on its own; the merge import (match old rows to
-new by shortcode, carry user state across, then `scan_installed_games`) is the
-part that has to exist first. See issue #18.
+in 0.10.0, because detection without a migration only advised a Factory Reset
+(favorites, playlists, install state, per-game settings and play history).
+The migration exists now: `refresh_catalog` replaces the catalogue columns of
+an installed DB from the bundled one at startup (`CATALOG_VERSION`), matching
+rows on `application_path` (shortcodes repeat across packs, §1) and updating
+them in place, so ids, `game_config`, playlists and install state stay valid.
+A row the catalogue lost is deleted when the user never touched it, otherwise
+kept without its torrent indices - an index points into a torrent layout that
+has since changed. There is still no in-app notification: the app only learns
+of a new torrent from the release that bundles it. What notices upstream is
+`scripts/torrent_watch.py`, run weekly by `.github/workflows/torrent-watch.yml`:
+it compares the torrents retro-exo.com publishes with `torrents/*.torrent`
+and opens one issue on a rebuilt or unknown torrent
+(`scripts/torrent_watch_seen.json` lists the ones decided against). A watch
+that cannot look reports that too, never a silent pass. Fetching
+`manifest_url` stays unbuilt: it is redundant with the app release that
+carries the new torrent. See issue #18.
 
 **Publishing a content pack** (`gh release create content-vN … --latest=false`):
 
