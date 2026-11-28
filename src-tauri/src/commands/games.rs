@@ -759,7 +759,7 @@ fn build_lp_overlay(
 /// A path as the emulator would see it: exact match first, then component by
 /// component the entry whose name differs only in case. Every component, not
 /// just the last: Staging `stat()`s a directory mount as written (§15).
-fn resolve_ignoring_case(path: &std::path::Path) -> Option<PathBuf> {
+pub(crate) fn resolve_ignoring_case(path: &std::path::Path) -> Option<PathBuf> {
     use std::path::Component;
     if path.exists() {
         return Some(path.to_path_buf());

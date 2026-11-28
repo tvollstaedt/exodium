@@ -12,43 +12,42 @@ use crate::models::Game;
 
 /// Support files a game of the given dosbox_variant needs before launch.
 /// x98 (DOSBox-X) games read the x98 tree; every 86Box flavor reads 86Box98.
+/// The soundfont is the marker of the 1995-1997 layout (netboot folder, new
+/// x98 build): an install from the 1994-1996 pack lacks it, and its support
+/// files are fetched again as a unit.
 pub(crate) fn win9x_support_ready(torrent_root: &Path, variant: Option<&str>) -> bool {
-    let x98_ready = torrent_root.join("eXo/emulators/dosbox/x98/parent").exists();
-    match variant {
-        Some(v) if v.starts_with("86box") => {
-            torrent_root.join("eXo/emulators/86Box98/parent").exists()
-        }
-        _ => x98_ready,
-    }
+    let layout_current = torrent_root.join("eXo/emulators/dosbox/SoundCanvas.sf2").exists();
+    let parent = match variant {
+        Some(v) if v.starts_with("86box") => "eXo/emulators/86Box98/parent",
+        _ => "eXo/emulators/dosbox/x98/parent",
+    };
+    layout_current && torrent_root.join(parent).exists()
 }
 
-/// The confs spell the x98 parent VHDs in several cases (`win98jap`,
-/// `Win98Jap`); symlink every spelling to the real file for case-sensitive
-/// filesystems. Unix only.
-pub(crate) fn add_parent_case_aliases(dest_root: &Path) {
-    #[cfg(unix)]
-    {
-        let parent_dir = dest_root.join("emulators/dosbox/x98/parent");
-        const ALIASES: [(&str, &str); 5] = [
-            ("win98jap.vhd", "win98Jap.vhd"),
-            ("Win98Jap.vhd", "win98Jap.vhd"),
-            ("Win95dx8.vhd", "Win95DX8.vhd"),
-            ("win95Dx8.vhd", "Win95DX8.vhd"),
-            ("win98chinese.vhd", "Win98Chinese.vhd"),
-        ];
-        for (alias, target) in ALIASES {
-            let link = parent_dir.join(alias);
-            if parent_dir.join(target).exists() && !link.exists() {
-                if let Err(e) = std::os::unix::fs::symlink(target, &link) {
-                    log::warn!("Failed to create parent-VHD case alias {}: {}", alias, e);
-                }
-            }
-        }
+/// A `.\`-relative HOST token of a play.conf as DOSBox-X can open it on a
+/// case-sensitive filesystem: the confs spell one parent VHD `Win98jap`,
+/// `win98jap` and `win98Jap`. A file that does not exist yet (vhdmake creates
+/// it) takes its directory's spelling. `None` leaves the token as authored.
+fn host_token(exo_dir: &Path, body: &str) -> Option<String> {
+    let target = exo_dir.join(body.replace('\\', "/"));
+    let found = super::games::resolve_ignoring_case(&target).or_else(|| {
+        let parent = super::games::resolve_ignoring_case(target.parent()?)?;
+        let leaf = target.file_name()?;
+        parent.is_dir().then(|| parent.join(leaf))
+    })?;
+    let rel = found.strip_prefix(exo_dir).ok()?;
+    Some(format!("./{}", rel.to_string_lossy().replace('\\', "/")))
+}
+
+/// The one rewrite in a verbatim play.conf, plus the G: folder it reads.
+fn patch_play_conf(content: &str, exo_dir: &Path) -> Result<String, String> {
+    if content.to_ascii_lowercase().contains("netboot") {
+        write_solo_netboot(exo_dir)?;
     }
-    #[cfg(not(unix))]
-    {
-        let _ = dest_root;
-    }
+    let patched = super::games::rewrite_host_paths(content, &|body| {
+        host_token(exo_dir, body).unwrap_or_else(|| format!(".\\{}", body))
+    });
+    Ok(extract_zip_mounts(&patched, exo_dir))
 }
 
 // ── Launch ───────────────────────────────────────────────────────────────────
@@ -278,10 +277,40 @@ pub(crate) fn win9x_engine_resolvable(
 fn e86box_variant_files(variant: &str) -> (&'static str, &'static str, &'static str) {
     match variant {
         "86boxME" => ("ME-C.vhd", "ME-P.vhd", "play.cfg"),
+        "86boxP2" => ("W98-C.vhd", "W98-P2.vhd", "play.cfg"),
         "86boxNetHost" => ("W98-Host.vhd", "W98-NetHost.vhd", "Host.cfg"),
         "86boxNetJoin" => ("W98-Join.vhd", "W98-NetJoin.vhd", "Join.cfg"),
         _ => ("W98-C.vhd", "W98-P.vhd", "play.cfg"),
     }
+}
+
+/// The two files eXo's launcher writes into the G: folder before every
+/// single-copy start (Start-9xGame.ps1): a computer name for regedit and a
+/// NET.BAT with no network setup. The conf reads both there; without them
+/// Windows boots with whatever name the last run left behind. The name is
+/// stable per install, like eXo's, which hashes the machine GUID.
+fn solo_netboot_files(seed: &str) -> (String, String) {
+    use sha2::{Digest, Sha256};
+    let digest = Sha256::digest(seed.as_bytes());
+    let name = format!("EXO-{:02X}{:02X}{:02X}", digest[0], digest[1], digest[2]);
+    let reg = format!(
+        "REGEDIT4\r\n\r\n\
+         [HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\ComputerName\\ComputerName]\r\n\
+         \"ComputerName\"=\"{name}\"\r\n\r\n\
+         [HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Services\\VxD\\VNETSUP]\r\n\
+         \"ComputerName\"=\"{name}\"\r\n"
+    );
+    (reg, "@echo off\r\nrem single-player game - no network\r\n".to_string())
+}
+
+fn write_solo_netboot(exo_dir: &Path) -> Result<(), String> {
+    let dir = exo_dir.join("emulators/dosbox/netboot");
+    std::fs::create_dir_all(&dir).map_err(|e| format!("Failed to create {}: {e}", dir.display()))?;
+    let (reg, bat) = solo_netboot_files(&exo_dir.to_string_lossy());
+    for (name, body) in [("COMPNAME.REG", reg), ("NET.BAT", bat)] {
+        std::fs::write(dir.join(name), body).map_err(|e| format!("Failed to write {name}: {e}"))?;
+    }
+    Ok(())
 }
 
 /// Case-insensitive lookup of a file name inside a directory (the conf dirs
@@ -1030,17 +1059,7 @@ fn launch_dosbox_x(
     let play_conf = {
         let content = std::fs::read_to_string(&play_conf)
             .map_err(|e| format!("Failed to read {}: {}", play_conf.display(), e))?;
-        let patched = super::games::rewrite_host_paths(&content, &|body| {
-            let fwd = body.replace('\\', "/");
-            let target = exo_dir.join(&fwd);
-            let creatable = target.parent().is_some_and(|p| p.is_dir());
-            if target.exists() || creatable {
-                format!("./{}", fwd)
-            } else {
-                format!(".\\{}", body)
-            }
-        });
-        let patched = extract_zip_mounts(&patched, exo_dir);
+        let patched = patch_play_conf(&content, exo_dir)?;
         let patched_path =
             super::paths::launch_conf_dir(app)?.join(format!("win9x_play_{}.conf", id));
         std::fs::write(&patched_path, &patched)
@@ -1220,6 +1239,76 @@ mod tests {
             }
         }
         zip.finish().unwrap();
+    }
+
+    #[test]
+    fn solo_netboot_files_are_dos_text_with_a_stable_name() {
+        let (reg, bat) = solo_netboot_files("/data/eXo");
+        assert_eq!(solo_netboot_files("/data/eXo").0, reg);
+        assert!(reg.starts_with("REGEDIT4\r\n"));
+        assert!(reg.lines().filter(|l| l.contains("ComputerName\"=\"EXO-")).count() == 2, "{reg}");
+        assert!(reg.ends_with("\r\n") && !reg.replace("\r\n", "").contains('\n'));
+        assert!(bat.starts_with("@echo off\r\n") && bat.contains("no network"));
+    }
+
+    /// eXoWin9x 1995-1997 conf shape: vhdmake child, game VHD and CD image by
+    /// host path, G: netboot folder, parent spelled in a different case.
+    #[test]
+    fn play_conf_host_paths_resolve_and_netboot_is_written() {
+        let dir = std::env::temp_dir().join(format!("exodium_playconf_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        let game = dir.join("eXoWin9x/1996/3 Skulls (1996)");
+        std::fs::create_dir_all(&game).unwrap();
+        std::fs::create_dir_all(dir.join("emulators/dosbox/x98/parent")).unwrap();
+        std::fs::write(dir.join("emulators/dosbox/x98/parent/W98-C.vhd"), b"x").unwrap();
+        std::fs::write(game.join("3 Skulls (1996).vhd"), b"x").unwrap();
+        std::fs::write(game.join("TOLTECS.cue"), b"x").unwrap();
+
+        let conf = [
+            "[autoexec]",
+            r"vhdmake -f -l .\emulators\dosbox\x98\parent/w98-c.vhd .\emulators\dosbox\x98\W98-C.vhd",
+            r"IMGMOUNT c .\emulators\dosbox\x98\W98-C.vhd",
+            r#"IMGMOUNT d ".\eXoWin9x\1996\3 Skulls (1996)\3 Skulls (1996).vhd""#,
+            r"MOUNT g .\emulators\dosbox\netboot",
+            r"C:\Windows\regedit /L:C:\Windows\SYSTEM.DAT G:\COMPNAME.REG",
+            "BOOT -l c",
+        ]
+        .join("\n");
+        let out = patch_play_conf(&conf, &dir).unwrap();
+
+        assert!(out.contains("vhdmake -f -l ./emulators/dosbox/x98/parent/"), "{out}");
+        assert!(out.to_ascii_lowercase().contains("./emulators/dosbox/x98/parent/w98-c.vhd ./emulators/dosbox/x98/w98-c.vhd"), "{out}");
+        assert!(out.contains(r#"IMGMOUNT d "./eXoWin9x/1996/3 Skulls (1996)/3 Skulls (1996).vhd""#), "{out}");
+        assert!(out.contains("MOUNT g ./emulators/dosbox/netboot"), "{out}");
+        // Guest-side text is untouched.
+        assert!(out.contains(r"C:\Windows\regedit /L:C:\Windows\SYSTEM.DAT G:\COMPNAME.REG"), "{out}");
+        assert!(dir.join("emulators/dosbox/netboot/NET.BAT").is_file());
+        assert!(dir.join("emulators/dosbox/netboot/COMPNAME.REG").is_file());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn host_tokens_take_the_spelling_on_disk() {
+        let dir = std::env::temp_dir().join(format!("exodium_hosttoken_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(dir.join("emulators/dosbox/x98/parent")).unwrap();
+        std::fs::write(dir.join("emulators/dosbox/x98/parent/win98Jap.vhd"), b"x").unwrap();
+
+        // The conf's spelling differs from the file's; the token must name
+        // the file that exists.
+        let got = host_token(&dir, r"emulators\dosbox\x98\parent/Win98jap.vhd").unwrap();
+        assert!(got.eq_ignore_ascii_case("./emulators/dosbox/x98/parent/win98Jap.vhd"), "{got}");
+        if cfg!(not(any(windows, target_os = "macos"))) {
+            assert_eq!(got, "./emulators/dosbox/x98/parent/win98Jap.vhd");
+        }
+
+        // A file vhdmake will create: its folder is found in any case.
+        let child = host_token(&dir, r"Emulators\dosbox\X98\W98-C.vhd").unwrap();
+        assert!(child.ends_with("/W98-C.vhd") && child.to_ascii_lowercase().starts_with("./emulators/dosbox/x98/"), "{child}");
+
+        // Neither the file nor its folder: left as authored.
+        assert_eq!(host_token(&dir, r"emulators\nowhere\x.vhd"), None);
+        let _ = std::fs::remove_dir_all(&dir);
     }
 
     #[test]

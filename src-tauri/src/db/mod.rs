@@ -21,7 +21,7 @@ pub type DbResult<T> = Result<T, DbError>;
 /// Version of the bundled catalog. Raise BEFORE `pnpm run gen-db` (the
 /// artefact stamps itself); an installed DB behind it is refreshed at
 /// startup by `refresh_catalog`, user state preserved. History in git.
-pub const CATALOG_VERSION: i64 = 17;
+pub const CATALOG_VERSION: i64 = 18;
 
 /// Open (or create) the Exodium database at the given path.
 pub fn open(path: &Path) -> DbResult<Connection> {
@@ -162,16 +162,35 @@ pub fn refresh_catalog(conn: &mut Connection, bundled_db: &Path) -> DbResult<(us
             [],
         )?;
 
-        // Rows the catalog no longer contains are kept (with possibly stale
-        // torrent indices); updated counts each matched row once, so the
-        // difference is the stale set. Log-only.
-        let total: i64 = tx.query_row("SELECT COUNT(*) FROM games", [], |r| r.get(0))?;
-        let stale = (total as usize).saturating_sub(updated + inserted);
-        if stale > 0 {
+        // Rows the catalog no longer contains point into a torrent layout that
+        // has since changed (file indices shift), so they must not be
+        // downloaded from. Those the user never touched go; the rest keep
+        // playing and drop their indices.
+        const STALE: &str = "((g.application_path IS NOT NULL AND g.application_path != '' \
+                AND g.application_path NOT IN (SELECT application_path FROM cat.games \
+                    WHERE application_path IS NOT NULL AND application_path != '')) \
+             OR ((g.application_path IS NULL OR g.application_path = '') \
+                AND NOT EXISTS (SELECT 1 FROM cat.games c WHERE c.title = g.title AND c.language = g.language)))";
+        let dropped = tx.execute(
+            &format!(
+                "DELETE FROM games AS g WHERE {STALE} \
+                   AND g.in_library = 0 AND g.installed = 0 AND g.favorited = 0 \
+                   AND g.last_played IS NULL \
+                   AND NOT EXISTS (SELECT 1 FROM playlist_games p WHERE p.game_id = g.id) \
+                   AND NOT EXISTS (SELECT 1 FROM game_config c WHERE c.game_id = g.id)"
+            ),
+            [],
+        )?;
+        let detached = tx.execute(
+            &format!(
+                "UPDATE games AS g SET game_torrent_index = NULL, gamedata_torrent_index = NULL \
+                 WHERE {STALE} AND (g.game_torrent_index IS NOT NULL OR g.gamedata_torrent_index IS NOT NULL)"
+            ),
+            [],
+        )?;
+        if dropped + detached > 0 {
             log::warn!(
-                "refresh_catalog: {} installed rows are no longer in the bundled catalog \
-                 (kept; their torrent indices may be stale)",
-                stale
+                "refresh_catalog: {dropped} games gone from the catalog removed, {detached} kept with user state (installed copies keep working)"
             );
         }
 
@@ -853,6 +872,8 @@ mod tests {
         let (_, mut installed) = mk_db(dir.path(), "installed.db");
         let id_a = insert_game(&installed, "Alpha", "eXo\\eXoDOS\\!dos\\AL\\dosbox.conf", 10, "old");
         let id_b = insert_game(&installed, "Beta", "eXo\\eXoDOS\\!dos\\BE\\dosbox.conf", 20, "old");
+        let id_e = insert_game(&installed, "Echo", "eXo\\eXoDOS\\!dos\\EC\\dosbox.conf", 40, "old");
+        installed.execute("UPDATE games SET installed = 1, in_library = 1 WHERE id = ?1", [id_b]).unwrap();
         installed
             .execute(
                 "UPDATE games SET installed = 1, in_library = 1, favorited = 1, \
@@ -904,11 +925,17 @@ mod tests {
             .unwrap();
         assert_eq!(cfg, "v");
 
-        // B kept even though gone from the catalog; D inserted with clean state.
-        let b_count: i64 = installed
-            .query_row("SELECT COUNT(*) FROM games WHERE id = ?1", [id_b], |r| r.get(0))
+        // B (installed) kept though gone from the catalog, without the torrent
+        // index that no longer means anything; E (untouched) removed; D
+        // inserted with clean state.
+        let b_index: Option<i64> = installed
+            .query_row("SELECT game_torrent_index FROM games WHERE id = ?1", [id_b], |r| r.get(0))
             .unwrap();
-        assert_eq!(b_count, 1);
+        assert_eq!(b_index, None);
+        let e_count: i64 = installed
+            .query_row("SELECT COUNT(*) FROM games WHERE id = ?1", [id_e], |r| r.get(0))
+            .unwrap();
+        assert_eq!(e_count, 0);
         let (d_inst, d_lib): (i64, i64) = installed
             .query_row(
                 "SELECT installed, in_library FROM games WHERE title = 'Delta'",

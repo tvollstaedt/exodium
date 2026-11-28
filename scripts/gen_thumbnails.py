@@ -390,7 +390,19 @@ def main() -> None:
             "Screenshot - Gameplay",
             "Steam Poster",
         ]
-        names = zf.namelist()
+        # Zips written without the UTF-8 flag hold UTF-8 names that Python
+        # reads as cp437 ("Night Caf├⌐"); the 17 accented eXoWin9x titles
+        # matched nothing until they were decoded again.
+        def repaired(info: zipfile.ZipInfo) -> str:
+            if info.flag_bits & 0x800:
+                return info.filename
+            try:
+                return info.filename.encode("cp437").decode("utf-8")
+            except (UnicodeEncodeError, UnicodeDecodeError):
+                return info.filename
+
+        stored = {repaired(i): i.filename for i in zf.infolist()}
+        names = list(stored)
         box_front: list[str] = []
         covered: set[str] = set()
         for category in cover_categories:
@@ -428,7 +440,7 @@ def main() -> None:
                 skipped += 1
                 continue
 
-            with zf.open(name) as f:
+            with zf.open(stored[name]) as f:
                 try:
                     img = Image.open(io.BytesIO(f.read()))
                     img = img.convert("RGB")

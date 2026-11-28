@@ -110,8 +110,8 @@
       }
     },
     "eXoWin9x": {
-      "torrent_infohash": "dd8a867f62a6c9cc939d51c742143de2ac98c9f2",
-      "game_count": 662,
+      "torrent_infohash": "89b72eb60328f4c5987c49d4a6a08eb6f9dc7eba",
+      "game_count": 1443,
       "content_packs": {
         "dosbox-x": {
           "display_name": "DOSBox-X Emulator",
@@ -160,10 +160,10 @@
         "posters": {
           "display_name": "Box Art",
           "description": "HD box art for the Windows 9x collection",
-          "url": "https://github.com/tvollstaedt/exodium/releases/download/content-v5/posters-eXoWin9x-v1.tar.gz",
-          "sha256": "1f9244321a98b2c96cd8faf25bf62c6dcbb16888ec831000d1d0e18eba321578",
-          "size_bytes": 39508524,
-          "version": 1,
+          "url": "https://github.com/tvollstaedt/exodium/releases/download/content-v10/posters-eXoWin9x-v2.tar.gz",
+          "sha256": "c89b9a540a01e943845458362b5e9509bd8ffeef9d7c5e8bef650c5e0cf5c974",
+          "size_bytes": 85492695,
+          "version": 2,
           "install_path": "content/posters/eXoWin9x",
           "supersedes": []
         },
@@ -173,8 +173,8 @@
           "url": "",
           "sha256": "",
           "torrent_file_path": "Content/XOWin9xMetadata.zip",
-          "size_bytes": 4589061615,
-          "version": 1,
+          "size_bytes": 9756561579,
+          "version": 2,
           "install_path": "content/metadata/eXoWin9x",
           "supersedes": []
         }

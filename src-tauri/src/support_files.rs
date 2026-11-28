@@ -78,11 +78,14 @@ pub(crate) static WIN9X_SUPPORT: SupportPack = SupportPack {
         "emulators/dosbox/x98/",
         "emulators/dosbox/config9x.bat",
         "emulators/dosbox/options9x.conf",
+        // G: of every play.conf (resolution .reg files) and its soundfont.
+        "emulators/dosbox/netboot/",
+        "emulators/dosbox/soundcanvas.sf2",
         "emulators/86box98/",
     ],
     label: "Windows 9x OS images + emulators",
     ready: win9x_ready,
-    post: Some(crate::commands::win9x::add_parent_case_aliases),
+    post: None,
     running: AtomicBool::new(false),
     failed: AtomicBool::new(false),
 };

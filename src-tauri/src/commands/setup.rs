@@ -16,7 +16,7 @@ use crate::torrent::TorrentIndex;
 use super::DbState;
 use super::library::{match_torrent_indices, scan_installed_games_with_db};
 use super::paths::{bundled_metadata_dir, bundled_torrent_path, game_root, is_os_metadata, load_root_folder, set_root_folder, DEFAULT_ROOT_FOLDER, LOG_DIR};
-use super::collections::{collection_def, CollectionDef, COLLECTION_MAP};
+use super::collections::{collection_def, CollectionDef, Launcher, COLLECTION_MAP};
 
 
 /// Config value of `network_mode` that keeps the torrent engine shut down.
@@ -472,6 +472,17 @@ pub async fn init_download_manager(
     Ok(count > 0)
 }
 
+/// Does the lock say this zip is already laid down? Only eXoWin9x refreshes:
+/// its confs are the launch authority and a new pack changes them (an old
+/// `W98-C-Net` conf names a parent VHD the new support files no longer
+/// ship), whereas another collection's present confs may be the user's own.
+fn configs_up_to_date(lock: &Path, stamp: &str, refreshing: bool) -> bool {
+    match std::fs::read_to_string(lock) {
+        Ok(content) => !refreshing || content == stamp,
+        Err(_) => false,
+    }
+}
+
 /// Extract a collection's bundled config zip into the root once (marker
 /// file). Both network modes: offline installs need the confs too.
 pub fn extract_bundled_configs(col: &CollectionDef, metadata_dir: Option<&PathBuf>, torrent_root: &Path) {
@@ -483,7 +494,9 @@ pub fn extract_bundled_configs(col: &CollectionDef, metadata_dir: Option<&PathBu
         return;
     }
     let lock = torrent_root.join(format!(".{}_configs_extracted", col.id));
-    if lock.exists() {
+    let refreshing = col.launcher == Launcher::Win9x;
+    let stamp = std::fs::metadata(&cfg_path).map(|m| m.len().to_string()).unwrap_or_default();
+    if configs_up_to_date(&lock, &stamp, refreshing) {
         return;
     }
     log::info!("Extracting {} configs to {}", col.id, torrent_root.display());
@@ -493,11 +506,11 @@ pub fn extract_bundled_configs(col: &CollectionDef, metadata_dir: Option<&PathBu
     let extracted = std::fs::File::open(&cfg_path)
         .map_err(|e| e.to_string())
         .and_then(|f| zip::ZipArchive::new(f).map_err(|e| e.to_string()))
-        .and_then(|mut a| extract_missing_entries(&mut a, torrent_root));
+        .and_then(|mut a| extract_entries(&mut a, torrent_root, refreshing));
     match extracted {
         Ok(n) => {
             log::info!("Extracted {} missing {} config file(s) in {:.1?}", n, col.id, started.elapsed());
-            if let Err(e) = std::fs::write(&lock, "") {
+            if let Err(e) = std::fs::write(&lock, &stamp) {
                 log::warn!("Could not write configs lock for {}: {}", col.id, e);
             }
         }
@@ -506,6 +519,34 @@ pub fn extract_bundled_configs(col: &CollectionDef, metadata_dir: Option<&PathBu
             col.id, e
         ),
     }
+}
+
+/// `overwrite` replaces what is there; otherwise only absent game directories
+/// are laid down (`extract_missing_entries`).
+fn extract_entries<R: std::io::Read + std::io::Seek>(
+    archive: &mut zip::ZipArchive<R>,
+    root: &Path,
+    overwrite: bool,
+) -> Result<usize, String> {
+    if !overwrite {
+        return extract_missing_entries(archive, root);
+    }
+    let mut written = 0;
+    for i in 0..archive.len() {
+        let mut entry = archive.by_index(i).map_err(|e| e.to_string())?;
+        if entry.is_dir() {
+            continue;
+        }
+        let Some(rel) = entry.enclosed_name() else { continue };
+        let dest = root.join(&rel);
+        if let Some(dir) = dest.parent() {
+            std::fs::create_dir_all(dir).map_err(|e| format!("{}: {e}", dir.display()))?;
+        }
+        let mut out = std::fs::File::create(&dest).map_err(|e| format!("{}: {e}", dest.display()))?;
+        std::io::copy(&mut entry, &mut out).map_err(|e| format!("{}: {e}", dest.display()))?;
+        written += 1;
+    }
+    Ok(written)
 }
 
 /// Unpack only the entries whose game directory is absent. eXo lays a
@@ -576,9 +617,15 @@ fn apply_transfer_preferences(session: &Arc<librqbit::Session>, db_state: &State
     crate::torrent::manager::apply_session_limits(session, seeding, up_kbps, down_kbps);
 }
 
+/// Torrents a pack has been replaced by: same files, different pieces, so a
+/// restored session entry would keep seeding and checking against data that
+/// no longer matches. eXoWin9x 1994-1996 -> 1995-1997 (§16).
+const RETIRED_INFOHASHES: &[&str] = &["dd8a867f62a6c9cc939d51c742143de2ac98c9f2"];
+
 /// Drop persisted torrents whose output folder is not EXACTLY the game root
 /// (§2): librqbit keeps the folder a torrent was added with, and adopting
-/// one would write to the old tree while extraction probes the new.
+/// one would write to the old tree while extraction probes the new. Retired
+/// torrents go whatever their folder.
 async fn evict_mismatched_session_torrents(
     session: &Arc<librqbit::Session>,
     persistence_dir: &Path,
@@ -623,7 +670,7 @@ async fn evict_mismatched_session_torrents(
         ) else {
             continue;
         };
-        if normalize(folder) == root_norm {
+        if normalize(folder) == root_norm && !RETIRED_INFOHASHES.contains(&hash.to_ascii_lowercase().as_str()) {
             continue;
         }
         let stale_id = session.with_torrents(|iter| {
@@ -636,7 +683,7 @@ async fn evict_mismatched_session_torrents(
         });
         if let Some(tid) = stale_id {
             log::warn!(
-                "Evicting session torrent {} - persisted output folder {} is not the game root {}",
+                "Evicting session torrent {} - retired, or persisted output folder {} is not the game root {}",
                 hash, folder, root_norm
             );
             if let Err(e) = session
@@ -1631,7 +1678,7 @@ mod data_dir_tests {
 
 #[cfg(test)]
 mod config_extraction_tests {
-    use super::extract_missing_entries;
+    use super::{configs_up_to_date, extract_entries, extract_missing_entries};
     use std::io::Write;
 
     fn archive() -> zip::ZipArchive<std::io::Cursor<Vec<u8>>> {
@@ -1676,5 +1723,32 @@ mod config_extraction_tests {
         assert!(!a.join("A.bat").exists(), "a present directory is taken as complete");
         assert!(!a.join("extra").exists(), "a nested entry belongs to its game directory, not its own");
         assert!(root.path().join("eXo/eXoDOS/!dos/B/dosbox.conf").exists());
+    }
+
+    /// A refreshed pack replaces the confs it ships, user-visible or not.
+    #[test]
+    fn overwrite_replaces_present_directories() {
+        let root = tempfile::tempdir().unwrap();
+        let a = root.path().join("eXo/eXoDOS/!dos/A");
+        std::fs::create_dir_all(&a).unwrap();
+        std::fs::write(a.join("dosbox.conf"), "old pack").unwrap();
+
+        assert_eq!(extract_entries(&mut archive(), root.path(), true).unwrap(), 5);
+        assert_eq!(std::fs::read_to_string(a.join("dosbox.conf")).unwrap(), "bundled A");
+        assert_eq!(extract_entries(&mut archive(), root.path(), false).unwrap(), 1, "only the shallow bat is always written");
+    }
+
+    #[test]
+    fn only_a_refreshing_collection_re_extracts_on_a_new_zip() {
+        let dir = tempfile::tempdir().unwrap();
+        let lock = dir.path().join(".lock");
+        assert!(!configs_up_to_date(&lock, "100", true), "no lock yet");
+        assert!(!configs_up_to_date(&lock, "100", false), "no lock yet");
+        std::fs::write(&lock, "").unwrap(); // what every earlier release wrote
+        assert!(configs_up_to_date(&lock, "100", false), "a user's own confs stay");
+        assert!(!configs_up_to_date(&lock, "100", true), "a legacy lock does not vouch for a refreshing pack");
+        std::fs::write(&lock, "100").unwrap();
+        assert!(configs_up_to_date(&lock, "100", true));
+        assert!(!configs_up_to_date(&lock, "101", true), "a changed zip is laid down again");
     }
 }

@@ -610,3 +610,10 @@
 - Rejected: `allow_burst(max(bps, 16 KiB))` in the librqbit fork (fork commit, re-pin and a re-measure on three platforms, and it would turn seeding-off into a real 1 KB/s upload).
 - Why: 0.16.0 Linux test 2026-10-29: a leftover 2 KB/s limit looked like a dead swarm. librqbit's limiter grants at most one second's quota, a block request above it errors and ends the peer task.
 - Gotcha: lifting a too-low limit at runtime does not recover the session, the dropped peers stay in backoff until a restart. Seeding-off (1 KB/s) relies on the same effect to upload nothing; unmeasured whether re-enabling seeding at runtime uploads before a restart.
+
+## 2026-11-28 - The 1995-1997 Win9x pack replaces the 1994-1996 one
+- Decision: `eXoWin9x` keeps its id and points at the new torrent (`89b72eb6...`); the old infohash is evicted from restored sessions, `refresh_catalog` deletes untouched rows the catalogue lost and nulls the torrent indices of the rest, and the Win9x confs re-extract (overwriting) when the bundled zip changes.
+- Rejected: both packs side by side (two cards, two poster packs, two 2.5 GB support trees, and the same files written by two torrents); keeping stale rows as before (their indices select other files in the rebuilt torrent).
+- Why: eXo's 1995-1997 release rebuilt everything: 32 MiB pieces, a generic per-game launcher, netboot files on G:, 168 games gone, only 15 of 496 shared archives unchanged.
+- Gotcha: remote multiplayer (`x98_26`) is out of scope and no longer detectable; an old game VHD under the new `Play.conf` is untested; the poster pack v2 is built but not published (`content-v10`, before the app release, `--latest=false`).
+

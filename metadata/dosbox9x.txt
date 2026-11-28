@@ -1,664 +1,1443 @@
-20 Squares (1995):x98\dosbox.exe
+20th Century Trivia Challenge (1997):x98\dosbox.exe
+25 Number Game, The (1995):x98\dosbox.exe
 3 Skulls of the Toltecs (1996):x98\dosbox.exe
 3-D Body Adventure (1995):x98\dosbox.exe
 3-D Ultra Pinball - Creep Night (1996):x98\dosbox.exe
+3D Adventures of Sailor Moon (1997):x98\dosbox.exe
+3D Dinosaur Adventure - Anniversary Edition (1997):x98\dosbox.exe
 3D Maze (1995):x98\dosbox.exe
+3D Movie Maker (1995):x98\dosbox.exe
+3D Pets - PC Pup (1997):x98\dosbox.exe
+3D Pets - Splat the Cat (1997):x98\dosbox.exe
+3D Pinball - Space Cadet (1995):x98\dosbox.exe
+3D Tic-Tac-Toe (1996):x98\dosbox.exe
+3D Ultra Minigolf (1997):x98\dosbox.exe
 3D Ultra Pinball (1995):x98\dosbox.exe
+3D Ultra Pinball - The Lost Continent (1997):x98\dosbox.exe
+3DO Games - Decathlon (1997):x98\dosbox.exe
+3rd Millennium (1997):x98\dosbox.exe
+7th Guest, The (1997):x98\dosbox.exe
+7th Legion (1997):x98\dosbox.exe
 9 - The Last Resort (1996):x98\dosbox.exe
 A-10 Cuba (1996):x98\dosbox.exe
+A.D Cop - Overseas Mission (1997):x98\dosbox.exe
+A2 Racer (1997):x98\dosbox.exe
+ABC Mall (1996):x98\dosbox.exe
+ABC Sports - College Football - Heroes of the Gridiron (1997):x98\dosbox.exe
+ABC Sports - Indy Racing (1997):x98\dosbox.exe
+ABC Sports - Monday Night Football '98 (1997):x98\dosbox.exe
+ABC Sports Monday Night Football (1996):x98\dosbox.exe
+ACM 1918 (1997):x98\dosbox.exe
 ACME (1995):x98\dosbox.exe
 AD 2044 (1996):x98\dosbox.exe
+AHx 1 (1997):x98\dosbox.exe
 AI Wars - The Insect Mind (1996):x98\dosbox.exe
 AMBER - Journeys Beyond (1996):x98\dosbox.exe
+Aaron vs. Ruth - Battle of the Big Bats (1997):x98\dosbox.exe
 Ace Ventura (1996):x98\dosbox.exe
+Ace of Spades (1996):x98\dosbox.exe
+Achtung Spitfire (1997):x98\dosbox.exe
+Active Stories Connie and Bonnie's Birthday Blastoff (1997):x98\dosbox.exe
+Activision's Atari 2600 - Action Pack (1995):x98\dosbox.exe
+Activision's Atari 2600 - Action Pack 2 (1995):x98\dosbox.exe
+Activision's Atari 2600 - Action Pack 3 (1995):x98\dosbox.exe
+Activision's Commodore 64 15-Pack (1995):x98\dosbox.exe
+Actua Soccer 2 (1997):x98\dosbox.exe
 Admiral - Sea Battles (1996):x98\dosbox.exe
+Adroid (1995):x98\dosbox.exe
+Adventures Of Goat, The (1996):x98\dosbox.exe
+Adventures of Lomax, The (1997):x98\dosbox.exe
 Adventures of Pinocchio, The (1996):x98\dosbox.exe
+Adventures of Tintin, The - Prisoners of the Sun (1997):x98\dosbox.exe
 Adventures of Valdo and Marie, The (1996):x98\dosbox.exe
+Africa Trail (1997):x98\dosbox.exe
 Afterlife (1996):x98\dosbox.exe
-Aftershock Toolbox for Quake (1996):86box\dosbox.exe
-Age of Sail (1996):x98\dosbox.exe
+Aftershock Toolbox for Quake (1996):x98\dosbox.exe
+Age of Empires (1997):x98\dosbox.exe
+Age of Empires - Conquest of the Empire (1997):x98\dosbox.exe
+Age of Empires - Conquests (1998):x98\dosbox.exe
+Age of Empires - Final Conquest (1998):x98\dosbox.exe
+Age of Empires - Gold Edition (1999):x98\dosbox.exe
+Age of Empires - Sybex (1998):x98\dosbox.exe
+Agent Armstrong (1997):x98\dosbox.exe
+Aggressive (1997):x98\dosbox.exe
+Agile Warrior F-111X (1997):x98\dosbox.exe
+Ahlgrens Bilspelet (1997):x98\dosbox.exe
+Air Blocks (1997):x98\dosbox.exe
+Air Warrior II (1997):x98\dosbox.exe
+Air Warrior III (1997):x98\dosbox.exe
+Akte Europa (1997):86box\dosbox.exe
 Al Unser Jr. Arcade Racing (1995):x98\dosbox.exe
 Aladdin (1996):x98\dosbox.exe
+Alchemist (1997):x98\dosbox.exe
 Alien Tales (1996):x98\dosbox.exe
+All American Gin Rummy (1997):x98\dosbox.exe
 Alley 19 Bowling (1996):x98\dosbox.exe
 Allied General (1995):x98\dosbox.exe
+Alone in the Dark 3 (1996):x98\dosbox.exe
+Amazing Mazez to Amaze (1997):x98\dosbox.exe
 Amazon Trail II (1996):x98\dosbox.exe
 Amazon Trail, The (1996):x98\dosbox.exe
-American Civil War - From Sumter to Appomattox (1996):x98\dosbox.exe
+American Girls Premiere, The (1997):x98\dosbox.exe
 Amok (1996):x98\dosbox.exe
-Amy's Fantasies (1996):x98\dosbox.exe
+An American Tail - Animated MovieBook (1997):x98\dosbox.exe
+Anasazi Tasholiiwe (1997):x98\dosbox.exe
+Anastasia - Adventures with Pooka and Bartok (1997):x98\dosbox.exe
+Ancient Domains of Mystery (1996):x98\dosbox.exe
 Ancient Yacht (1995):x98\dosbox.exe
+Andretti Racing (1997):x98\dosbox.exe
 Angel Egg (1996):x98\dosbox.exe
-Angelique Special (1996):x98\dosbox.exe
-Animals of Farthing Wood, The (1996):x98\dosbox.exe
+Animated Slots 95 (1997):x98\dosbox.exe
+Anstoss 2 - Der Fussballmanager (1997):x98\dosbox.exe
 Apache (1995):x98\dosbox.exe
+Aquazone (1997):x98\dosbox.exe
+Arcade America (1996):x98\dosbox.exe
+Arcade's Greatest Hits - The Midway Collection 2 (1997):x98\dosbox.exe
 Area 51 (1996):x98\dosbox.exe
+Area D (1997):x98\dosbox.exe
+Armed and Delirious (1997):x98\dosbox.exe
+Arrival, The (1997):x98\dosbox.exe
+Art Lesson, The (1996):x98\dosbox.exe
 Art of Fly Fishing Volume One, The - Rivers of the British Isles (1996):x98\dosbox.exe
-ArtRageous (1995):x98\dosbox.exe
+Arthur's Birthday (1997):x98\dosbox.exe
+Arthur's Reading Race (1997):x98\dosbox.exe
 Ashes to Ashes (1996):x98\dosbox.exe
 Assassin 2015 (1996):x98\dosbox.exe
 Asterix and Obelix (1996):x98\dosbox.exe
-Atmosfear - The Third Dimension (1996):x98\dosbox.exe
+Astro Rock (1996):x98\dosbox.exe
+Atlantis - The Lost Tales (1997):x98\dosbox.exe
+Atlantis - The Lost Tales (DVD) (1997):86boxME\dosbox.exe
+Atomic Bomberman (1997):x98\dosbox.exe
+Au Pays de Vocabulon (1997):x98\dosbox.exe
+Auf der Suche Nach dem Ultimate Mix (1996):x98\dosbox.exe
 Avoid The Roids (1996):x98\dosbox.exe
-Backpacker (1995):x98\dosbox.exe
-Bad Mojo (1996):x98\dosbox.exe
+Awesome Animated Monster Maker - Ultra Edition (1997):x98\dosbox.exe
+Babes in Toyland (1997):x98\dosbox.exe
+Babylon 5 - Shadow Wars (1997):x98\dosbox.exe
+BackPacker Junior (1997):x98\dosbox.exe
+Backpacker - The Lost Florence Gold Mine (1997):x98\dosbox.exe
+Backpacker 2 (1997):x98\dosbox.exe
+Backyard Baseball (1997):x98\dosbox.exe
 Bailey's Book House (1995):x98\dosbox.exe
 Baku Baku Animal (1996):x98\dosbox.exe
 Baldies (1996):x98\dosbox.exe
+Balls of Steel (1997):x98\dosbox.exe
 Banzai Bug (1996):x98\dosbox.exe
+Barbie - Cool Looks Fashion Designer (1997):x98\dosbox.exe
+Barbie - Fashion Designer (1996):x98\dosbox.exe
+Barbie - Magic Hair Styler (1997):x98\dosbox.exe
+Barkanoid (1997):x98\dosbox.exe
+Barney Goes to the Circus (1997):x98\dosbox.exe
+Bas de Beer naar Pirateneiland (1996):x98\dosbox.exe
+Baseball Mogul (1997):x98\dosbox.exe
+Battle Arena Toshinden 2 (1997):x98\dosbox.exe
 Battle Beast (1995):x98\dosbox.exe
 Battle Isle 2220 - Shadow of the Emperor (1995):x98\dosbox.exe
-Battleground 2 - Gettysburg (1995):x98\dosbox.exe
-Battleground 3 - Waterloo (1996):x98\dosbox.exe
-Battleground 4 - Shiloh (1996):x98\dosbox.exe
-Battleground 5 - Antietam (1996):x98\dosbox.exe
-Battleground Ardennes (1995):x98\dosbox.exe
 Battleship - The Classic Naval Warfare Game (1996):x98\dosbox.exe
+BeTchachey HaRating (1997):x98\dosbox.exe
+Bear Resemblance (1997):x98\dosbox.exe
+Beasts and Bumpkins (1997):x98\dosbox.exe
+Beat the House 2 (1997):x98\dosbox.exe
 Bedlam (1996):x98\dosbox.exe
 BeeTris (1996):x98\dosbox.exe
 Berenstain Bears in the Dark, The (1996):x98\dosbox.exe
-Bermuda Syndrome (1996):x98\dosbox.exe
+Best Pop Pub Quiz Ever (1997):x98\dosbox.exe
+Betrayal in Antara (1997):x98\dosbox.exe
+Beyond Reality (1997):x98\dosbox.exe
+Beyond Time (1997):x98\dosbox.exe
 Beyond the Limit - Ultimate Climb (1996):x98\dosbox.exe
+Bicycle Pinochle (1997):x98\dosbox.exe
+Bicycle Solitaire (1997):x98\dosbox.exe
 Big Red Racing (1995):x98\dosbox.exe
 Bill Nye The Science Guy - Stop the Rock (1996):x98\dosbox.exe
-Birthright - The Gorgon's Alliance (1996):x98\dosbox.exe
+Birthright - The Gorgon's Alliance (1997):x98\dosbox.exe
 Black Hole (1996):x98\dosbox.exe
+Blackout (1997):x98\dosbox.exe
+Blade Runner (1997):x98\dosbox.exe
 Blast Doors (1996):x98\dosbox.exe
+Blindness (1996):x98\dosbox.exe
+Blinky Bill's Ghost Cave (1997):x98\dosbox.exe
 Blobshop (1996):x98\dosbox.exe
-Board Game for Windows (1996):x98\dosbox.exe
-Bog 2 (1995):x98\dosbox.exe
+Block and Dock (1997):x98\dosbox.exe
+Blood Omen - Legacy of Kain (1997):x98\dosbox.exe
+Blue Heat (1997):x98\dosbox.exe
+Board Game Classics (1997):x98\dosbox.exe
+Board Games For 2 (1996):x98\dosbox.exe
+Bob Squisch und der moosige Mooskonig (1997):x98\dosbox.exe
+Bob The Hamster (1995):x98\dosbox.exe
+BodyWorks 5.0 (1995):x98\dosbox.exe
+Boggle (1997):x98\dosbox.exe
+Bomb Golf (1997):x98\dosbox.exe
+Bomb Jack (1997):x98\dosbox.exe
 Bombman (1996):x98\dosbox.exe
-Boso View Express (1996):86box\dosbox.exe
+Bon Bon Paradise (1997):x98\dosbox.exe
+Bongo Mania (1997):x98\dosbox.exe
+Boogaloopers (1997):x98\dosbox.exe
+Borodino - The Science of Winning (1997):x98\dosbox.exe
+Boso View Express (1996):x98\dosbox.exe
+Bradshaw Football '98 (1997):x98\dosbox.exe
 Brain Dead 13 (1996):x98\dosbox.exe
+British Open Championship Golf (1997):x98\dosbox.exe
+Broken Sword - The Smoking Mirror (1997):x98\dosbox.exe
+Bruce Coville's My Teacher Is an Alien (1997):x98\dosbox.exe
 Bruce Jenner's World Class Decathlon (1996):x98\dosbox.exe
+Bubble Puzzle '97 (1997):x98\dosbox.exe
+Buccaneer (1997):x98\dosbox.exe
 Bug (1995):x98\dosbox.exe
 Bug Too (1996):x98\dosbox.exe
+Bungmyeong (1997):x98\dosbox.exe
 Bust-A-Move (1995):x98\dosbox.exe
 Bustout (1996):x98\dosbox.exe
 Busy World of Richard Scarry, The - Best Reading Program Ever (1996):x98\dosbox.exe
-Caesar II (1995):x98\dosbox.exe
+Byzantine - The Betrayal (1997):x98\dosbox.exe
+Bzzz (1997):x98\dosbox.exe
+CART Precision Racing (1997):86box\dosbox.exe
+CART Racing (1997):x98\dosbox.exe
+Cabela's Sportsman's Challenge (1997):x98\dosbox.exe
+Caesar II (1996):x98\dosbox.exe
+Caesars Palace (1997):x98\dosbox.exe
 Canasta for Windows (1995):x98\dosbox.exe
+Candy Land Adventure (1996):x98\dosbox.exe
+Capitalism Plus (1997):x98\dosbox.exe
+Capsize (1995):x98\dosbox.exe
+Captain Quazar (1997):x98\dosbox.exe
+Carax '95 (1997):x98\dosbox.exe
+Card Game Classics (1995):x98\dosbox.exe
+Carmageddon (1997):x98\dosbox.exe
+Carmageddon - Splat Pack (1997):x98\dosbox.exe
+Carmen Sandiego - Word Detective (1997):x98\dosbox.exe
+Case for Cap and Co, A (1997):x98\dosbox.exe
+Casino (1997):x98\dosbox.exe
+Casper - The Interactive Adventure (1997):x98\dosbox.exe
+Casper's Treasure Hunt (1997):x98\dosbox.exe
+Cassandra Galleries (1997):x98\dosbox.exe
 Castle Explorer (1996):x98\dosbox.exe
 Castle Infinity (1996):x98\dosbox.exe
+Cat in the Hat (1997):x98\dosbox.exe
 CatFight - The Ultimate Female Fighting Game (1996):x98\dosbox.exe
+Catch the Unabomber (1996):x98\dosbox.exe
+Catz II - Your Virtual Petz (1997):x98\dosbox.exe
 Caveland (1996):x98\dosbox.exe
-Chaos Overlords (1996):86box\dosbox.exe
+Ceremony of Innocence (1997):x98\dosbox.exe
+Chaos Island - The Lost World - Jurassic Park (1997):x98\dosbox.exe
+Chaos Overlords (1996):x98\dosbox.exe
+Chatka Malolatka - Angielski dla dzieci (1997):x98\dosbox.exe
 Cheat Mine (1996):x98\dosbox.exe
+Checkers for Windows 95 (1997):x98\dosbox.exe
+Chenard (1997):x98\dosbox.exe
+Chess Kids (1995):x98\dosbox.exe
 Chessmaster 4000 Turbo, The (1995):x98\dosbox.exe
 Chessmaster 5000 - 10th Anniversary Edition (1996):x98\dosbox.exe
+Chessmaster 5500 (1997):x98\dosbox.exe
 Chinese Checkers (1995):x98\dosbox.exe
-Chop Suey (1995):x98\dosbox.exe
+Chitty Chitty Bang Bang's Adventure in Tinker Town (1996):x98\dosbox.exe
+Chron X (1997):x98\dosbox.exe
+Cine Studio (1996):x98\dosbox.exe
+Circle of Blood (1996):x98\dosbox.exe
+Civil War II - Unconditional Surrender (1997):x98\dosbox.exe
 Claim to Power (1995):x98\dosbox.exe
 Clandestiny (1996):x98\dosbox.exe
-ClockWerx (1995):x98\dosbox.exe
+Claw (1997):x98\dosbox.exe
+Clock Tower (1997):x98\dosbox.exe
 Close Combat (1996):x98\dosbox.exe
+Close Combat - A Bridge Too Far (1997):x98\dosbox.exe
 Clue (1996):x98\dosbox.exe
+ClueFinders - 4th Grade Adventures (1997):x98\dosbox.exe
+Clueless CD-ROM (1997):x98\dosbox.exe
+Color Me Fun - Aladdin and the Magic Lamp (1996):x98\dosbox.exe
+Combat Chess (1997):x98\dosbox.exe
 Comix Zone (1995):x98\dosbox.exe
+Command - Aces of the Deep (1995):x98\dosbox.exe
 Command And Conquer - Red Alert (1996):x98\dosbox.exe
-Congo The Movie - Descent into Zinj (1995):x98\dosbox.exe
+Command and Conquer (Special Gold Edition) (1997):x98\dosbox.exe
+Command and Conquer - Red Alert - Counterstrike (1997):x98\dosbox.exe
+Command and Conquer - Red Alert - The Aftermath (1997):x98\dosbox.exe
 Connect4 (1995):x98\dosbox.exe
-Connections (1995):x98\dosbox.exe
-Cosmology of Kyoto (1995):x98\dosbox.exe
-Counting On Frank - A Math Adventure (1994):x98\dosbox.exe
-Crayon Factory, The (1995):x98\dosbox.exe
-Crazy Crack (1995):x98\dosbox.exe
+Conquest Earth - First Encounter (1997):x98\dosbox.exe
+Conquest of Elysium II (1997):x98\dosbox.exe
+Corel Chess (1995):x98\dosbox.exe
+Corel Wild Ride (1996):x98\dosbox.exe
+Corum - Jeoju Badeun Ttang (1997):x98\dosbox.exe
+Crash (1997):x98\dosbox.exe
+Crayola Art Studio 2 (1996):x98\dosbox.exe
+Crazy Drake (1997):x98\dosbox.exe
 Crazy Gravity (1996):x98\dosbox.exe
+Crazy Tetris (1997):x98\dosbox.exe
 Creature Crunch (1996):x98\dosbox.exe
 Creatures (1996):x98\dosbox.exe
+Creatures - Life Kit 1 (1997):x98\dosbox.exe
 Crib (1996):x98\dosbox.exe
+Cricket '97 (1997):x98\dosbox.exe
+Cricket 97 - Ashes Tour Edition (1997):x98\dosbox.exe
 Cross World (1996):x98\dosbox.exe
+Crow, The - City of Angels (1997):x98\dosbox.exe
+Crusader - Adventure Out of Time (1997):x98\dosbox.exe
+Crush Deluxe (1997):x98\dosbox.exe
+Crypt Killer (1997):x98\dosbox.exe
 Crystal Skull, The (1996):x98\dosbox.exe
-Cubix (1995):x98\dosbox.exe
+Curious George - ABC Adventure (1996):x98\dosbox.exe
+Curious George - Comes Home (1996):x98\dosbox.exe
 Curious George - Early Learning Adventure (1996):x98\dosbox.exe
-CyberDome (1996):x98\dosbox.exe
+Curious George Learns Phonics (1997):x98\dosbox.exe
+Curse of Monkey Island, The (1997):x98\dosbox.exe
+Cyber Troopers - Virtual On (1997):86box\dosbox.exe
+CyberDillo (1996):x98\dosbox.exe
+CyberDome (1996):86box\dosbox.exe
 CyberGladiators (1996):x98\dosbox.exe
-CyberSpeed (1995):86box\dosbox.exe
+CyberSpeed (1995):x98\dosbox.exe
+Cyberswine (1997):x98\dosbox.exe
 D (1995):x98\dosbox.exe
-DOOM (1995):x98\dosbox.exe
+D.A. - Pursuit of Justice - The Gatsby Diamond Jewelry Theft (1997):86box\dosbox.exe
+D.A. - Pursuit of Justice - The Rat Tattoo Murder (1997):86box\dosbox.exe
+D.A. - Pursuit of Justice - The Sunset Boulevard Deuce (1997):86box\dosbox.exe
+D.O.G. - Fight for Your Life (1997):x98\dosbox.exe
+DK Dinosaur Hunter (1996):x98\dosbox.exe
+DK EyeWitness Encyclopedia of Science 2.0 (1996):x98\dosbox.exe
+DK EyeWitness Encyclopedia of Space and the Universe (1996):x98\dosbox.exe
+DK History's Greatest Battles (1996):x98\dosbox.exe
+DK The Ultimate Human Body 2.0 (1996):x98\dosbox.exe
+DOOM (1996):x98\dosbox.exe
 DOOM II (1995):x98\dosbox.exe
 DX Ball (1996):x98\dosbox.exe
-Dagger's Rage (1995):x98\dosbox.exe
+Daedalus Encounter DVD (1997):x98\dosbox.exe
 Daley Thompson's World Class Decathlon (1996):x98\dosbox.exe
+Dally Doo - You Can Too - Numbers (1997):x98\dosbox.exe
+Dam (1997):x98\dosbox.exe
 Darby the Dragon (1996):x98\dosbox.exe
-Dark Chaser (1995):x98\dosbox.exe
+Dark Angael (1997):x98\dosbox.exe
+Dark Colony (1997):x98\dosbox.exe
+Dark Colony (Covermount Demo Version) (1997):x98\dosbox.exe
+Dark Corona - Pegasus (1997):x98\dosbox.exe
+Dark Earth (1997):x98\dosbox.exe
 Dark Eye, The (1995):x98\dosbox.exe
-Dark Hour for Quake (1996):86box\dosbox.exe
+Dark Hour for Quake (1996):x98\dosbox.exe
+Dark Judgement (1997):x98\dosbox.exe
+Dark Reign - The Future of War (1997):x98\dosbox.exe
+Dark Rift (1997):86box\dosbox.exe
 Dave Dude (1996):x98\dosbox.exe
-Day at the Races (1994):x98\dosbox.exe
-Daytona USA (1996):86box\dosbox.exe
+Day the World Broke, The (1997):x98\dosbox.exe
+Days of Oblivion (1996):x98\dosbox.exe
+Daytona USA (1996):x98\dosbox.exe
 Daytona USA Deluxe (1996):x98\dosbox.exe
+Dead Reckoning (1997):86box\dosbox.exe
 Deadlock - Planetary Conquest (1996):x98\dosbox.exe
 Deadly Rooms of Death Collection (1996):x98\dosbox.exe
 Deadly Tide (1996):x98\dosbox.exe
+Death Drome (1997):x98\dosbox.exe
 DeathKeep (1996):x98\dosbox.exe
+Deathmatch Maker (1997):x98\dosbox.exe
+Decisive Battles of WWII - Ardennes Offensive (1997):x98\dosbox.exe
+Deer Hunter (1997):x98\dosbox.exe
+Defense of the Squid Man (1997):x98\dosbox.exe
+Defiance (1997):x98\dosbox.exe
+Deicide 3 - Distorted Existence (1997):86box\dosbox.exe
+DemonStar (1997):x98\dosbox.exe
+Demonworld (1997):x98\dosbox.exe
+Den' Rozhdeniya 2 (1997):x98\dosbox.exe
 Destiny (1996):x98\dosbox.exe
+Destruction Carnival (1997):x98\dosbox.exe
 Destruction Derby 2 (1996):x98\dosbox.exe
+Detective Bogey (1997):x98\dosbox.exe
 Deus (1996):x98\dosbox.exe
 Devo Presents - Adventures of the Smart Patrol (1996):x98\dosbox.exe
 Diablo (1996):x98\dosbox.exe
-Die Hard Trilogy (1996):86box\dosbox.exe
+Diablo Hellfire (1997):x98\dosbox.exe
+Diamond Bird (1997):x98\dosbox.exe
+Die Hard Trilogy (1996):x98\dosbox.exe
+Die Phantastische Reise Nach Terra-Gon (1997):x98\dosbox.exe
+Dig-Dogs - Factory X (1997):x98\dosbox.exe
+Dilbert's Desktop Games (1997):x98\dosbox.exe
 Dino Match (1995):x98\dosbox.exe
+DinoMight Baseball (1997):x98\dosbox.exe
+Disccover (1997):x98\dosbox.exe
 Discworld II - Mortality Bytes (1996):x98\dosbox.exe
-Disney's Animated Storybook - Toy Story (1996):x98\dosbox.exe
+Disney's Activity Center - The Lion King (1995):x98\dosbox.exe
+Disney's Animated Storybook - 101 Dalmatians (1997):x98\dosbox.exe
+Disney's Animated Storybook - The Hunchback of Notre Dame (1996):x98\dosbox.exe
 Disney's Animated Storybook - Winnie the Pooh and the Honey Tree (1995):x98\dosbox.exe
+Disney's Animated Storybook Pocahontas (1995):x98\dosbox.exe
+Disney's Ariels Story Studio (1997):x98\dosbox.exe
+Disney's Hercules (1997):x98\dosbox.exe
 Disney's Hot Shots - Timon and Pumbaa's Jungle Pinball (1995):x98\dosbox.exe
+Disney's Ready for Math with Pooh (1997):x98\dosbox.exe
+Disney's Ready to Read with Pooh (1997):x98\dosbox.exe
 Disney's The Hunchback of Notre Dame - 5 Topsy Turvy Games (1996):x98\dosbox.exe
 Disney's Timon and Pumbaa's Jungle Games (1995):x98\dosbox.exe
 Disney's Toy Story (1995):x98\dosbox.exe
-Disney's Toy Story - Activity Center (1996):x98\dosbox.exe
+Diva X - NJ de Bahia (E) (1997):x98\dosbox.exe
+Doctor Who - Destiny of the Doctors (1997):x98\dosbox.exe
 DogDay (1996):x98\dosbox.exe
 Dogs of War (1996):x98\dosbox.exe
-Dominoes (1996):x98\dosbox.exe
-Doonesbury Election Game Campaign '96, The (1995):x98\dosbox.exe
+Dogz II - Your Virtual Petz (1997):x98\dosbox.exe
+Dominoes for Windows (1996):x98\dosbox.exe
+Doraon Yeongung Hong Gildong (1995):x98\dosbox.exe
+Dossier Desiree (1997):x98\dosbox.exe
 Double Switch (1995):x98\dosbox.exe
 Dr. Mysto The Mindreader (1996):x98\dosbox.exe
 Dr. Seuss ABC (1995):x98\dosbox.exe
 Dr. Sulfur's Night Lab (1996):x98\dosbox.exe
 Dracula's Secret (1996):x98\dosbox.exe
+Drag-n-Drop Solitaire 95 (1995):x98\dosbox.exe
+Dragon Dice (1997):x98\dosbox.exe
 Dragon Lore II - The Heart of the Dragon Man (1996):x98\dosbox.exe
 Dragon's Lair II - Time Warp (1996):x98\dosbox.exe
 DragonHeart - Fire and Steel (1996):x98\dosbox.exe
+Dragonheart - Medieval Creativity Center (1996):x98\dosbox.exe
+Dragons Lair DVD-ROM (1997):86boxME\dosbox.exe
+Drain Storm (1997):x98\dosbox.exe
+Dreams to Reality (1997):x98\dosbox.exe
 Drowned God - Conspiracy of the Ages (1996):x98\dosbox.exe
-Duck City (1996):x98\dosbox.exe
-Duck Shot (1995):x98\dosbox.exe
+Druid - Daemons of the Mind (1997):x98\dosbox.exe
+Duckman - The Graphic Adventures of a Private Dick (1997):x98\dosbox.exe
+Duke Xtreme (1997):x98\dosbox.exe
+Dungeon Keeper (1997):x98\dosbox.exe
+Dungeon Keeper - The Deeper Dungeons (1997):x98\dosbox.exe
 Dust - A Tale of the Wired West (1995):x98\dosbox.exe
-EF 2000 Special Edition (1996):86box\dosbox.exe
+EF 2000 Special Edition (1996):x98\dosbox.exe
+ETowers (1997):x98\dosbox.exe
+EVE Burst Error (1997):x98\dosbox.exe
 EarthSiege 2 (1996):x98\dosbox.exe
 Earthworm Jim Special Edition (1995):x98\dosbox.exe
-Eberouge (1996):x98\dosbox.exe
-Eco East Africa (1995):x98\dosbox.exe
+Eat My Dust (1997):x98\dosbox.exe
+Ecco The Dolphin (1995):x98\dosbox.exe
+Ecstatica (1997):x98\dosbox.exe
+Ecstatica II (1997):x98\dosbox.exe
 Egger Land (1996):x98\dosbox.exe
-Elroy Goes Bugzerk (1995):86box\dosbox.exe
-Elroy Hits the Pavement (1996):x98\dosbox.exe
-Emit Vol. 1 - Toki no Maigo (1995):x98\dosbox.exe
-Emit Vol. 2 - Inochigake no Tabi (1995):x98\dosbox.exe
-Emit Vol. 3 - Watashi ni Sayonara o (1995):x98\dosbox.exe
+Egypt 1156 B.C. - Tomb of the Pharaoh (1997):x98\dosbox.exe
+Egyptia (1997):x98\dosbox.exe
+Elroys Costume Closet (1997):x98\dosbox.exe
+Emperor of the Fading Suns (1997):x98\dosbox.exe
 Empire II - The Art of War (1996):x98\dosbox.exe
 Endorfun (1995):x98\dosbox.exe
 Enemy Nations (1996):x98\dosbox.exe
+Entombed Enhanced (1997):x98\dosbox.exe
+Entrepreneur (1997):x98\dosbox.exe
+Eraser - Turnabout (1997):x98\dosbox.exe
+Eric's Ultimate Solitaire CD (1997):x98\dosbox.exe
+Ernie Pank i Bayonne (1997):x98\dosbox.exe
+Escape 2 (1997):x98\dosbox.exe
+Escape from the Haunted House (1997):x98\dosbox.exe
 Evidence - The Last Report (1996):x98\dosbox.exe
-Evocation Oltre il Sogno (1995):x98\dosbox.exe
+Evolution - The Game of Intelligent Life (1997):x98\dosbox.exe
+Excalibur 2555 A.D. (1997):x98\dosbox.exe
+Expert Favorite Games for 95 (1997):x98\dosbox.exe
+Extreme Tactics (1997):x98\dosbox.exe
+F-22 - Air Dominance Fighter (1997):x98\dosbox.exe
+F-22 Raptor (1997):x98\dosbox.exe
+F-A-18 Hornet 3.0 (1997):x98\dosbox.exe
+F-A-18 Korea (1997):x98\dosbox.exe
+F1 Racing Simulation (1997):86box\dosbox.exe
+FIFA - Road to World Cup '98 (1997):86box\dosbox.exe
 FIFA Soccer 97 (1996):x98\dosbox.exe
-FX Fighter Turbo (1996):86box\dosbox.exe
+FIFA Soccer Manager (1997):x98\dosbox.exe
+FX Fighter Turbo (1996):x98\dosbox.exe
 Fable (1996):x98\dosbox.exe
+FairyTale - A True Story - Activity Center (1997):x98\dosbox.exe
+Fallen Haven (1997):x98\dosbox.exe
+Fallout (1997):x98\dosbox.exe
+Fallout (Demo Version) (1997):x98\dosbox.exe
 Fatal Fury 3 - Road to the Final Victory (1996):x98\dosbox.exe
+Fathom - The Game of Tiles (1997):x98\dosbox.exe
 Fatty Bear's Birthday Surprise (1995):x98\dosbox.exe
+Feeble Files, The (1997):x98\dosbox.exe
 Fennels Figure Math, The (1996):x98\dosbox.exe
+Fighter (1995):x98\dosbox.exe
 Fin Fin On Teo, the Magic Planet (1996):x98\dosbox.exe
+Final Conflict (1997):x98\dosbox.exe
 Final DOOM (1996):x98\dosbox.exe
+Final Liberation - Warhammer Epic 40,000 (1997):x98\dosbox.exe
+Final Racing - Cyber Space 2001 (1997):x98\dosbox.exe
 Fire Fight (1996):x98\dosbox.exe
+Fisher Price - 123's (1995):x98\dosbox.exe
+Fisher Price - ABC's (1995):x98\dosbox.exe
+Fisher Price - Ready For School Kindergarten (1995):x98\dosbox.exe
 Fisher-Price - Learning in Toyland (1996):x98\dosbox.exe
 Fisher-Price Great Adventures - Castle (1995):x98\dosbox.exe
 Fisher-Price Great Adventures - Pirate Ship (1996):x98\dosbox.exe
-FlagTower - The Unexplained (1996):x98\dosbox.exe
+Flappy 95 (1996):x98\dosbox.exe
 Flight Unlimited (1996):x98\dosbox.exe
+Flight Unlimited II (1997):x98\dosbox.exe
 Flip-Flop (1995):x98\dosbox.exe
+FlipOut (1997):x98\dosbox.exe
+Flying Corps Gold (1997):x98\dosbox.exe
+Football Mogul (1997):x98\dosbox.exe
+Forbes - Corporate Warrior (1997):x98\dosbox.exe
+Forced Alliance - The Glarious Mandate (1997):x98\dosbox.exe
+Forgotten Saga - Plus Pack (1997):x98\dosbox.exe
+Fork in the Tale, A (1997):x98\dosbox.exe
+Formula 1 (1997):x98\dosbox.exe
+Formula Karts (1997):x98\dosbox.exe
 Foul Play - Mystery at Awkward Manor (1995):x98\dosbox.exe
-Frankenstein - Through the Eyes of the Monster (1995):x98\dosbox.exe
+Four Winds Mah Jong (1997):x98\dosbox.exe
+Fractal Fighters (1996):x98\dosbox.exe
+Fred und das Flaschenfahrrad (1997):x98\dosbox.exe
 Freddi Fish 2 - The Case of the Haunted Schoolhouse (1996):x98\dosbox.exe
 Freddi Fish and Luther's Maze Madness (1996):x98\dosbox.exe
 Freddi Fish and Luther's Water Worries (1996):x98\dosbox.exe
 Freddi Fish and the Case of the Missing Kelp Seeds (1996):x98\dosbox.exe
 Free Enterprise (1996):x98\dosbox.exe
+French Open '98 (1997):x98\dosbox.exe
+Fritz 4 (1995):x98\dosbox.exe
+Fritz 5 (1997):x98\dosbox.exe
+Frog and Toad Are Friends (1996):x98\dosbox.exe
+Frogger (1997):x98\dosbox.exe
 Front Page Sports - Baseball Pro '96 Season (1996):x98\dosbox.exe
+Front Page Sports - Baseball Pro '98 (1997):x98\dosbox.exe
 Front Page Sports - Football Pro '97 (1996):x98\dosbox.exe
+Front Page Sports - Football Pro '98 (1997):x98\dosbox.exe
+Front Page Sports - Golf (1997):x98\dosbox.exe
+Front Page Sports - Ski Racing (1997):86box\dosbox.exe
+Front Page Sports - Trophy Bass 2 - Northern Lakes (1997):x98\dosbox.exe
 Front Page Sports - Trophy Bass 2 Deluxe (1996):x98\dosbox.exe
+Front Page Sports - Trophy Rivers (1997):x98\dosbox.exe
 Fructus (1996):x98\dosbox.exe
+Fugitive, The (1996):x98\dosbox.exe
 Full Tilt 2 Pinball (1996):x98\dosbox.exe
 Full Tilt Pinball (1996):x98\dosbox.exe
-Fun With Electronics (1995):x98\dosbox.exe
+Fun School 5 in Space (1996):x98\dosbox.exe
+Fun on the Farm with Barney (1997):x98\dosbox.exe
 Fury 3 (1995):x98\dosbox.exe
+G-Nome (1997):x98\dosbox.exe
+G-Police (1997):x98\dosbox.exe
 GNU Chess (1995):x98\dosbox.exe
-Gabriel Knight 2 - The Beast Within (1995):x98\dosbox.exe
-Gabriel Knight Sins of the Fathers (1996):x98\dosbox.exe
 Gadget - Invention, Travel and Adventure (1995):x98\dosbox.exe
-Games Room, The (1996):x98\dosbox.exe
+Gag - Otvjaznoe Prikluchenie (1997):x98\dosbox.exe
+Gagboy (1997):x98\dosbox.exe
+Galactic Attack (1997):x98\dosbox.exe
+Galagatron (1996):x98\dosbox.exe
+Galapagos (1997):x98\dosbox.exe
+Galata (1996):x98\dosbox.exe
+Games Factory, The (1996):x98\dosbox.exe
+Games People Play - Hearts, Spades and Euchre (1997):x98\dosbox.exe
+Games Sampler 1 for Windows 95 (1996):x98\dosbox.exe
 Games Sampler 2 for Windows 95 (1996):x98\dosbox.exe
 Garfield - Caught in the Act (1996):x98\dosbox.exe
-Gazillionaire Deluxe (1996):x98\dosbox.exe
+Gary Gadget - Building Cars (1997):x98\dosbox.exe
 Gearheads (1996):x98\dosbox.exe
 Gelules (1996):x98\dosbox.exe
 GeoSafari Animals (1996):x98\dosbox.exe
-Get Ready for School, Charlie Brown! (1995):x98\dosbox.exe
 Gex (1996):x98\dosbox.exe
-Ghostly Desires (1995):x98\dosbox.exe
+Golden Gate (1997):x98\dosbox.exe
 Golden Nugget (1996):x98\dosbox.exe
+Gooch Grundy's X-Decathlon (1997):x98\dosbox.exe
+Gooka (1997):x98\dosbox.exe
+Goosebumps - Attack of the Mutant (1997):x98\dosbox.exe
 Goosebumps - Escape from Horrorland (1996):x98\dosbox.exe
+Gordak (1997):x98\dosbox.exe
+Gothos (1997):x98\dosbox.exe
 Gowords Assistant, The (1996):x98\dosbox.exe
-Graduation for Windows 95 (1996):x98\dosbox.exe
-Grand Prix Manager (1995):x98\dosbox.exe
-Grand Prix Manager 2 (1996):x98\dosbox.exe
-Gravity (1995):x98\dosbox.exe
+Gradius Deluxe Pack (1997):x98\dosbox.exe
+Grammar Games (1996):x98\dosbox.exe
+Grand Slam (1997):x98\dosbox.exe
+Grand Theft Auto (1997):x98\dosbox.exe
+Grant, Lee, Sherman - Civil War - 2 Generals (1997):x98\dosbox.exe
+Gravity Well (1997):x98\dosbox.exe
+Great Adventures by Fisher-Price - Wild Western Town (1997):x98\dosbox.exe
+Great Battles of Alexander (1997):x98\dosbox.exe
+Great Battles of Hannibal (1997):x98\dosbox.exe
+Great Canadian Scientists (1996):x98\dosbox.exe
+Great Generals of the 20th Century (1996):x98\dosbox.exe
 Great Green Mouse Disaster, The (1996):x98\dosbox.exe
+Great Moomin Party, The (1996):x98\dosbox.exe
+Great Nations (1997):x98\dosbox.exe
+Great Treasure Hunt (1997):x98\dosbox.exe
 Greatest Moments of Our Time (1996):x98\dosbox.exe
 Green Eggs and Ham (1996):x98\dosbox.exe
 Green Thumb Cards (1996):x98\dosbox.exe
 Gregory and the Hot Air Balloon (1996):x98\dosbox.exe
 Grid Runner (1996):86box\dosbox.exe
+Grin and Bare It Vol 1 (1997):x98\dosbox.exe
+Grin and Bare It Vol 2 (1997):x98\dosbox.exe
+Grossology (1997):x98\dosbox.exe
 Gubble (1996):x98\dosbox.exe
-Hangman 2 (1994):x98\dosbox.exe
+Gundam 0079 - The War for Earth (1997):x98\dosbox.exe
+Halls of the Dead - Faery Tale Adventure II (1997):x98\dosbox.exe
 Hangman 95 (1996):x98\dosbox.exe
 Hansel and Gretel and the Enchanted Castle (1995):x98\dosbox.exe
+Happy and Indigo - Following the North Arrow (1996):x98\dosbox.exe
+Happy and Indigo - Green Adventure (1996):x98\dosbox.exe
+Happy and Indigo - Green Land (1996):x98\dosbox.exe
+Happy and Indigo - Journey to Iris, The (1996):x98\dosbox.exe
+Happy and Indigo - Journey to Space, The (1996):x98\dosbox.exe
+Happy and Indigo - Love Star (1996):x98\dosbox.exe
+Harpoon Classic 97 (1996):x98\dosbox.exe
 Haruhiko Shono - Preview and Reprise (1995):x98\dosbox.exe
+Have a N.I.C.E. Day (1997):x98\dosbox.exe
 Havoc (1995):x98\dosbox.exe
+Health Quest Version 2 (1996):x98\dosbox.exe
+Heavy Gear (1997):x98\dosbox.exe
+Helicop Investigates Words and Numbers (1996):x98\dosbox.exe
+Helicops (1997):x98\dosbox.exe
 Hellbender (1996):x98\dosbox.exe
 Heroes of Might and Magic (1996):x98\dosbox.exe
+Heroes of Might and Magic II - The Price of Loyalty (1997):x98\dosbox.exe
 Heroes of Might and Magic II - The Succession Wars (1996):x98\dosbox.exe
+Hexen - Beyond Heretic (1997):x98\dosbox.exe
+Hexen II (1997):x98\dosbox.exe
 Hind - The Russian Combat Helicopter Simulation (1996):x98\dosbox.exe
+History of Medicine, A (1995):x98\dosbox.exe
 Hive, The (1995):x98\dosbox.exe
-Holiday Island (1996):x98\dosbox.exe
+Hollywood Mogul (1997):x98\dosbox.exe
+Hollywood Monsters (1997):x98\dosbox.exe
+Hong Kong Mahjong Pro (1997):x98\dosbox.exe
 Hooves of Thunder (1996):x98\dosbox.exe
+Hot Leather 2 - Levels of Doom (1997):x98\dosbox.exe
+Hot Wheels Rally (1996):x98\dosbox.exe
 Hover (1995):x98\dosbox.exe
+HoverRace (1995):x98\dosbox.exe
 Hoyle Blackjack (1996):x98\dosbox.exe
-Hoyle Bridge (1996):x98\dosbox.exe
 Hoyle Casino (1996):x98\dosbox.exe
-Hoyle Childrens Collection (1996):x98\dosbox.exe
+Hoyle Classic Board Games (1997):x98\dosbox.exe
+Hoyle Classic Card Games (1997):x98\dosbox.exe
 Hoyle Classic Games (1995):x98\dosbox.exe
-Hoyle Solitaire (1996):x98\dosbox.exe
-Hugo's Horrific Adventure (1995):x98\dosbox.exe
+Hoyle Poker (1997):x98\dosbox.exe
+Hugo 5 (1997):x98\dosbox.exe
+Hugo Winter Games (1997):x98\dosbox.exe
 Hunter Hunted (1996):x98\dosbox.exe
-HyperBlade (1996):86box\dosbox.exe
-Hyperoid (1994):x98\dosbox.exe
-ISIS (1996):x98\dosbox.exe
+Hupchoo - The Gorps and the Sneezing Spell (1996):x98\dosbox.exe
+Huygen's Disclosure (1996):x98\dosbox.exe
+Hyper Crazy Climber (1996):x98\dosbox.exe
+HyperBlade (1996):x98\dosbox.exe
+I Can Be a Dinosaur Finder (1997):x98\dosbox.exe
+Icarus - Sanctuary of the Gods (1997):x98\dosbox.exe
 Ice and Fire (1995):x98\dosbox.exe
-Icebreaker (1996):x98\dosbox.exe
-Idol Janshi Suchie-Pai Special (Japan) (1996):x98\dosbox.exe
-In Grandma's Attic (1996):x98\dosbox.exe
+Ignition (1997):x98\dosbox.exe
+Imperialism (1997):x98\dosbox.exe
+In the Hunt (1997):86box\dosbox.exe
 Incredible Machine 2, The (1995):x98\dosbox.exe
+Incubation - The Wilderness Missions (1997):x98\dosbox.exe
+Incubation - Time Is Running Out (1997):x98\dosbox.exe
+Independence Day (1997):x98\dosbox.exe
+Independence War - The Starship Simulator (1997):x98\dosbox.exe
 Indian in the Cupboard, The (1995):x98\dosbox.exe
+Indoor Sports (1997):x98\dosbox.exe
+Industry Giant (1997):x98\dosbox.exe
+Industry Giant - Gold (1997):x98\dosbox.exe
 IndyCar Racing II (1996):x98\dosbox.exe
+Infinite Patience (1997):x98\dosbox.exe
+Ingenious (1997):x98\dosbox.exe
+Interactive Adventures of Blake and Mortimer - The Time Trap (1997):x98\dosbox.exe
+International Rally Championship (1997):x98\dosbox.exe
 International Rugby League (1996):x98\dosbox.exe
-International Test Cricket (1995):x98\dosbox.exe
+Interstate '76 (1997):86box\dosbox.exe
 Invaders 95 (1995):x98\dosbox.exe
+Invention Studio (1996):x98\dosbox.exe
 Inventor Labs (1996):x98\dosbox.exe
 Iron Angel of the Apocalypse - The Return - Premium Version (1996):x98\dosbox.exe
-J.B. Harold - Blue Chicago Blues (1995):x98\dosbox.exe
+Iz and Auggie - Escape From Dimension Q (1996):x98\dosbox.exe
+JSF (1997):x98\dosbox.exe
+Jack Nicklaus 4 (1997):x98\dosbox.exe
+Jack Nicklaus 5 (1997):x98\dosbox.exe
+Jack Orlando - A Cinematic Adventure (1997):x98\dosbox.exe
+Jan Pienkowski - Haunted House (1997):x98\dosbox.exe
+Jane's Combat Simulations - 688(I) Hunter-Killer (1997):x98\dosbox.exe
+Jane's Combat Simulations - Longbow 2 (1997):x98\dosbox.exe
 Jane's Combat Simulations - USNF'97 - U.S. Navy Fighters (1996):x98\dosbox.exe
+Jane's Combat Simulations ATF - Advanced Tactical Fighters Gold (1997):x98\dosbox.exe
+Jet Moto (1997):86box\dosbox.exe
+Jezus Messias (1997):x98\dosbox.exe
 Jigsaws Galore (1996):x98\dosbox.exe
-Jiji and the Mysterious Forest Chapter 3 (1996):x98\dosbox.exe
-Johnny Mnemonic (1995):x98\dosbox.exe
+Jimmy Houston's Bass Tournament U.S.A. '97 (1997):x98\dosbox.exe
+Jolly Post Office, The (1997):x98\dosbox.exe
+Jolly Postman's Party, The (1997):x98\dosbox.exe
+Jongg CD (1997):x98\dosbox.exe
+Jonny Quest The Real Adventures - Cover-Up at Roswell (1996):x98\dosbox.exe
 Josephine - Portrait of an Assassin (1996):x98\dosbox.exe
 Journey to the Centre of the Earth (1995):x98\dosbox.exe
+Journeyman Project 2 (1995):x98\dosbox.exe
+JumpAhead French (1997):x98\dosbox.exe
+JumpStart - 2nd Grade Math (1997):x98\dosbox.exe
 JumpStart 1st Grade (1995):x98\dosbox.exe
 JumpStart 2nd Grade (1996):x98\dosbox.exe
+JumpStart Adventures - 5th Grade - Jo Hammet, Kid Detective (1997):x98\dosbox.exe
 JumpStart Adventures 3rd Grade - Mystery Mountain (1996):x98\dosbox.exe
 JumpStart Adventures 4th Grade - Haunted Island (1996):x98\dosbox.exe
 JumpStart Kindergarten Reading (1996):x98\dosbox.exe
 JumpStart Pre K (1996):x98\dosbox.exe
+JumpStart Reading for First Graders (1997):x98\dosbox.exe
+JumpStart Reading for Second Graders (1997):x98\dosbox.exe
+JumpStart Spanish (1997):x98\dosbox.exe
+JumpStart Toddlers (1996):x98\dosbox.exe
+JumpStart Typing (1997):x98\dosbox.exe
+Jumpstart 1st Grade Math (1997):x98\dosbox.exe
 Jumpstart Kindergarten (1995):x98\dosbox.exe
 Jungle Book (1996):x98\dosbox.exe
 Jungle Book, The (1996):x98\dosbox.exe
+Just Grandma and Me (1997):x98\dosbox.exe
+KKnD - Krush Kill 'N' Destroy Xtreme (1997):x98\dosbox.exe
+KU2 IMPACT (1995):x98\dosbox.exe
+Kajko i Kokosz (1997):x98\dosbox.exe
+Kaptein Sabeltann (1997):x98\dosbox.exe
+Karma - Immortal Wrath (1997):x98\dosbox.exe
+Kef-Li Learns Hebrew (1997):x98\dosbox.exe
+Kichikuo Rance (1996):x98\dosbox.exe
+Kick Off '97 (1997):x98\dosbox.exe
+Kick Off '98 (1997):86box\dosbox.exe
+Kid Phonics 2 (1996):x98\dosbox.exe
 Kidsongs - Musical Mystery (1996):x98\dosbox.exe
 Killer (1996):x98\dosbox.exe
 Killing Time (1996):x98\dosbox.exe
 King's Quest VII - The Princeless Bride (1995):x98\dosbox.exe
+Kingdom - The Far Reaches (1997):x98\dosbox.exe
+Kling (1997):x98\dosbox.exe
 Knight Moves (1995):x98\dosbox.exe
 Know Your Stuff - The UneXplained (1996):x98\dosbox.exe
+Knuddel's Quest (1997):x98\dosbox.exe
+Koala Lumpur (1997):x98\dosbox.exe
+Konrad and Nobelmysteriet (1997):x98\dosbox.exe
+Kosmopolska (1997):x98\dosbox.exe
 Krazy Ivan (1996):x98\dosbox.exe
+Krestiki-Noliki Refrigerator (1996):x98\dosbox.exe
 Krypton Egg (1995):x98\dosbox.exe
-Kulki (1995):x98\dosbox.exe
-Landmine (1995):x98\dosbox.exe
+Kyodai Mahjongg (1997):x98\dosbox.exe
+L.E.D. Wars (1997):x98\dosbox.exe
+LEGO Island (1997):86box\dosbox.exe
+Lamb Chop Loves Music (1995):x98\dosbox.exe
+Land Before Time, The - Activity Center (1997):x98\dosbox.exe
+Lands of Lore - Guardians of Destiny (1997):x98\dosbox.exe
 LaserTank (1995):x98\dosbox.exe
+Last Day, The (1995):x98\dosbox.exe
+Last Express, The (1997):x98\dosbox.exe
+Le Petit Prince (1997):x98\dosbox.exe
+Legal Crime (1997):x98\dosbox.exe
+Legend of Eden 2, The (1996):x98\dosbox.exe
+Legend of the Ancient Dragon (1997):86box\dosbox.exe
 Leisure Suit Larry - Love for Sail (1996):x98\dosbox.exe
 Lemmings Paintball (1996):x98\dosbox.exe
 Lemmings and Oh No! More Lemmings (1995):x98\dosbox.exe
+Les Shadoks - Le Jeu - La Promenade (1997):x98\dosbox.exe
 Let It Ride for 95 (1996):x98\dosbox.exe
 Let's Explore the Airport (1995):x98\dosbox.exe
 Let's Explore the Farm (1995):x98\dosbox.exe
 Let's Explore the Jungle (1995):x98\dosbox.exe
+Let's Go Read - An Island Adventure (1997):x98\dosbox.exe
 Let's Talk About Me (1995):x98\dosbox.exe
+Let's Talk About Me Too (1997):x98\dosbox.exe
 Life Of Paul, The (1996):x98\dosbox.exe
+Liga Polska Manager '97 (1997):x98\dosbox.exe
 Lighthouse - The Dark Being (1996):x98\dosbox.exe
 Lights (1995):x98\dosbox.exe
+LinCity (1997):x98\dosbox.exe
+Lingo (1997):x98\dosbox.exe
+Linije (1996):x98\dosbox.exe
+Links LS - 1998 Edition (1997):x98\dosbox.exe
+Linley Henzell's Dungeon Crawl (1997):x98\dosbox.exe
 Lion King, The (1996):x98\dosbox.exe
-Locus (1995):86box\dosbox.exe
+Live or Die (1997):x98\dosbox.exe
+Locus (1995):x98\dosbox.exe
 Lode Runner On-Line - The Mad Monks' Revenge (1995):x98\dosbox.exe
+Logic Quest 3D Adventure (1996):x98\dosbox.exe
 Logical Journey of the Zoombinis (1996):x98\dosbox.exe
 Loony Labyrinth (1995):x98\dosbox.exe
+Lords of Magic (1997):x98\dosbox.exe
 Lords of Tantrazz, The (1996):x98\dosbox.exe
+Lords of the Realm (1997):x98\dosbox.exe
 Lords of the Realm II (1996):x98\dosbox.exe
-Lost Mind of Dr. Brain, The (1995):x98\dosbox.exe
+Lords of the Realm II - Siege Pack (1997):x98\dosbox.exe
+Lose Your Marbles (1997):x98\dosbox.exe
+Lucky Luke (1997):x98\dosbox.exe
+Lula - The Sexy Empire (1997):x98\dosbox.exe
+Lula Virtual Babe (1997):x98\dosbox.exe
+Lurid Land (1997):x98\dosbox.exe
+MDK (1997):x98\dosbox.exe
 MTV's Beavis and Butt-Head - Little Thingies (1996):x98\dosbox.exe
+MTV's Beavis and Butt-Head - Screen Wreckers (1997):x98\dosbox.exe
 MTV's Beavis and Butt-Head - Wiener Takes All (1996):x98\dosbox.exe
 MTV's Beavis and Butt-Head in Calling All Dorks (1996):x98\dosbox.exe
 MTVs Beavis and Butt-Head in Virtual Stupidity (1995):x98\dosbox.exe
-MVP Spades Deluxe (1996):x98\dosbox.exe
 MVP Word Search for Windows (1996):x98\dosbox.exe
+Machine Hunter (1997):x98\dosbox.exe
+Madden NFL '98 (1997):x98\dosbox.exe
 Madeline - European Adventures (1996):x98\dosbox.exe
-Madeline and the Magnificent Puppet Show (1995):x98\dosbox.exe
+Madeline Classroom Companion - Preschool and Kindergarten (1997):x98\dosbox.exe
 Madeline's Rainy Day Activities (1996):x98\dosbox.exe
+Mageslayer (1997):x98\dosbox.exe
+Maggie's Farmyard Adventure (1997):x98\dosbox.exe
+Magic Dream (1997):x98\dosbox.exe
+Magic Fairy Tales - Barbie as Rapunzel (1997):x98\dosbox.exe
 Magic Tales - Baba Yaga and the Magic Geese (1995):x98\dosbox.exe
 Magic Tales - Imo and The King (1995):x98\dosbox.exe
 Magic Tales - Liam Finds a Story (1996):x98\dosbox.exe
 Magic Tales - Little Samurai, The (1995):x98\dosbox.exe
 Magic Tales - Sleeping Cubs - Test of Courage (1996):x98\dosbox.exe
 Magic Tales - The Princess and the Crab (1996):x98\dosbox.exe
-Manhattan Requiem (1995):x98\dosbox.exe
+Magic The Gathering (1997):x98\dosbox.exe
+Magic The Gathering - Battlemage (1997):x98\dosbox.exe
+Magic The Gathering - Spells of the Ancients (1997):x98\dosbox.exe
+Magiczne Puzzle (1997):x98\dosbox.exe
+Magpie Hunt (1997):x98\dosbox.exe
+Maid's Story, The (1997):x98\dosbox.exe
+Malice - 23rd Century Ultraconversion for Quake (1997):x98\dosbox.exe
+ManaLink (1997):x98\dosbox.exe
+Manx TT SuperBike (1997):x98\dosbox.exe
 Many Faces of Go (1995):x98\dosbox.exe
 Marathon 2 Durandal (1996):x98\dosbox.exe
+Marble Drop (1997):x98\dosbox.exe
+Marble Master (1997):x98\dosbox.exe
+Mario Teaches Typing 2 (1997):x98\dosbox.exe
 Mario's Game Gallery (1995):x98\dosbox.exe
-Master Maths (1995):x98\dosbox.exe
+Mars Taxi (1997):x98\dosbox.exe
 Master of Dimensions (1996):x98\dosbox.exe
 Master of Orion II - Battle at Antares (1996):x98\dosbox.exe
-Mastermind (BBC) (1996):x98\dosbox.exe
 Mastermind (Mohamed Jeragh) (1996):x98\dosbox.exe
+Masters of the Elements (1997):x98\dosbox.exe
+Mastoid Mind (1996):x98\dosbox.exe
 Match32 (1995):x98\dosbox.exe
+Math Blaster - Ages 9-12 (1997):x98\dosbox.exe
 Math Blaster - Episode 1 - In Search of Spot (1995):x98\dosbox.exe
 Math Blaster - Episode 2 - Secret of the Lost City (1995):x98\dosbox.exe
+Math Blaster Mystery - Pre-Algebra (1997):x98\dosbox.exe
+Math Grade 3 - The Mission Masters - Defeat Dirty D (1997):x98\dosbox.exe
+Math Invaders (1997):x98\dosbox.exe
 Math Munchers Deluxe (1995):x98\dosbox.exe
+Math Rabbit Deluxe (1996):x98\dosbox.exe
 MathWorkshop Deluxe (1995):x98\dosbox.exe
-Maui Mallard in Cold Shadow (1996):x98\dosbox.exe
-McKenzie and Co. - More Friends (1996):x98\dosbox.exe
+Maurice Ashley Teaches Chess (1996):x98\dosbox.exe
+Mavis Beacon Teaches Typing - Version 8 (1997):x98\dosbox.exe
+Maximum Force (1997):x98\dosbox.exe
+MayaQuest The Mystery Trail (1995):x98\dosbox.exe
+Mean City - Learn English or Die (1997):x98\dosbox.exe
+Meat Puppet (1997):x98\dosbox.exe
+Mecanoid (1997):x98\dosbox.exe
 MechWarrior 2 - 31st Century Combat (1995):x98\dosbox.exe
-MechWarrior 2 - Ghost Bears Legacy - Titanium (1996):x98\dosbox.exe
+MechWarrior 2 - Ghost Bear's Legacy (1996):x98\dosbox.exe
 MechWarrior 2 - Mercenaries (1996):x98\dosbox.exe
-Mensa Mindbenders (1996):x98\dosbox.exe
+MechWarrior 2 - Mercenaries (3Dfx Interactive Edition) (1997):x98\dosbox.exe
+Mega Math Blaster (1996):x98\dosbox.exe
+Memory Game 95 (1996):x98\dosbox.exe
+Men in Black - The Game (1997):x98\dosbox.exe
+Menateus (1996):x98\dosbox.exe
+Mensa - Ultimate Challenge (1997):x98\dosbox.exe
+MicroBalls (1997):x98\dosbox.exe
+Microsoft - Return of Arcade (1996):x98\dosbox.exe
+Microsoft Entertainment Pack - The Puzzle Collection (1997):x98\dosbox.exe
+Microsoft Flight Simulator '98 (1997):x98\dosbox.exe
 Microsoft Flight Simulator for Windows 95 (1996):x98\dosbox.exe
 Microsoft Golf 2.0 (1995):x98\dosbox.exe
 Microsoft Golf 3.0 (1996):x98\dosbox.exe
 Microsoft Soccer (1996):x98\dosbox.exe
+Microsoft Solitaire (1995):x98\dosbox.exe
+Mighty Machines (1996):x98\dosbox.exe
+Mighty Math - Carnival Countdown (1996):x98\dosbox.exe
 Mighty Math - Number Heroes (1996):x98\dosbox.exe
+Mike Mulligan and His Steam Shovel (1996):x98\dosbox.exe
 Millie's Math House (1995):x98\dosbox.exe
-Milo (1995):x98\dosbox.exe
-Mind Grind (1996):x98\dosbox.exe
 Minesweeper (1995):x98\dosbox.exe
 Mini Golf (1996):x98\dosbox.exe
 Mini Ice Hockey (1996):x98\dosbox.exe
+Mission Chameleon (1997):x98\dosbox.exe
+Mission to Planet X (1996):x98\dosbox.exe
 MissionForce - CyberStorm (1996):x98\dosbox.exe
 Mistake (1996):x98\dosbox.exe
-Mixed-Up Mother Goose Deluxe (1995):x98\dosbox.exe
 Monopoly (1995):x98\dosbox.exe
+Monster Palace (1997):x98\dosbox.exe
 Monster Truck Madness (1996):x98\dosbox.exe
+Montezuma's Return (1997):86boxP2\dosbox.exe
 Monty Python and the Quest for the Holy Grail (1996):x98\dosbox.exe
-Moon (1995):x98\dosbox.exe
+Monty Python's The Meaning of Life (1997):x98\dosbox.exe
+Mooky Takes Manhattan (1996):x98\dosbox.exe
+Moon Child (1997):x98\dosbox.exe
 Moraff's Cyber Pinball (1996):x98\dosbox.exe
 Moraff's Escapade (1996):x98\dosbox.exe
 Moraff's Morejongg (1995):x98\dosbox.exe
 Moraff's Spherejongg (1995):x98\dosbox.exe
 Moraff's Ultra Blast (1995):x98\dosbox.exe
+Mortadelo y Filemon - El Sulfato Atomico (1997):x98\dosbox.exe
 Mortal Kombat 3 (1996):x98\dosbox.exe
+Mortal Kombat Trilogy (1997):x98\dosbox.exe
+Mortimer and the Riddles of the Medallion (1996):x98\dosbox.exe
+Moto Extreme (1997):x98\dosbox.exe
+Moto Racer (1997):86box\dosbox.exe
 Mr. Matt (1996):x98\dosbox.exe
-Mr. Potato Head Saves Veggie Valley (1996):x98\dosbox.exe
 Ms. Metaverse (1995):x98\dosbox.exe
+Mudball Wall (1996):x98\dosbox.exe
 Multimedia Players Present - Chicka Chicka Boom Boom (1995):x98\dosbox.exe
-Mummy - Tomb of the Pharaoh (1996):x98\dosbox.exe
+Multimedialny Swiat Jana Brzechwy (1997):x98\dosbox.exe
+Multimedialny Swiat Juliana Tuwima (1997):x98\dosbox.exe
+Multiplication Tour with Mike and Spike (1996):x98\dosbox.exe
 Muppet CD ROM, The - Muppets Inside (1996):x98\dosbox.exe
 Muppet Treasure Island (1996):x98\dosbox.exe
+Mutant Penguins (1996):x98\dosbox.exe
 Muumit Piilosilla (1995):x98\dosbox.exe
+Muzzy at the Disco (1997):x98\dosbox.exe
+Muzzy at the Seaside (1997):x98\dosbox.exe
+My Amazing Human Body (1997):x98\dosbox.exe
 My First Amazing World Explorer (1996):x98\dosbox.exe
+My Friend Koo (1997):x98\dosbox.exe
 Myst (1995):x98\dosbox.exe
+Mystery at Greveholm (1997):x98\dosbox.exe
+Mystic House (1997):x98\dosbox.exe
+Myth - The Fallen Lords (1997):x98\dosbox.exe
+NBA Action '98 (1997):x98\dosbox.exe
 NBA Full Court Press (1996):x98\dosbox.exe
 NBA Hangtime (1996):x98\dosbox.exe
+NBA Jam Extreme (1997):x98\dosbox.exe
+NBA Live '98 (1997):86box\dosbox.exe
 NBA Live 97 (1996):x98\dosbox.exe
+NBA at 50 (1996):x98\dosbox.exe
+NCAA Basketball - Final Four '97 (1997):x98\dosbox.exe
+NCAA Football '98 (1997):86box\dosbox.exe
 NET Zone (1996):x98\dosbox.exe
+NFL Legends Football '98 (1997):x98\dosbox.exe
+NHL '98 (1997):86box\dosbox.exe
 NHL 97 (1996):x98\dosbox.exe
 NHL Open Ice - 2 On 2 Challenge (1996):x98\dosbox.exe
+NHL Powerplay '98 (1997):x98\dosbox.exe
 NHL Powerplay 96 (1996):x98\dosbox.exe
+Namco History Vol. 1 (1997):x98\dosbox.exe
+Namco History Vol. 2 (1997):x98\dosbox.exe
 NanoCore (1995):x98\dosbox.exe
+NeTrek (1996):x98\dosbox.exe
+Nebula Fighter (1997):x98\dosbox.exe
 Necrodome (1996):x98\dosbox.exe
+Need for Speed II (1997):86box\dosbox.exe
+Need for Speed II SE (1997):86box\dosbox.exe
 Need for Speed, The - Special Edition (1996):x98\dosbox.exe
+NeoHunter (1996):x98\dosbox.exe
+Neophyte - The Journey Begins (1997):x98\dosbox.exe
+NetStorm - Islands at War (1997):x98\dosbox.exe
 NetWalk (1996):x98\dosbox.exe
+Netris Kombat (1997):x98\dosbox.exe
 Neverhood, The (1996):x98\dosbox.exe
-Nicktoons - Memory Challenge, The (1996):x98\dosbox.exe
+New Beetle - Tracks and Gaps (1997):x98\dosbox.exe
+Nickelodeon 3D Movie Maker (1996):x98\dosbox.exe
+Night Cafe (1997):x98\dosbox.exe
+Nightmare Creatures (1997):x98\dosbox.exe
+Nightmare Ned (1997):x98\dosbox.exe
+Nightmare in the Toyfactory (1997):x98\dosbox.exe
 Nikolai's Knights (1996):x98\dosbox.exe
 Nikolai's Pharaohs (1996):x98\dosbox.exe
+Nikolai's Pirates (1997):x98\dosbox.exe
+Nile - An Ancient Egyptian Quest (1997):x98\dosbox.exe
+Nine Worlds hosted by Patrick Stewart (1997):x98\dosbox.exe
 Ningyo Tsukai 2 (1996):x98\dosbox.exe
 Nirvana X-ROM (1996):x98\dosbox.exe
+Nishiran (1995):x98\dosbox.exe
+No Respect (1997):86box\dosbox.exe
 Noisy Video Poker and Blackjack (1995):x98\dosbox.exe
+Norse by Norse West - The Return of the Lost Vikings (1997):x98\dosbox.exe
+Nuclear Strike (1997):x98\dosbox.exe
+Obsidian (1997):x98\dosbox.exe
+Oddballz Your Wacky Computer Petz (1996):x98\dosbox.exe
+Oddworld - Abe's Oddysee (1997):x98\dosbox.exe
+One Small Square - Backyard (1995):x98\dosbox.exe
 Opening Night (1995):x98\dosbox.exe
-Opera Fatal (1996):x98\dosbox.exe
+Operation - Eco Nightmare (1997):x98\dosbox.exe
 Operation Neptune (1995):x98\dosbox.exe
 Operation Teddy Bear (1996):x98\dosbox.exe
+Orbsters (1997):x98\dosbox.exe
 Oregon Trail II (1995):x98\dosbox.exe
 Oregon Trail II - 25th Anniversary Limited Edition (1996):x98\dosbox.exe
+Oregon Trail, The (1997):x98\dosbox.exe
+Oregon Trail, The - 3rd Edition (1997):x98\dosbox.exe
+Orly's Draw-A-Story (1997):x98\dosbox.exe
+Oscar the Balloonist - Discovers the Farm (1997):x98\dosbox.exe
+Oscar the Balloonist and the Secrets of the Forest (1997):x98\dosbox.exe
 Othello (1996):x98\dosbox.exe
+Outlaws (1997):x98\dosbox.exe
+Outpost 2 - Divided Destiny (1997):x98\dosbox.exe
 Over the Reich (1996):x98\dosbox.exe
 PBA Bowling (1995):x98\dosbox.exe
 PC Futbol 5.0 (1996):x98\dosbox.exe
+PC Futbol 5.0 Apertura '97 (1997):x98\dosbox.exe
+PC Futbol 6 Apertura '98 (1997):x98\dosbox.exe
+PCTris 3D (1997):x98\dosbox.exe
+PGA Tour 96 (1996):x98\dosbox.exe
+PGA Tour Laptop (1997):x98\dosbox.exe
+PGA Tour Pro (1997):x98\dosbox.exe
+POD (1997):x98\dosbox.exe
+POD - Back to Hell (1997):x98\dosbox.exe
+POD - Planet of Death (Limited Edition) (1997):x98\dosbox.exe
 PROTO for Windows 95 (1996):x98\dosbox.exe
+Pac-Guy - Christmas Edition (1997):x98\dosbox.exe
 Pac-Guy Resurrection (1996):x98\dosbox.exe
+Pacific General (1997):x98\dosbox.exe
+Pacross - Paint Logic Collection (1997):x98\dosbox.exe
+Pajama Sam's SockWorks (1997):x98\dosbox.exe
+Pandemonium (1997):x98\dosbox.exe
+Pandemonium 2 (1997):x98\dosbox.exe
+Panthalassa - The Alternative NOAH (1997):x98\dosbox.exe
+Panzer Dragoon (1997):x98\dosbox.exe
 Panzer General (1996):x98\dosbox.exe
-Paparazzi! - Tales of Tinseltown (1995):x98\dosbox.exe
+Panzer General II (1997):x98\dosbox.exe
 Paperopolis (1995):x98\dosbox.exe
 Paradise Solitaire (1995):x98\dosbox.exe
+Parkan - The Imperial Chronicles (1997):x98\dosbox.exe
 Patience - Columns (1996):x98\dosbox.exe
 Patolli (1996):x98\dosbox.exe
+Pax Corpus (1997):x98\dosbox.exe
+Pax Imperia - Eminent Domain (1997):x98\dosbox.exe
+Payuta and the Ice God (1996):x98\dosbox.exe
 Peg Solitaire 95 (1996):x98\dosbox.exe
+Penny's Arcade (1996):x98\dosbox.exe
+Perfect Weapon (1997):x98\dosbox.exe
+Pete Pilotti And Pontiac Vaaleanpunaiset Tiikerit (1995):x98\dosbox.exe
+Pete Pilotti and Pontiac Seikkailu Lapponiassa (1995):x98\dosbox.exe
+Pete Sampras Tennis '97 (1997):x98\dosbox.exe
 Peter Gabriel - Eve (1996):x98\dosbox.exe
-Phantasmagoria (1995):x98\dosbox.exe
+Peter Jacobsen's - Golden Tee '97 (1997):x98\dosbox.exe
 Phantasmagoria - A Puzzle of Flesh (1996):x98\dosbox.exe
+Pharaoh's Ascent (1997):x98\dosbox.exe
+Pie Jackers (1996):x98\dosbox.exe
+Pilgrim - Faith as a Weapon (1997):x98\dosbox.exe
+Pilot Brothers - On The Track of the Striped Elephant (1997):x98\dosbox.exe
+Pink Panther, The - Passport to Peril (1997):x98\dosbox.exe
+Pippi (1997):x98\dosbox.exe
+Pirates Captain's Quest (1997):x98\dosbox.exe
 Pitfall - The Mayan Adventure (1995):x98\dosbox.exe
-PixM (1996):x98\dosbox.exe
-PlayMaker Football 2.0 (1996):x98\dosbox.exe
-Playskool Puzzles (1996):x98\dosbox.exe
-PoP-A-HooP (1996):x98\dosbox.exe
+Planet Blupi (1997):x98\dosbox.exe
+Planetfall 2 Prototype (1996):x98\dosbox.exe
+PlayMaker Football (1996):x98\dosbox.exe
 PocoMan (1996):x98\dosbox.exe
 Poker Broker (1995):x98\dosbox.exe
-Police Quest - SWAT (1995):x98\dosbox.exe
 Pool Champion (1995):x98\dosbox.exe
-Pop a Penguin (1996):x98\dosbox.exe
+Poolster (1997):x98\dosbox.exe
+Pop Up Pirate (1996):x98\dosbox.exe
+Popeye and the Quest for the Woolly Mammoth (1997):86box\dosbox.exe
+Popper (1997):x98\dosbox.exe
+Postal (1997):x98\dosbox.exe
 Power - The Game (1995):x98\dosbox.exe
+Power Chess '98 (1997):x98\dosbox.exe
 Power Chess (1996):86box\dosbox.exe
+Power Dolls (1997):x98\dosbox.exe
+Pre-Algebra World - Number Sense (1997):x98\dosbox.exe
+Premier Manager '97 (1997):x98\dosbox.exe
+Premier Manager '98 (1997):x98\dosbox.exe
 Pressure Drop (1995):x98\dosbox.exe
 Prince of Destruction (1996):x98\dosbox.exe
-Private Eye (1996):x98\dosbox.exe
-Private Investigator (1996):x98\dosbox.exe
+Princess and the Pea (1996):x98\dosbox.exe
+Privateer 2 - The Darkening (Deluxe Edition) (1997):x98\dosbox.exe
 Pro Pinball - The Web (1995):x98\dosbox.exe
+Pro Pinball - Timeshock (1997):x98\dosbox.exe
+ProPool 3D (1997):x98\dosbox.exe
+Professional Underground League of Pain (1997):x98\dosbox.exe
+Pumuckl - Mit Lichtgeschwindigkeit ins Weltall (1995):x98\dosbox.exe
 Putt-Putt Goes to the Moon (1995):x98\dosbox.exe
 Putt-Putt Joins the Parade (1995):x98\dosbox.exe
 Putt-Putt Saves the Zoo (1996):x98\dosbox.exe
+Putt-Putt Travels Through Time (1997):x98\dosbox.exe
 Putt-Putt and Fatty Bear's Activity Pack (1995):x98\dosbox.exe
 Putt-Putt and Peps - Balloon-o-Rama (1996):x98\dosbox.exe
 Putt-Putt and Peps - Dog on a Stick (1996):x98\dosbox.exe
 Puyo Puyo (1996):x98\dosbox.exe
 Puyo Puyo 2 (1996):x98\dosbox.exe
+Puzz 3D - Notre Dame Cathedral (1997):x98\dosbox.exe
 Puzzle Bobble 2x (1996):x98\dosbox.exe
 Puzzle Castle (1996):x98\dosbox.exe
+Puzzle Dinosaur (1996):x98\dosbox.exe
 Pyramid - Challenge of the Pharaoh's Dream (1996):x98\dosbox.exe
 Pyst (1996):x98\dosbox.exe
-Qin - Tomb of the Middle Kingdom (1996):x98\dosbox.exe
-Quake (1996):86box\dosbox.exe
-Queen of Tenshindo 95 (1995):x98\dosbox.exe
+Quake (1996):x98\dosbox.exe
+Quake II (1997):x98\dosbox.exe
 Queensryche's Promised Land (1996):x98\dosbox.exe
-Qwirks (1995):x98\dosbox.exe
+Quest for the Scrolls - Hercules and Xena Learning Adventure (1997):x98\dosbox.exe
+Quest, The (1995):x98\dosbox.exe
+RPG Maker 95 (1997):x98\dosbox.exe
+Raiden II (1997):x98\dosbox.exe
+Rainbow Balls (1995):x98\dosbox.exe
+Rally Challenge (1997):x98\dosbox.exe
 Rally Racers (1996):x98\dosbox.exe
 Rama (1996):x98\dosbox.exe
+Rampage - World Tour (1997):x98\dosbox.exe
 Ravage D.C.X (1996):x98\dosbox.exe
-Rayman (1995):x98\dosbox.exe
-Read-A-Rama (1995):x98\dosbox.exe
+Rave Shuttle - The Cosmic Challenge (1997):x98\dosbox.exe
+Rayman Designer (1997):x98\dosbox.exe
 Reader Rabbit 2 Deluxe (1996):x98\dosbox.exe
+Reader Rabbit's Kindergarten (1997):x98\dosbox.exe
+Reader Rabbit's Preschool (1997):x98\dosbox.exe
+Reader Rabbit's Reading 1 (1997):x98\dosbox.exe
+Reader Rabbit's Reading 2 (1997):x98\dosbox.exe
+Reading Blaster - Ages 4-6 (1997):x98\dosbox.exe
+Reading Blaster - Ages 9-12 (1997):x98\dosbox.exe
+Reading Blaster 2000 (1996):x98\dosbox.exe
+Real Deal, The (1995):x98\dosbox.exe
+Realm, The (1997):x98\dosbox.exe
+Reap (1997):x98\dosbox.exe
+Rebel Moon Rising (1997):86box\dosbox.exe
+Red Baron II (1997):x98\dosbox.exe
+RedCat - Spookkasteel (1997):x98\dosbox.exe
+Resident Evil (1997):x98\dosbox.exe
+Result - The BBC Sports Quiz Presented By Desmond Lynam (1997):x98\dosbox.exe
 Return Fire (1996):x98\dosbox.exe
+Riana Rouge (1997):x98\dosbox.exe
+Richard Scarry's Busytown - Best Math Program Ever (1997):x98\dosbox.exe
+Rings of the Magi Grand Master Edition (1996):x98\dosbox.exe
 Rise and Rule of Ancient Empires, The (1996):x98\dosbox.exe
+Rising Lands (1997):x98\dosbox.exe
 Risk - The Game of Global Domination (1996):x98\dosbox.exe
+Riven - The Sequel to Myst (1997):x98\dosbox.exe
 Road Rash (1996):x98\dosbox.exe
+Roar (1997):x98\dosbox.exe
 Robert E. Lee - Civil War General (1996):x98\dosbox.exe
-Robot City (1995):x98\dosbox.exe
-Rocket Jockey (1996):86box\dosbox.exe
-Rolling Stones Voodoo Lounge CD-ROM (1995):86box\dosbox.exe
-Royal Game of Ur, The (1996):x98\dosbox.exe
+Robinson Crusoe (1997):x98\dosbox.exe
+RoboQuest (1996):x98\dosbox.exe
+Robot Club, The (1997):x98\dosbox.exe
+Robotron X (1996):x98\dosbox.exe
+Rocket Jockey (1996):x98\dosbox.exe
+Rockett's New School (1997):x98\dosbox.exe
+Rockman X (1996):x98\dosbox.exe
+Rolemaster Magestorm (1996):x98\dosbox.exe
+Roll 'm Up (1997):x98\dosbox.exe
+Ronnie's Resort (1997):x98\dosbox.exe
 Rumpelstiltskin's Labyrinth of the Lost (1995):x98\dosbox.exe
-SFPD Homicide - Case File - The Body in the Bay (1995):x98\dosbox.exe
+Runes (1997):x98\dosbox.exe
+Rush Hour (1997):x98\dosbox.exe
+S40 Racing (1997):86box\dosbox.exe
+SCARAB (1997):x98\dosbox.exe
 SK-111 Star Killer (1995):x98\dosbox.exe
 SMARTY (1996):x98\dosbox.exe
+SODA Off-Road Racing (1997):86box\dosbox.exe
 SPQR - The Empires Darkest Hour (1996):x98\dosbox.exe
 SU-27 Flanker (1995):x98\dosbox.exe
 SWIV 3D Assault (1996):86box\dosbox.exe
 Saban's Power Rangers - Zeo Versus The Machine Empire (1996):x98\dosbox.exe
-Sacred Mirror of Kofun, The (1996):x98\dosbox.exe
+Sabre Ace - Conflict Over Korea (1997):86box\dosbox.exe
+Safecracker (1997):x98\dosbox.exe
 Sammy's Science House (1995):x98\dosbox.exe
 Samurai Shodown II (1996):x98\dosbox.exe
+Sangokushi V (1996):x98\dosbox.exe
+Santa Fe Mysteries - Sacred Ground (1997):x98\dosbox.exe
 Santa Fe Mysteries - The Elk Moon Murder (1996):x98\dosbox.exe
 Santa Slayer (1996):x98\dosbox.exe
 Sapiens (1996):x98\dosbox.exe
+Savage (1996):x98\dosbox.exe
 Scent of War I, The - Damn Those Demons (1996):x98\dosbox.exe
 Scholastic's The Magic School Bus Explores Inside the Earth (1996):x98\dosbox.exe
 Scholastic's The Magic School Bus Explores in the Age of Dinosaurs (1996):x98\dosbox.exe
-Scholastic's The Magic School Bus Explores the Ocean (1995):x98\dosbox.exe
-Schoolhouse Rock - Exploration Station (1996):x98\dosbox.exe
-Schoolhouse Rock - Grammar Rock (1995):x98\dosbox.exe
-Schoolhouse Rock - Math Rock (1996):x98\dosbox.exe
-Scorched Planet (1996):x98\dosbox.exe
-Scorcher (1996):86box\dosbox.exe
+Scholastic's The Magic School Bus Explores the Rainforest (1997):x98\dosbox.exe
+Schoolhouse Rock - 1st and 2nd Grade (1997):x98\dosbox.exe
+Schoolhouse Rock - 3rd and 4th Grade (1997):x98\dosbox.exe
+Science Blaster Jr. (1997):x98\dosbox.exe
+Scorched Planet (1996):86boxME\dosbox.exe
+Scorcher (1996):x98\dosbox.exe
 Scrabble (1996):x98\dosbox.exe
+Scud - Industrial Evolution (1997):x98\dosbox.exe
+SeaLance - The Bermuda Triangle (1996):x98\dosbox.exe
+Seafight (1997):x98\dosbox.exe
+Search and Rescue (1997):x98\dosbox.exe
 Second Universe, The (1995):x98\dosbox.exe
+Secret Paths in the Forest (1997):x98\dosbox.exe
 Secrets of the Luxor (1996):x98\dosbox.exe
-Sega Worldwide Soccer '97 (1996):86box\dosbox.exe
-Senet (1995):x98\dosbox.exe
+Sega Rally Championship (1997):x98\dosbox.exe
+Sega Worldwide Soccer '97 (1996):x98\dosbox.exe
+Senninha (1995):x98\dosbox.exe
+Sensible Soccer '98 (1997):x98\dosbox.exe
+Sensible Soccer '98 - European Club Edition (1997):x98\dosbox.exe
+Sentient (1997):86box\dosbox.exe
+Sentinels of Ceth (1997):x98\dosbox.exe
+Sesame Street - Elmo's Preschool (1997):x98\dosbox.exe
 Sesame Street - Get Set to Learn (1996):x98\dosbox.exe
-Sesame Street - Let's Make a Word (1995):x98\dosbox.exe
+Seven Kingdoms (1997):x98\dosbox.exe
+Seven Years' War (1997):x98\dosbox.exe
+Shanghai - Dynasty (1997):x98\dosbox.exe
 Shanghai - Great Moments (1995):x98\dosbox.exe
-Shanghai II - Dragons Eye (1995):x98\dosbox.exe
 Sheila Rae, the Brave (1996):x98\dosbox.exe
-Shine (1996):x98\dosbox.exe
-Shivers (1995):x98\dosbox.exe
+Shipwreckers (1997):x98\dosbox.exe
+Shivers Two - Harvest of Souls (1997):x98\dosbox.exe
+Shockwave Assault (1995):x98\dosbox.exe
+Shooting Game (Kari) (1997):x98\dosbox.exe
+Shrak for Quake (1997):x98\dosbox.exe
+Sid Meier's Gettysburg (1997):x98\dosbox.exe
 SideLine (1996):x98\dosbox.exe
+Sierra Pro Pilot '98 - The Complete Flight Simulator (1997):x98\dosbox.exe
 Silent Thunder - A-10 Tank Killer II (1996):x98\dosbox.exe
 SimCity 2000 Network Edition (1996):x98\dosbox.exe
 SimCity 2000 Special Edition (1995):x98\dosbox.exe
 SimCity Classic Deluxe Edition (1995):x98\dosbox.exe
 SimCopter (1996):x98\dosbox.exe
-SimFarm (1995):x98\dosbox.exe
+SimFarm (1997):x98\dosbox.exe
 SimGolf (1996):x98\dosbox.exe
 SimIsle - Missions in the Rainforest (1996):x98\dosbox.exe
 SimPark (1996):x98\dosbox.exe
 SimTown (1995):x98\dosbox.exe
 SimTunes (1996):x98\dosbox.exe
-Simon the Sorcerer II - The Lion, the Wizard and the Wardrobe (1995):86box\dosbox.exe
-Simpsons Cartoon Studio, The (1996):x98\dosbox.exe
+Simon the Sorcerer II - The Lion, the Wizard and the Wardrobe (1995):x98\dosbox.exe
+Simpsons, The - Virtual Springfield (1997):x98\dosbox.exe
+Sinbad in the Lost Land (1996):x98\dosbox.exe
 SinkSub Pro (1996):x98\dosbox.exe
+Skins Game at Bighorn, The (1997):x98\dosbox.exe
 Skull Cracker (1996):x98\dosbox.exe
+Sky Target (1997):x98\dosbox.exe
+Slam Dunk Typing (1997):x98\dosbox.exe
 Slam Tilt (1996):x98\dosbox.exe
 Slamscape (1996):x98\dosbox.exe
+Slay (1996):x98\dosbox.exe
 Slots of Trivia (1996):x98\dosbox.exe
+Smart Games - Puzzle Challenge 2 (1997):x98\dosbox.exe
+Smart Games Stratajams (1997):x98\dosbox.exe
+Smelly Mystery (1997):x98\dosbox.exe
+Smithsonian Institution - Dinosaur Museum (1997):x98\dosbox.exe
+Smurfs, The (1997):x98\dosbox.exe
+Smuta (1996):x98\dosbox.exe
+Snoopy's Campfire Stories (1996):x98\dosbox.exe
+Snug (1997):x98\dosbox.exe
+Sokoban 3D (1997):x98\dosbox.exe
 Solar Crusade (1996):x98\dosbox.exe
-Solitaire Twin Pack (1995):x98\dosbox.exe
-Solitary Confinement (1996):x98\dosbox.exe
+Solar Vengeance 3.0 (1997):x98\dosbox.exe
+Solitaire City (1997):x98\dosbox.exe
+Solitaire XXL (1997):x98\dosbox.exe
+Solitary Confinement (1997):x98\dosbox.exe
 Someone's in the Kitchen (1996):x98\dosbox.exe
+Sonic 3D Blast (1997):x98\dosbox.exe
 Sonic CD (1995):x98\dosbox.exe
+Sonic R (1997):x98\dosbox.exe
 Sonic and Knuckles Collection (1996):x98\dosbox.exe
 Sonic's Schoolhouse (1996):x98\dosbox.exe
-SoulTrap (1996):86box\dosbox.exe
-Space Dodge'm (1996):x98\dosbox.exe
+Sophie's World (1997):x98\dosbox.exe
+Sorcerian Forever (1997):x98\dosbox.exe
+Soul Hunt (1997):x98\dosbox.exe
+SoulTrap (1996):x98\dosbox.exe
+South Park - Tetris (1996):x98\dosbox.exe
+Space Bar, The (1997):x98\dosbox.exe
+Space Empires III (1997):x98\dosbox.exe
 Space Hulk - Vengeance of the Blood Angels (1996):x98\dosbox.exe
 Space Invaders (1996):x98\dosbox.exe
+Space Junkie (1997):x98\dosbox.exe
 Space Quest 6 - Roger Wilco in the Spinal Frontier (1995):x98\dosbox.exe
+Space Race, The (1995):x98\dosbox.exe
 Space Rocks 3D (1996):x98\dosbox.exe
-Space Sirens 2 - Megababes from Ajia (1995):x98\dosbox.exe
 Spaceward Ho IV (1996):x98\dosbox.exe
-Spell-A-Rama (1995):x98\dosbox.exe
+Speed Demons (1997):x98\dosbox.exe
+Speedboat Attack (1997):x98\dosbox.exe
+Spelen met Maan Roos Vis (1996):x98\dosbox.exe
+Spirit Warrior (1997):x98\dosbox.exe
+Spirou (1996):x98\dosbox.exe
+Spy Fox in Dry Cereal (1997):x98\dosbox.exe
 Spycraft - The Great Game (1996):x98\dosbox.exe
+Squeezils (1996):x98\dosbox.exe
 Stanley's Sticker Stories (1996):x98\dosbox.exe
 Star General (1996):x98\dosbox.exe
 Star Trek - Borg (1996):x98\dosbox.exe
-Star Trek - Klingon - Ultimate Interactive Adventure (1996):x98\dosbox.exe
-Star Wars - Rebel Assault II - The Hidden Empire (1995):86box\dosbox.exe
-Stars (1996):x98\dosbox.exe
+Star Trek - Generations (1997):x98\dosbox.exe
+Star Trek - Starfleet Academy (1997):x98\dosbox.exe
+Star Trek Deep Space Nine - Entertainment Utility (1996):x98\dosbox.exe
+Star Warped (1997):x98\dosbox.exe
+Star Wars - Jedi Knight - Dark Forces II (1997):x98\dosbox.exe
+Star Wars - Monopoly (1997):86box\dosbox.exe
+Star Wars - Rebel Assault II - The Hidden Empire (1996):x98\dosbox.exe
+Star Wars - Shadows of the Empire (1997):x98\dosbox.exe
+Star Wars - X-Wing vs. TIE Fighter (1997):86box\dosbox.exe
+Star Wars - X-Wing vs. TIE Fighter - Balance of Power Campaigns (1997):86box\dosbox.exe
+Star Wars - X-Wing vs. TIE Fighter - Flight School (1997):x98\dosbox.exe
+Star Wars - Yoda Stories (1997):x98\dosbox.exe
 Stay Tooned (1996):x98\dosbox.exe
 Stellaluna (1996):x98\dosbox.exe
 Steven Spielberg's - Directors Chair (1996):x98\dosbox.exe
+Sting - All This Time (1996):x98\dosbox.exe
+Stone Axe - Search for Elysium (1997):x98\dosbox.exe
+Storybook Weaver Deluxe (1996):x98\dosbox.exe
+Strategy Challenges Collection 1 - Around the World (1997):x98\dosbox.exe
+Strategy Challenges Collection 2 - In the Wild (1997):x98\dosbox.exe
 Strategy Games of the World (1995):x98\dosbox.exe
-Super Bubsy (1995):x98\dosbox.exe
+Street Fighter Alpha - Warriors' Dreams (1997):86box\dosbox.exe
+Street Fighter Zero (1997):86box\dosbox.exe
+Streets of SimCity (1997):x98\dosbox.exe
+Su-27 Flanker - Squadron Commander's Edition (1997):x98\dosbox.exe
+Sub Culture (1997):x98\dosbox.exe
+SubSpace (1997):x98\dosbox.exe
+Suit, The (1996):x98\dosbox.exe
+Sunes Sportlov (1997):x98\dosbox.exe
+Super 2 (1996):x98\dosbox.exe
+Super Bubsy (1997):x98\dosbox.exe
+Super Duelling Minivans (1997):x98\dosbox.exe
+Super EF2000 (1996):x98\dosbox.exe
 Super Marble Solitaire (1995):x98\dosbox.exe
-Super Real Mahjong PV (1995):x98\dosbox.exe
-Super Solvers - Midnight Rescue (1995):x98\dosbox.exe
-Super Solvers - OutNumbered (1995):x98\dosbox.exe
-Super Spy (1996):x98\dosbox.exe
-Surf'm Up (1996):x98\dosbox.exe
+Super Memory (1997):x98\dosbox.exe
+Super Putt (1997):x98\dosbox.exe
+Super Solvers - Gizmos and Gadgets! (1997):x98\dosbox.exe
+Super Solvers - Treasure Cove (1996):x98\dosbox.exe
+Super Solvers - Treasure Math Storm (1996):x98\dosbox.exe
 Surface Tension (1996):x98\dosbox.exe
+Surisuri Semsuri (1996):x98\dosbox.exe
+Svea Rike (1997):x98\dosbox.exe
 Swat (1995):x98\dosbox.exe
 Swirus (1996):x98\dosbox.exe
 T4 (1995):x98\dosbox.exe
-Team Xtreme - Operation Weather Disaster (1995):x98\dosbox.exe
-Teamchef (1996):x98\dosbox.exe
-Telephone Puzzle 2 (1994):x98\dosbox.exe
+TKKG - Katjas Geheimnis (1997):x98\dosbox.exe
+TNN Motor Sports - Hardcore 4x4 (1997):x98\dosbox.exe
+TOCA Championship Racing (1997):86box\dosbox.exe
+Taaltris (1997):x98\dosbox.exe
+Take No Prisoners (1997):86box\dosbox.exe
+Tales From The Paradise Park with Skipper and Skeeto (1996):x98\dosbox.exe
+TalonSoft's East Front (1997):x98\dosbox.exe
+Tamagotchi CD-ROM (1997):x98\dosbox.exe
+Tanarus (1997):x98\dosbox.exe
+Team 47 - GoMan (1997):x98\dosbox.exe
+Teazle (1997):x98\dosbox.exe
+Tempest 2000 (1996):x98\dosbox.exe
+Temujin (1997):x98\dosbox.exe
+Ten Pin Alley (1997):x98\dosbox.exe
+TerraTopia (1996):x98\dosbox.exe
+Terracide (1997):x98\dosbox.exe
+Terroid (1997):x98\dosbox.exe
+Terror in the Air (1997):x98\dosbox.exe
+Test Drive 4 (1997):x98\dosbox.exe
+Tetrinet (1997):x98\dosbox.exe
 Tetris Lite for Windows 95 (1996):x98\dosbox.exe
-Tetris Max (1996):x98\dosbox.exe
+Theme Hospital (1997):x98\dosbox.exe
 Thexder (1995):x98\dosbox.exe
 They Call Me... The Skul (1996):86box\dosbox.exe
 Thinkin' Things Collection 1 (1995):x98\dosbox.exe
 Thinkin' Things Collection 2 (1995):x98\dosbox.exe
 Thinkin' Things Collection 3 (1995):x98\dosbox.exe
 Three Dirty Dwarves (1996):x98\dosbox.exe
+Thunder Truck Rally (1997):x98\dosbox.exe
+Tigershark (1997):x98\dosbox.exe
 Time Bomb (1996):x98\dosbox.exe
 Time Commando (1996):x98\dosbox.exe
 Time Gal (1996):x98\dosbox.exe
-Time Gate - Knight's Chase (1995):x98\dosbox.exe
+Time Warp of Dr. Brain, The (1996):x98\dosbox.exe
+Time Warriors (1997):x98\dosbox.exe
 Timelapse (1996):x98\dosbox.exe
-Timmy and the Magic Pictures (1995):x98\dosbox.exe
+Timmy The Dream Hunter (1996):x98\dosbox.exe
 Tintin in Tibet (1996):x98\dosbox.exe
 Tiny Toon Adventures - The Great Beanstalk (1996):x98\dosbox.exe
-Tokimeki Memorial - Taisen Puzzle Dama (1996):x98\dosbox.exe
+Titanic - Adventure Out of Time (1997):x98\dosbox.exe
+Tom Clancy's Politika (1997):x98\dosbox.exe
 Tom Clancy's SSN (1996):x98\dosbox.exe
-Tomcat Alley (1995):x98\dosbox.exe
-Torin's Passage (1995):x98\dosbox.exe
+Tomb Raider II (1997):x98\dosbox.exe
+Tone Rebellion (1997):x98\dosbox.exe
+Tonko 3 (1997):x98\dosbox.exe
+Tony La Russa Baseball 4 (1997):x98\dosbox.exe
+Tony Tough and the Night of Roasted Moths (1997):x98\dosbox.exe
+Total Annihilation (1997):x98\dosbox.exe
+Total Control Football (1996):x98\dosbox.exe
+Total Mayhem (1996):x98\dosbox.exe
 Total Recall (1995):x98\dosbox.exe
+Towers II - Plight of the Stargazer (1997):x98\dosbox.exe
 Tracer (1996):x98\dosbox.exe
+Transport Tycoon Deluxe (1996):x98\dosbox.exe
+Treasure Hunter (1997):x98\dosbox.exe
 Treasure Island (1995):x98\dosbox.exe
-Treasure Quest (1996):x98\dosbox.exe
+Treasure Island (1997):x98\dosbox.exe
+Trev to the Rescue (1997):x98\dosbox.exe
 TriTryst (1995):x98\dosbox.exe
+Triple Play '98 (1997):86box\dosbox.exe
 Triple Play 97 (1996):x98\dosbox.exe
 Trivia Munchers Deluxe (1996):x98\dosbox.exe
+Trodde du ja (1997):x98\dosbox.exe
 Trophy Bass (1995):x98\dosbox.exe
 Trudy's Time and Place House (1995):x98\dosbox.exe
-True Love (1995):x98\dosbox.exe
+Tunnel B1 (1997):x98\dosbox.exe
+TurboGo (1997):x98\dosbox.exe
+Turok - Dinosaur Hunter (1997):x98\dosbox.exe
+Tush Tush 2 (1997):x98\dosbox.exe
 Twigger (1996):x98\dosbox.exe
+Twinsen's Odyssey (1997):x98\dosbox.exe
 Twisted Metal (1996):x98\dosbox.exe
+Twisted Metal 2 (1997):x98\dosbox.exe
+Twisted Mini Golf (1995):x98\dosbox.exe
+U.F.O.s (1997):x98\dosbox.exe
 Ultimate DOOM, The (1996):x98\dosbox.exe
+Ultimate IQ Test, The (1997):x98\dosbox.exe
 Ultimate Yahtzee (1996):x98\dosbox.exe
 Ultra Logic (1996):x98\dosbox.exe
+UltraVixen (1997):x98\dosbox.exe
 Uncle Henry's Playhouse (1996):x98\dosbox.exe
 Under Pressure (1995):x98\dosbox.exe
 Undersea Adventure (1996):x98\dosbox.exe
-Urban Runner (1996):x98\dosbox.exe
+Unexplained, The (1996):x98\dosbox.exe
+Uprising - Join or Die (1997):x98\dosbox.exe
+VR Baseball 97 (1997):x98\dosbox.exe
 Vampire Diaries, The (1996):x98\dosbox.exe
 Venom - Spider-Man - Separation Anxiety (1995):x98\dosbox.exe
+Vermeer - Die Kunst zu erben (1997):x98\dosbox.exe
 Versailles 1685 (1996):x98\dosbox.exe
 Video Poker (1996):x98\dosbox.exe
-Vikings - The Strategy of Ultimate Conquest (1996):x98\dosbox.exe
-Viper GTS (1996):x98\dosbox.exe
-Viper V10 (1996):x98\dosbox.exe
-Viper V6 (1996):x98\dosbox.exe
-Viper V8 (1996):x98\dosbox.exe
-Virtua Fighter Remix (1996):86box\dosbox.exe
+Vinnie's Tomb Chapter One - The Road to Vinnie's Tomb (1997):x98\dosbox.exe
+Vinnie's Tomb Chapter Two - Shine and Glow Vinnie (1997):x98\dosbox.exe
+Virtua Cop (1997):x98\dosbox.exe
+Virtua Cop 2 (1997):x98\dosbox.exe
+Virtua Fighter 2 (1997):x98\dosbox.exe
+Virtua Fighter Remix (1996):x98\dosbox.exe
+Virtual Chess 2 (1997):x98\dosbox.exe
+Virtual Chess Platinum (1996):x98\dosbox.exe
 Virtual Corporation (1996):x98\dosbox.exe
+Virtual Jigsaw - MasterPieces (1996):x98\dosbox.exe
+Virtual Jigsaw - Photo Gallery (1996):x98\dosbox.exe
+Virtual Jigsaw - Purr-fect Puzzles (1996):x98\dosbox.exe
+Virtual Jigsaw - Wildlife Edition (1996):x98\dosbox.exe
 Virtual Pool (1995):x98\dosbox.exe
-Virus - The Game (1996):x98\dosbox.exe
+Virtual Pool 2 (1997):x98\dosbox.exe
+Virus - The Game (1997):x98\dosbox.exe
+Visit to Sesame Street - Letters (1997):x98\dosbox.exe
+Vlad Tepes - Dracula (1997):x98\dosbox.exe
 VoRTeX (1995):x98\dosbox.exe
+VooDoo Kid (1997):x98\dosbox.exe
+WK '98 - Voetbal Avontuur (1997):x98\dosbox.exe
 Wages of War - The Business of Battle (1996):x98\dosbox.exe
+Wall-Up (1997):x98\dosbox.exe
 Wallace and Gromit Fun Pack (1996):x98\dosbox.exe
+Walt Disney World Explorer, The (1996):x98\dosbox.exe
 War Gods (1996):x98\dosbox.exe
+War Planets - Age of Chaos (1997):x98\dosbox.exe
 War Wind (1996):x98\dosbox.exe
+War Wind II - Human Onslaught (1997):x98\dosbox.exe
+War in the Pacific, The (1995):x98\dosbox.exe
+WarHeads (1997):x98\dosbox.exe
 Warhammer - Shadow of the Horned Rat (1996):x98\dosbox.exe
-Warhawk (1996) (aka AirAssault):x98\dosbox.exe
+Warhawk (1996):x98\dosbox.exe
+Warlords III - Reign of Heroes (1997):x98\dosbox.exe
+Warpath '97 (1997):x98\dosbox.exe
+We Are Angels (1997):x98\dosbox.exe
 Weird Truth is Stranger than Fiction (1996):x98\dosbox.exe
 Welcome to the Future (1995):x98\dosbox.exe
 Westworld 2000 (1996):x98\dosbox.exe
+Where In The World Is Carmen Sandiego (1996):x98\dosbox.exe
 Where in the U.S.A. is Carmen Sandiego (1996):x98\dosbox.exe
 Where in the World Is Carmen Sandiego - Junior Detective Edition (1995):x98\dosbox.exe
-Who Killed Brett Penance - The Environmental Surfer (1995):x98\dosbox.exe
-Who Killed Taylor French - The Case of the Undressed Reporter (1995):x98\dosbox.exe
+Where's Waldo - Exploring Geography (1996):x98\dosbox.exe
+Who Stole Hanukkah (1997):x98\dosbox.exe
 Widget Workshop - The Mad Scientist's Laboratory (1995):x98\dosbox.exe
-Win42 (1996):x98\dosbox.exe
+Wild Animalympics (1996):x98\dosbox.exe
+Wild Ride - Surf Shack (1997):x98\dosbox.exe
+Wildlife in Danger (1997):x98\dosbox.exe
+William Shakespeare's Hamlet - A Murder Mystery (1997):x98\dosbox.exe
 WinDepth (1995):x98\dosbox.exe
 WinMind (1996):x98\dosbox.exe
+WinPac 2 (1997):x98\dosbox.exe
 Winfour (1995):x98\dosbox.exe
-Wing Commander IV - The Price of Freedom (1996):x98\dosbox.exe
+Wing Commander - Prophecy (1997):x98\dosbox.exe
+Wing Commander - The Kilrathi Saga (1996):x98\dosbox.exe
 Wing Commander IV - The Price of Freedom - DVD Edition (1996):86boxME\dosbox.exe
+WipEout XL (1997):x98\dosbox.exe
+Wishbone Activity Zone (1997):x98\dosbox.exe
 Wishbone and the Amazing Odyssey (1996):x98\dosbox.exe
 Wizardry Gold (1996):x98\dosbox.exe
-Woodspell (1996):86box\dosbox.exe
 Wordfinder (1996):x98\dosbox.exe
 World Empire IV (1996):x98\dosbox.exe
-World Series Baseball '96 (1996):86box\dosbox.exe
+World League Basketball (1997):x98\dosbox.exe
+World Series Baseball '96 (1996):x98\dosbox.exe
+World War I (1995):x98\dosbox.exe
+World of Aden - EntoMorph - Plague of the Darkfall (1995):x98\dosbox.exe
+Worms 2 (1997):x98\dosbox.exe
+Wrigglers (1997):x98\dosbox.exe
+X-Fools - The Spoof Is Out There (1997):x98\dosbox.exe
 Xianjian Qixia Zhuan (1995):x98\dosbox.exe
+Xonix32 (1997):x98\dosbox.exe
+Ya Dunno Dick (1997):x98\dosbox.exe
 You Don't Know Jack (1995):x98\dosbox.exe
 You Don't Know Jack - Movies (1996):x98\dosbox.exe
+You Don't Know Jack - Sports (1996):x98\dosbox.exe
+You Don't Know Jack - Television (1997):x98\dosbox.exe
+You Don't Know Jack - The Netshow (1997):x98\dosbox.exe
 You Don't Know Jack - Volume 2 (1996):x98\dosbox.exe
+You Don't Know Jack - Volume 3 (1997):x98\dosbox.exe
+You Don't Know Jack XL (1996):x98\dosbox.exe
+Young Dilbert - Hi-Tech Hijinks (1997):x98\dosbox.exe
 ZPC (1996):x98\dosbox.exe
-Zapitalism (1996):x98\dosbox.exe
-Zeek the Geek (1995):x98\dosbox.exe
+Zaark and The Night Team - The Quest for Symbols (1995):x98\dosbox.exe
+Zaark and the Night Team - The Quest for Patterns (1995):x98\dosbox.exe
 Zeitgeist (1996):x98\dosbox.exe
 Zero Divide (1996):86box\dosbox.exe
-Zombie Wars (1996):x98\dosbox.exe
+Zero Zero (1997):x98\dosbox.exe
+Zork - Grand Inquisitor (1997):x98\dosbox.exe
+Zork - Grand Inquisitor (DVD) (1997):x98\dosbox.exe
+Zork - The Undiscovered Underground (1997):x98\dosbox.exe
 Zork Nemesis - The Forbidden Lands (1996):x98\dosbox.exe
-ZuluWar (1996):x98\dosbox.exe
+ZugyA (1996):x98\dosbox.exe
+adidas Power Soccer (1997):x98\dosbox.exe
+iF-16 (1997):x98\dosbox.exe
+iF-22 (1997):x98\dosbox.exe
+iF-22 - Peacekeeping Mission - Persian Gulf (1997):x98\dosbox.exe
+iM1A2 Abrams (1997):x98\dosbox.exe

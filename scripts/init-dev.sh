@@ -204,8 +204,9 @@ GLP_ZIP="$DATA_DIR/eXoDOS_GLP/eXoDOS/Content/eXoDOS_GLP_Metadata.zip"
 SLP_ZIP="$DATA_DIR/eXoDOS_SLP/eXoDOS/Content/eXoDOS_SLP_Metadata.zip"
 PLP_ZIP="$DATA_DIR/eXoDOS_PLP/eXoDOS/Content/eXoDOS_PLP_Metadata.zip"
 WIN3X_ZIP="$DATA_DIR/eXoWin3x/eXoWin3x/Content/XOWin3xMetadata.zip"
-WIN9X_ZIP="$DATA_DIR/eXoWin9x/eXoWin9x/Content/XOWin9xMetadata.zip"
-WIN9X_CONFIGS_ZIP="$DATA_DIR/eXoWin9x/eXoWin9x/Content/!Win9Xmetadata.zip"
+WIN9X_ZIP="$DATA_DIR/eXoWin9x/95-97/Content/XOWin9xMetadata.zip"
+WIN9X_CONFIGS_ZIP="$DATA_DIR/eXoWin9x/95-97/Content/!Win9Xmetadata.zip"
+WIN9X_INDEX="$DATA_DIR/eXoWin9x/win9x.txt"
 SCUMMVM_ZIP="$DATA_DIR/eXoScummVM/eXoScummVM/Content/XOScummVMMetadata.zip"
 SCUMMVM_UTIL_ZIP="$DATA_DIR/eXoScummVM/eXoScummVM/eXo/util/utilSVM.zip"
 IIGS_ZIP="$DATA_DIR/eXoAppleIIGS/eXoAppleIIGS/Content/XOAppleIIGSMetadata.zip"
@@ -266,20 +267,28 @@ if [[ "$WANT_WIN9X" -eq 1 ]]; then
   # !Win9Xmetadata.zip carries the per-game launch confs/bats that
   # gen_win9x_assets.py strips into the bundled Win9x_configs.zip.
   if ! validate_zip "$WIN9X_ZIP"; then
-    echo "Downloading XOWin9xMetadata.zip (~4.6 GB)..."
+    echo "Downloading XOWin9xMetadata.zip (~9.8 GB)..."
     download_torrent_file "$REPO_ROOT/torrents/eXoWin9x.torrent" \
-      "$(torrent_file_index "$REPO_ROOT/torrents/eXoWin9x.torrent" "XOWin9xMetadata.zip" 7)" \
+      "$(torrent_file_index "$REPO_ROOT/torrents/eXoWin9x.torrent" "XOWin9xMetadata.zip" 1)" \
       "$DATA_DIR/eXoWin9x" "$WIN9X_ZIP"
   else
     echo "XOWin9xMetadata.zip already present, skipping."
   fi
   if ! validate_zip "$WIN9X_CONFIGS_ZIP"; then
-    echo "Downloading !Win9Xmetadata.zip (~8.4 GB)..."
+    echo "Downloading !Win9Xmetadata.zip (~8.0 GB)..."
     download_torrent_file "$REPO_ROOT/torrents/eXoWin9x.torrent" \
-      "$(torrent_file_index "$REPO_ROOT/torrents/eXoWin9x.torrent" '!Win9Xmetadata.zip' 1)" \
+      "$(torrent_file_index "$REPO_ROOT/torrents/eXoWin9x.torrent" '!Win9Xmetadata.zip' 4)" \
       "$DATA_DIR/eXoWin9x" "$WIN9X_CONFIGS_ZIP"
   else
     echo "!Win9Xmetadata.zip already present, skipping."
+  fi
+  # eXo's launcher index (game -> emulator) sits inside the 2.9 GB util zip;
+  # only that one entry is read out of the torrent.
+  if [[ ! -s "$WIN9X_INDEX" ]]; then
+    echo "Fetching win9x.txt out of utilWin9x.zip..."
+    ( cd "$REPO_ROOT/src-tauri" && cargo run --quiet --example extract_entries -- \
+        "$REPO_ROOT/torrents/eXoWin9x.torrent" "$DATA_DIR/eXoWin9x/index-probe" "eXo/util/utilWin9x.zip" \
+        "$DATA_DIR/eXoWin9x/util" ".txt" && cp "$DATA_DIR/eXoWin9x/util/win9x.txt" "$WIN9X_INDEX" )
   fi
   if [[ ! -s "$REPO_ROOT/metadata/Win9x.xml.gz" || "$FORCE" -eq 1 ]]; then
     echo "Regenerating bundled eXoWin9x metadata (gen_win9x_assets.py)..."

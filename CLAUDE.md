@@ -1332,10 +1332,54 @@ so this follows the existing all-collections-enabled model.
 
 ### 16. eXoWin9x boots a real Windows - VHDs, DOSBox-X and 86Box
 
-662 Windows 95/98 games (Vol. 1: 1994-1996), 282 GB torrent, infohash
-`dd8a867f62a6c9cc939d51c742143de2ac98c9f2`. Unlike every other pack these
-games boot an actual Windows 9x inside an emulator; DOSBox Staging cannot do
-that, so this collection has its own launch pipeline (`commands/win9x.rs`).
+1,443 Windows 95/98 games (Vol. 2: 1995-1997), 649 GB torrent (internal name
+`95-97`, 32 MiB pieces), infohash `89b72eb60328f4c5987c49d4a6a08eb6f9dc7eba`.
+Unlike every other pack these games boot an actual Windows 9x inside an
+emulator; DOSBox Staging cannot do that, so this collection has its own launch
+pipeline (`commands/win9x.rs`).
+
+**The 1995-1997 pack REPLACED the 1994-1996 one under the same id** (retired
+infohash `dd8a867f...`, kept in `RETIRED_INFOHASHES` in `setup.rs` so a
+restored session entry is evicted). Both would have meant two cards, two
+poster packs and two support trees for one collection. What changed, and what
+the sections below still describe in their 1994-1996 form:
+
+- **Launch files moved to a generic launcher.** The per-game bat is a template;
+  the emulator comes from `util/win9x.txt` (`<game>:<launcher>.bat`, 1,393 x98,
+  45 86Box, 4 86BoxME, 1 86BoxP2), which `gen_win9x_assets.py` turns into
+  `dosbox9x.txt` (`--index`; init-dev reads it out of `utilWin9x.zip`). `Play.conf`
+  is capitalised and every DOSBox-X conf now mounts G: =
+  `emulators/dosbox/netboot` and runs `regedit G:\COMPNAME.REG` + `CALL
+  G:\NET.BAT`. eXo's launcher writes both for every single-copy start;
+  `write_solo_netboot` does the same (name `EXO-xxxxxx`, stable per install, no
+  network). The `fluid.soundfont = .\emulators\dosbox\SoundCanvas.sf2` every
+  conf sets comes with the support files, so Standard MIDI needs no wiring.
+- **Network games share the stable x98.** eXo runs the games with a
+  `Network.ps1` on a nightly (`x98_26`, ethnet); Exodium does not ship it and
+  does not offer remote multiplayer for now. `win9x_multiplayer_info` keys on
+  `W98-C-Net` in the conf, which no longer occurs, so no prompt appears. The
+  `.ps1` files are not bundled.
+- **Support files** (`WIN9X_SUPPORT`) also take `emulators/dosbox/netboot/`
+  (the resolution `.reg` files 900+ confs import) and `SoundCanvas.sf2`; the
+  latter is the readiness marker (`win9x_support_ready`), so an install from the
+  old pack fetches the new files as a unit.
+- **Confs are the launch authority, so they refresh.** `extract_bundled_configs`
+  stamps its lock with the zip's size; only eXoWin9x re-extracts, and then
+  overwrites (an old `W98-C-Net` conf names a parent VHD that no longer ships).
+  Other collections keep "lay down only what is missing". The bundled confs lose
+  their `#` lines (88% of a DOSBox-X conf): 6.1 MB instead of 38.
+- **Host tokens resolve their case** (`host_token`): the confs spell one parent
+  `Win98jap`, `win98jap` and `win98Jap`. The old five-name symlink list is gone.
+- **Catalogue refresh drops stale rows.** `refresh_catalog` used to keep rows the
+  catalogue no longer has, with torrent indices that point at other files in a
+  rebuilt torrent (168 games left the pack, Win16 titles moved to eXoWin3x). It
+  now deletes untouched ones and nulls the indices of those with user state.
+- **Old installs are untested beyond the first step**: 496 titles exist in both
+  packs but only 15 with the same size, and an old game VHD has not been started
+  with the new `Play.conf`. Reset (§5) is the way out for a game that does not.
+- Verified 2026-11-28 on macOS: Connect4 (1995) boots Windows 98 off the new
+  conf (FluidSynth opens the pack's soundfont, child and game VHD written). The
+  86Box, Windows and Linux paths of the new pack were not run.
 
 **Layout differs from Win3x in two load-bearing ways:**
 

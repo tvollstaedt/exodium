@@ -590,6 +590,19 @@ fn main() {
         .unwrap();
     println!("Theme-track hints: {} games", music_hints);
 
+    // eXoWin3x v2.0 ships Jump Start Preschool under the name "Pre-K"
+    // (exoscoriae/eXoWin3x#297, fixed upstream only for a later release).
+    // Name the game that actually launches until the torrent changes.
+    let corrected = conn
+        .execute(
+            "UPDATE games SET title = 'JumpStart Preschool',
+                 description = 'Note: eXo labels this game \"Jump Start Pre-K\", but the eXoWin3x v2.0 archive contains Jump Start Preschool (eXoWin3x issue 297). ' || COALESCE(description, '')
+             WHERE torrent_source = 'eXoWin3x' AND shortcode = 'JSPreK' AND title = 'JumpStart Pre-K'",
+            [],
+        )
+        .unwrap();
+    println!("Content corrections applied: {}", corrected);
+
     // One launcher, one row. eXoWin3x catalogues both Castle of the Winds games
     // against the same bat file (they ship as a single install), and two rows
     // sharing an application_path break refresh_catalog's matching key - it
