@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Settings > Storage counted every file in the games folder as Exodium's,
+  so a folder shared with other programs (`~/Games` holding another
+  launcher's games beside `eXoDOS/`) showed their size as "used by
+  Exodium". Only Exodium's own folders count now; the rest shows as other
+  files on the disk.
+
 ## 0.16.1 - 2026-11-11
 
 ### Fixed
