@@ -12,6 +12,8 @@ pub(crate) mod storage;
 pub(crate) mod lp_overlay;
 pub(crate) mod content_packs;
 mod games;
+#[cfg(test)]
+mod path_sweep;
 mod playlists;
 pub(crate) mod kids;
 pub(crate) mod playlist_io;
