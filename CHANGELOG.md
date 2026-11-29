@@ -4,10 +4,9 @@
 
 ### Added
 
-- eXoWin9x: the 1995-1997 volume replaces the 1994-1996 one. 1,443 games,
-  947 of them new, with new box art (Settings → Content Packs). eXo moved
-  the Win16 titles to eXoWin3x, so 168 games of the old volume are gone
-  from the collection. (#67)
+- eXoWin9x: the 1995-1997 volume replaces the 1994-1996 one, with new box
+  art (Settings → Content Packs). eXo moved the Win16 titles to eXoWin3x,
+  so part of the old volume is no longer in the collection. (#67)
 - The macOS app is signed with an Apple Developer ID and notarized by
   Apple. It opens without the "damaged" warning and without the `xattr`
   step.

@@ -49,7 +49,7 @@ eXoDOS ships with a Windows-only LaunchBox frontend and requires downloading the
 
 ### Available now
 - ✅ Browse the eXoDOS catalogue alongside the German, Spanish, and Polish language packs
-- ✅ The Windows collections as well: eXoWin3x runs under DOSBox Staging, eXoWin9x (the 1995-1997 volume, 1,443 games) boots a real Windows 95/98
+- ✅ The Windows collections as well: eXoWin3x runs under DOSBox Staging, eXoWin9x (the 1995-1997 volume) boots a real Windows 95/98
 - ✅ eXoScummVM too - each game runs on the ScummVM build eXo pinned it to, fetched for you, with a picker for edition, sound hardware, and subtitles
 - ✅ eXoAppleIIGS - eXo's own emulators on Windows, GSplus on macOS and Linux, with eXo's reference cards and the GS+ and Buyer's Guide magazines in the Reading Room
 - ✅ Stream individual games on demand - no full collection download required
