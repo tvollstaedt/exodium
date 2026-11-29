@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.17.0 - unreleased
+
+### Added
+
+- eXoWin9x: the 1995-1997 volume replaces the 1994-1996 one. 1,443 games,
+  947 of them new, with new box art (Settings → Content Packs). eXo moved
+  the Win16 titles to eXoWin3x, so 168 games of the old volume are gone
+  from the collection. (#67)
+- The macOS app is signed with an Apple Developer ID and notarized by
+  Apple. It opens without the "damaged" warning and without the `xattr`
+  step.
+
+### Changed
+
+- Updating an existing eXoWin9x library: the catalogue refreshes on the
+  first start. A game eXo removed stays in your library if you installed or
+  played it and keeps working, but can no longer be downloaded; every other
+  removed game disappears. The Windows 9x system files download once more
+  with your next Windows 9x game, and the game configurations are replaced
+  by the ones of the new volume. If an old game does not start, use Reset
+  in its details to unpack it again.
+- Windows 9x games share one DOSBox-X. Playing over the network against
+  other people is not offered in this volume yet.
+- Browse: loading more games, or a finished download, no longer rebuilds
+  every card on screen, so scrolling a long list stays smooth. (#24)
+
+### Fixed
+
+- eXoWin3x: "JumpStart Pre-K" starts JumpStart Preschool, because eXo's
+  archive carries the wrong game under that name. The game's description
+  now says so. (#62)
+
 ## 0.16.1 - 2026-11-11
 
 ### Fixed

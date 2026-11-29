@@ -1,6 +1,6 @@
 {
   "name": "exodium",
-  "version": "0.16.1",
+  "version": "0.17.0",
   "description": "Cross-platform launcher for the eXoDOS collections",
   "type": "module",
   "scripts": {

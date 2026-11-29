@@ -49,7 +49,7 @@ eXoDOS ships with a Windows-only LaunchBox frontend and requires downloading the
 
 ### Available now
 - ✅ Browse the eXoDOS catalogue alongside the German, Spanish, and Polish language packs
-- ✅ The Windows collections as well: eXoWin3x runs under DOSBox Staging, eXoWin9x boots a real Windows 95/98
+- ✅ The Windows collections as well: eXoWin3x runs under DOSBox Staging, eXoWin9x (the 1995-1997 volume, 1,443 games) boots a real Windows 95/98
 - ✅ eXoScummVM too - each game runs on the ScummVM build eXo pinned it to, fetched for you, with a picker for edition, sound hardware, and subtitles
 - ✅ eXoAppleIIGS - eXo's own emulators on Windows, GSplus on macOS and Linux, with eXo's reference cards and the GS+ and Buyer's Guide magazines in the Reading Room
 - ✅ Stream individual games on demand - no full collection download required
@@ -66,11 +66,12 @@ eXoDOS ships with a Windows-only LaunchBox frontend and requires downloading the
 - ✅ Select many games at once - Cmd/Ctrl- or Shift-click, drag a frame, or Select all - and add them to a playlist, download or favorite them together
 - ✅ Import a list of games as a playlist (a text file with one title per line, or a CSV with `title`, `collection`, `year`), export one the same way, and download a whole playlist in one go
 
-> **Compatibility note:** DOS and Windows 3.x games run under the bundled DOSBox Staging, ScummVM games under the pinned ScummVM build Exodium fetches for them. A handful are tuned for DOSBox-ECE specials such as 3dfx Voodoo settings or the GunStick light gun and may look or behave slightly differently than under the original Windows eXoDOS setup. Windows 9x games need DOSBox-X or 86Box, which Exodium fetches with your first Windows 9x download. Apple IIGS games run under GSplus on macOS and Linux, including the ones eXo runs with MAME or GSport on Windows - those are marked in the game's panel until they have been tested.
+> **Compatibility note:** DOS and Windows 3.x games run under the bundled DOSBox Staging, ScummVM games under the pinned ScummVM build Exodium fetches for them. A handful are tuned for DOSBox-ECE specials such as 3dfx Voodoo settings or the GunStick light gun and may look or behave slightly differently than under the original Windows eXoDOS setup. Windows 9x games need DOSBox-X or 86Box, which Exodium fetches with your first Windows 9x download; playing them against other people over the network is not offered yet. Apple IIGS games run under GSplus on macOS and Linux, including the ones eXo runs with MAME or GSport on Windows - those are marked in the game's panel until they have been tested.
 
 ### Planned
 - 🔲 A history of what has been fetched
-- 🔲 Support for other eXo collections - eXoDREAMM, eXoIF, and future releases
+- 🔲 Support for other eXo collections - eXoDREAMM, eXoIF, eXoDemoScene, and future releases (a weekly check notices when eXo publishes or rebuilds a torrent)
+- 🔲 Remote multiplayer for Windows 9x games
 
 ---
 
@@ -102,13 +103,13 @@ Download the binary for your platform from the [latest release](https://github.c
 
 ### macOS
 
-Because Exodium is not yet signed with an Apple Developer ID, macOS Gatekeeper will block it on first launch with "Exodium is damaged and cannot be opened". To bypass this, run the following once after dragging the app to Applications:
+The `.dmg` of v0.17.0 and later is signed with an Apple Developer ID and notarized by Apple: open it, drag Exodium to Applications, and start it. Apple Silicon only.
+
+Earlier releases were not signed, and macOS blocked them on first launch with "Exodium is damaged and cannot be opened". If you still run one of those, remove the quarantine attribute once:
 
 ```bash
 xattr -cr /Applications/Exodium.app
 ```
-
-This removes the quarantine attribute that macOS adds to downloaded files. The app is otherwise unmodified - the binary itself is built and distributed directly from this repo's CI pipeline.
 
 ### Linux
 
@@ -199,6 +200,18 @@ pnpm run init-dev --all-packs
 | `pnpm run get-dosbox` | Download DOSBox Staging binary only |
 | `pnpm test` | Run frontend tests (Vitest) |
 | `pnpm run test:all` | Frontend + Rust tests |
+| `scripts/sign-macos.sh` | macOS only: build, sign with the Developer ID certificate, notarize and staple the DMG (needs the certificate and a `notarytool` keychain profile, see the script header) |
+| `python3 scripts/torrent_watch.py` | Compare the torrents retro-exo.com publishes with the bundled ones (also run weekly by a workflow, which opens an issue on a change) |
+
+### Archive tools
+
+Two examples read inside a torrent without downloading it (`cargo run --example <name> -- <args>`, usage in each file's header): `archive_listings` writes the file list of every game archive, `extract_entries` pulls chosen files (configs, launchers, covers) out of one large archive. The listings feed `path_sweep`, an ignored test that builds every game's folder tree and checks the patched DOSBox configs for path problems:
+
+```bash
+EXODIUM_LISTINGS=<dir with the .jsonl files> cargo test --manifest-path src-tauri/Cargo.toml path_sweep -- --ignored --nocapture
+```
+
+Run it on Linux, or with `TMPDIR` on a case-sensitive volume: the case checks mean nothing on a case-insensitive filesystem.
 
 ### Regenerating the game database
 
@@ -231,7 +244,10 @@ exodium/
 ├── metadata/               Bundled XML sources + pre-built DB (.gz)
 ├── scripts/
 │   ├── init-dev.sh         First-time dev setup
-│   └── gen_thumbnails.py   Resize + rename box art from XODOSMetadata.zip
+│   ├── gen_thumbnails.py   Resize + rename box art from XODOSMetadata.zip
+│   ├── gen_*_assets.py     Rebuild the bundled catalogue files of one collection
+│   ├── sign-macos.sh       Sign + notarize the macOS app (maintainer's Mac)
+│   └── torrent_watch.py    Notice new or rebuilt eXo torrents
 ├── manifest.json           Update-check manifest (torrent infohashes + thumbnail pack info)
 ├── thumbnails/eXoDOS/      Shortcode-keyed game thumbnails (gitignored, generated by init-dev)
 └── torrents/               .torrent files for every collection
@@ -243,7 +259,7 @@ exodium/
 
 Found a bug or have a question? Open an [issue](https://github.com/tvollstaedt/exodium/issues) - include `exodium.log` from the app's log folder (Settings → Open log folder) for download or launch problems.
 
-If Exodium is useful to you, consider donating via [GitHub Sponsors](https://github.com/sponsors/tvollstaedt) or [Ko-fi](https://ko-fi.com/tvollstaedt). Donations go toward OS code-signing certificates (Apple Developer ID, Windows signing) so the install warnings on macOS and Windows can go away.
+If Exodium is useful to you, consider donating via [GitHub Sponsors](https://github.com/sponsors/tvollstaedt) or [Ko-fi](https://ko-fi.com/tvollstaedt). Donations go toward code-signing certificates. The macOS app is signed and notarized; the Windows certificate is what is still missing for the SmartScreen warning to go away.
 
 ---
 

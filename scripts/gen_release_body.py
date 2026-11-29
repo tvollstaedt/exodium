@@ -19,7 +19,7 @@ from pathlib import Path
 PRIMARY = [
     # (glob, platform label, extra note)
     ("*-setup.exe", "**Windows**", "Installer; auto-updates from here on"),
-    ("*.dmg", "**macOS** (Apple Silicon)", "See unsigned-app note below"),
+    ("*.dmg", "**macOS** (Apple Silicon)", "Signed and notarized; auto-updates"),
     ("*.AppImage", "**Linux** (any distro)", "`chmod +x` then run; auto-updates"),
 ]
 
@@ -70,7 +70,7 @@ def main() -> int:
             "",
             "### macOS: \"Exodium is damaged\" on first launch",
             "",
-            "The app isn't signed with an Apple Developer ID yet, so Gatekeeper blocks it. Run this once after dragging it to Applications:",
+            "Only releases before v0.17.0 were unsigned. If you still run one, remove the quarantine attribute once after dragging it to Applications:",
             "",
             "```",
             "xattr -cr /Applications/Exodium.app",
@@ -80,7 +80,7 @@ def main() -> int:
             # newlines become visible <br> breaks. Keep each paragraph on ONE
             # line, and end the body exactly at "---" with no trailing blank
             # (generate_release_notes appends "Full Changelog" right after).
-            "The macOS and Windows warnings exist because Exodium isn't code-signed yet - certificates cost real money. Donating via [GitHub Sponsors](https://github.com/sponsors/tvollstaedt) or [Ko-fi](https://ko-fi.com/tvollstaedt) helps fund them.",
+            "The Windows installer isn't code-signed yet, so SmartScreen warns - the certificate costs real money. Donating via [GitHub Sponsors](https://github.com/sponsors/tvollstaedt) or [Ko-fi](https://ko-fi.com/tvollstaedt) helps fund them.",
             "",
             "---",
         ]
