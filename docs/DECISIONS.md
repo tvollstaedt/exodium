@@ -629,3 +629,9 @@
 - Why: the certificate was created 2026-11-29; the README still tells users to run `xattr -cr`.
 - Gotcha: the local build disables updater artifacts (their minisign key is a CI secret); the signed app started and migrated a copy of the real database (v17 to v18) under the hardened runtime, but no game was launched from it, so downloaded ad-hoc emulators under it are unverified.
 
+## 2026-11-29 - CI signs the macOS app with its own Developer ID certificate
+- Decision: a second Developer ID Application certificate, created from a CSR whose key never entered a keychain, is stored as a base64 p12 in the repo secrets next to the notarization Apple ID, app-specific password and team ID; `build.yml` exports them to Tauri only when present. `scripts/sign-macos.sh` stays as the fallback and for local test builds.
+- Rejected: exporting the maintainer's keychain identity (the export takes every identity in the keychain and raises one prompt per key); the App Store Connect API key for notarization (an app-specific password already existed).
+- Why: signing by hand per release is a step to forget, and the updater tarball would otherwise stay unsigned.
+- Gotcha: OpenSSL 3 writes a p12 macOS refuses ("MAC verification failed"); the legacy PBE-SHA1-3DES/sha1 flags fix it. Not yet run on CI.
+

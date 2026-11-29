@@ -110,6 +110,32 @@ jobs:
       - name: Install frontend dependencies
         run: pnpm install
 
+      # Developer ID signing and notarization (macOS only). Tauri imports the
+      # certificate into a temporary keychain, signs the app and the bundled
+      # DOSBox Staging with the hardened runtime, notarizes the app with the
+      # Apple ID and an app-specific password, and staples it before the DMG
+      # and the updater tarball are made. The variables are exported only when
+      # the secrets exist: Tauri reads a set-but-empty certificate as an error,
+      # and PRs from forks have none.
+      - name: Enable macOS signing and notarization
+        if: matrix.platform == 'macos'
+        shell: bash
+        env:
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          if [[ -z "$APPLE_CERTIFICATE" ]]; then
+            echo "No Apple signing secrets: the macOS build stays unsigned."
+            exit 0
+          fi
+          for name in APPLE_CERTIFICATE APPLE_CERTIFICATE_PASSWORD APPLE_SIGNING_IDENTITY APPLE_ID APPLE_PASSWORD APPLE_TEAM_ID; do
+            echo "$name=${!name}" >> "$GITHUB_ENV"
+          done
+
       - name: Build Tauri app
         run: pnpm tauri build
         env:
