@@ -87,7 +87,8 @@ fn copy_catalog_tables(tx: &rusqlite::Transaction, tables: &[&str]) -> DbResult<
 /// Refresh catalog columns from a newer bundled DB, user state preserved.
 /// Rows match on `application_path` (title+language when empty) and are
 /// updated in place, so `games.id` and `game_config` stay valid; new rows
-/// are inserted, vanished ones kept. Returns (updated, inserted).
+/// are inserted, vanished ones deleted when untouched and otherwise kept without
+/// torrent indices. Returns (updated, inserted).
 pub fn refresh_catalog(conn: &mut Connection, bundled_db: &Path) -> DbResult<(usize, usize)> {
     conn.execute(
         "ATTACH DATABASE ?1 AS cat",
@@ -176,7 +177,9 @@ pub fn refresh_catalog(conn: &mut Connection, bundled_db: &Path) -> DbResult<(us
                 "DELETE FROM games AS g WHERE {STALE} \
                    AND g.in_library = 0 AND g.installed = 0 AND g.favorited = 0 \
                    AND g.last_played IS NULL \
-                   AND NOT EXISTS (SELECT 1 FROM playlist_games p WHERE p.game_id = g.id) \
+                   AND NOT EXISTS (SELECT 1 FROM playlist_games p \
+                       JOIN playlists pl ON pl.id = p.playlist_id AND pl.kind = 'user' \
+                       WHERE p.game_id = g.id) \
                    AND NOT EXISTS (SELECT 1 FROM game_config c WHERE c.game_id = g.id)"
             ),
             [],
@@ -479,7 +482,7 @@ fn migrate(conn: &Connection) -> DbResult<()> {
 
     populate_manual_paths(conn)?;
 
-    // Pack sentinel rows from older imports; refresh_catalog never deletes.
+    // Pack sentinel rows from older imports; refresh_catalog deletes untouched vanished rows itself.
     let purged = conn.execute(
         "DELETE FROM games
          WHERE sort_title LIKE '!%'
@@ -874,6 +877,11 @@ mod tests {
         let id_b = insert_game(&installed, "Beta", "eXo\\eXoDOS\\!dos\\BE\\dosbox.conf", 20, "old");
         let id_e = insert_game(&installed, "Echo", "eXo\\eXoDOS\\!dos\\EC\\dosbox.conf", 40, "old");
         installed.execute("UPDATE games SET installed = 1, in_library = 1 WHERE id = ?1", [id_b]).unwrap();
+        // A curated playlist is rebuilt from the catalogue and is no user state; a user playlist is.
+        let id_f = insert_game(&installed, "Foxtrot", "eXo\\eXoDOS\\!dos\\FO\\dosbox.conf", 50, "old");
+        installed.execute("INSERT INTO playlists (name, kind, slug) VALUES ('Mine', 'user', NULL), ('Curated', 'curated', 'curated')", []).unwrap();
+        installed.execute("INSERT INTO playlist_games (playlist_id, game_id) SELECT p.id, ?1 FROM playlists p WHERE p.name = 'Mine'", [id_f]).unwrap();
+        installed.execute("INSERT INTO playlist_games (playlist_id, game_id) SELECT p.id, ?1 FROM playlists p WHERE p.name = 'Curated'", [id_e]).unwrap();
         installed
             .execute(
                 "UPDATE games SET installed = 1, in_library = 1, favorited = 1, \
@@ -935,7 +943,11 @@ mod tests {
         let e_count: i64 = installed
             .query_row("SELECT COUNT(*) FROM games WHERE id = ?1", [id_e], |r| r.get(0))
             .unwrap();
-        assert_eq!(e_count, 0);
+        assert_eq!(e_count, 0, "a vanished row only a curated playlist held is removed");
+        let f_index: Option<i64> = installed
+            .query_row("SELECT game_torrent_index FROM games WHERE id = ?1", [id_f], |r| r.get(0))
+            .unwrap();
+        assert_eq!(f_index, None, "a vanished row in a user playlist is kept, detached");
         let (d_inst, d_lib): (i64, i64) = installed
             .query_row(
                 "SELECT installed, in_library FROM games WHERE title = 'Delta'",
@@ -953,7 +965,7 @@ mod tests {
         let total: i64 = installed
             .query_row("SELECT COUNT(*) FROM games", [], |r| r.get(0))
             .unwrap();
-        assert_eq!(total, 3); // Alpha, Beta (stale, kept), Delta
+        assert_eq!(total, 4); // Alpha, Beta and Foxtrot (stale, kept), Delta
         let still_fav: i64 = installed
             .query_row("SELECT favorited FROM games WHERE id = ?1", [id_a], |r| r.get(0))
             .unwrap();

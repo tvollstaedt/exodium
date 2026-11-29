@@ -592,11 +592,11 @@ fn main() {
 
     // eXoWin3x v2.0 ships Jump Start Preschool under the name "Pre-K"
     // (exoscoriae/eXoWin3x#297, fixed upstream only for a later release).
-    // Name the game that actually launches until the torrent changes.
+    // Say so in the description until the torrent changes. The title stays:
+    // the cover key and the metadata pack's gallery both follow it.
     let corrected = conn
         .execute(
-            "UPDATE games SET title = 'JumpStart Preschool',
-                 description = 'Note: eXo labels this game \"Jump Start Pre-K\", but the eXoWin3x v2.0 archive contains Jump Start Preschool (eXoWin3x issue 297). ' || COALESCE(description, '')
+            "UPDATE games SET description = 'Note: this entry launches Jump Start Preschool, not Jump Start Pre-K - the eXoWin3x v2.0 archive carries the wrong game under this name (eXoWin3x issue 297). ' || COALESCE(description, '')
              WHERE torrent_source = 'eXoWin3x' AND shortcode = 'JSPreK' AND title = 'JumpStart Pre-K'",
             [],
         )

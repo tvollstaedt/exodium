@@ -1,4 +1,4 @@
-import { createSignal, type Accessor } from "solid-js";
+import { createSignal, untrack, type Accessor } from "solid-js";
 import type { Game } from "../api/tauri";
 
 export interface Section {
@@ -35,7 +35,7 @@ export function createSectionGrouper() {
         const [get, set] = createSignal<Game[]>(group.games);
         entry = { section: { label: group.label, index, games: get }, set: (v) => set(() => v) };
       } else {
-        const current = entry.section.games();
+        const current = untrack(entry.section.games);
         if (current.length !== group.games.length || current.some((g, i) => g !== group.games[i])) {
           entry.set(group.games);
         }

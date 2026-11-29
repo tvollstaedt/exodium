@@ -71,5 +71,7 @@ fi
 
 echo "== Gatekeeper"
 spctl --assess --type execute --verbose=2 "$APP"
-spctl --assess --type open --context context:primary-signature --verbose=2 "$DMG" || true
+if [[ "$NOTARIZE" -eq 1 ]]; then
+  spctl --assess --type open --context context:primary-signature --verbose=2 "$DMG"
+fi
 echo "done: $DMG"

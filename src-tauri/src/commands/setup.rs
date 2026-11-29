@@ -472,7 +472,8 @@ pub async fn init_download_manager(
     Ok(count > 0)
 }
 
-/// Does the lock say this zip is already laid down? Only eXoWin9x refreshes:
+/// Does the lock say this zip is already laid down? The stamp is the zip's
+/// SHA-256. Only eXoWin9x refreshes:
 /// its confs are the launch authority and a new pack changes them (an old
 /// `W98-C-Net` conf names a parent VHD the new support files no longer
 /// ship), whereas another collection's present confs may be the user's own.
@@ -495,7 +496,12 @@ pub fn extract_bundled_configs(col: &CollectionDef, metadata_dir: Option<&PathBu
     }
     let lock = torrent_root.join(format!(".{}_configs_extracted", col.id));
     let refreshing = col.launcher == Launcher::Win9x;
-    let stamp = std::fs::metadata(&cfg_path).map(|m| m.len().to_string()).unwrap_or_default();
+    let stamp = std::fs::read(&cfg_path)
+        .map(|bytes| {
+            use sha2::{Digest, Sha256};
+            format!("{:x}", Sha256::digest(&bytes))
+        })
+        .unwrap_or_default();
     if configs_up_to_date(&lock, &stamp, refreshing) {
         return;
     }

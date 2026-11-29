@@ -16,6 +16,7 @@ A published torrent is
   updated   same file name as a bundled torrent, different infohash, or a new
             name carrying the same prefix (eXoWin9x 95-97 -> a later volume)
   new       anything else not listed in scripts/torrent_watch_seen.json
+  missing   a bundled torrent that no published page lists any more
 
 `seen` records torrents that were looked at and deliberately not integrated
 (add an entry once a "new" one has been decided on).
@@ -120,13 +121,14 @@ def main() -> int:
         bundled[describe(f.read_bytes())["infohash"]] = f.name
     seen = json.loads((REPO / "scripts/torrent_watch_seen.json").read_text())
 
-    rows, flagged = [], []
+    rows, flagged, seen_hashes = [], [], set()
     for name, url in sorted(published().items()):
         try:
             d = describe(fetch(url))
         except Exception as e:
             ERRORS.append(f"{url}: {e}")
             continue
+        seen_hashes.add(d["infohash"])
         if d["infohash"] in bundled:
             status = "bundled"
         elif seen.get(name) == d["infohash"]:
@@ -139,7 +141,13 @@ def main() -> int:
         if status in ("updated", "new"):
             flagged.append((status, name, url, d))
 
-    if ERRORS or not rows:
+    # A bundled torrent that no page lists any more (rebuilt under a new name,
+    # or a link format the scraper no longer reads) must not pass silently.
+    for infohash, name in sorted(bundled.items(), key=lambda kv: kv[1]):
+        if infohash not in seen_hashes:
+            flagged.append(("missing", name, SITE, {"infohash": infohash, "gb": 0}))
+
+    if not rows:
         print("The watch could not look:\n" + "\n".join(ERRORS or ["no torrent links found on any page"]), file=sys.stderr)
         return 2
 
@@ -155,10 +163,17 @@ def main() -> int:
             "An update needs the merge import and regenerated assets (issue #18).\n\n"
             + report
         )
+        if ERRORS:
+            report += "\nThe watch could not load:\n" + "\n".join(f"- {e}" for e in ERRORS) + "\n"
     print(report)
     if args.report:
         args.report.write_text(report)
-    return 1 if flagged else 0
+    if flagged:
+        return 1
+    if ERRORS:
+        print("The watch could not look:\n" + "\n".join(ERRORS), file=sys.stderr)
+        return 2
+    return 0
 
 
 if __name__ == "__main__":
