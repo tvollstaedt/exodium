@@ -623,3 +623,9 @@
 - Why: the 1995-1997 Win9x torrent appeared unannounced and replaced the one we bundled; nothing noticed it.
 - Gotcha: the language-pack torrents are linked from no page, so they are listed by name in `DIRECT`; the old `eXoWin9x.torrent` URL still serves the retired torrent and sits in the seen file.
 
+## 2026-11-29 - macOS releases are signed and notarized on the maintainer's Mac
+- Decision: `scripts/sign-macos.sh` builds app and DMG with the Developer ID Application identity (hardened runtime, Tauri signs the app and the bundled DOSBox Staging), notarizes the DMG through a notarytool keychain profile, staples DMG and app and checks Gatekeeper. Its output replaces the DMG CI attached to the draft release.
+- Rejected: signing in CI (the certificate and an app-specific password would have to live in GitHub secrets); Tauri's own notarization (needs the Apple ID password in the environment); signing with the Apple Development/Distribution identities already in the keychain (neither passes Gatekeeper for a download).
+- Why: the certificate was created 2026-11-29; the README still tells users to run `xattr -cr`.
+- Gotcha: the local build disables updater artifacts (their minisign key is a CI secret); the signed app started and migrated a copy of the real database (v17 to v18) under the hardened runtime, but no game was launched from it, so downloaded ad-hoc emulators under it are unverified.
+
