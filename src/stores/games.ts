@@ -1,4 +1,5 @@
 import { createSignal } from "solid-js";
+import { reuseUnchanged } from "./sections";
 import type { Game, GameList } from "../api/tauri";
 import { getGames, toggleFavorite } from "../api/tauri";
 
@@ -96,7 +97,7 @@ export async function refreshLoadedGames() {
       1, Math.max(count, PER_PAGE), searchQuery(), genreFilter(), sortBy(), collectionFilter(), false, playlistFilter(), withMusic()
     );
     if (epoch !== fetchEpoch) { return; }
-    setGames(result.games);
+    setGames((prev) => reuseUnchanged(prev, result.games));
     setTotalGames(result.total);
     setHasMore(result.games.length < result.total);
   } catch (e) {

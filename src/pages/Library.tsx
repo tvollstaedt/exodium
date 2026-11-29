@@ -45,6 +45,7 @@ import { showToast } from "../stores/toasts";
 import { openGameRequest, setOpenGameRequest, musicUnsupported, refreshMusicIndex } from "../stores/music";
 import { matchesLibraryQuery, jumpBarDisplayLabel, jumpBarIsWide } from "../util";
 import { createLibraryPoll } from "../libraryPoll";
+import { createSectionGrouper, type Section } from "../stores/sections";
 import { ReadingRoom } from "../components/ReadingRoom";
 import { ViewToggle } from "../components/ViewToggle";
 import { activeKidsPlaylist } from "../stores/kids";
@@ -68,8 +69,6 @@ function mergeShelfList(prev: Game[], fresh: Game[]): Game[] {
     return f;
   });
 }
-
-type Section = { label: string; games: Game[]; index: number };
 
 const sortOptions = [
   { value: "title", label: "Title A\u2013Z" },
@@ -219,20 +218,10 @@ export function Library(props: { onUseForKids: (playlistId: number) => void }) {
     }
   };
 
-  // Group games into labelled sections; recomputes when games() or sortBy() changes
-  const sections = createMemo<Section[]>(() => {
-    const result: Section[] = [];
-    let current: Section | null = null;
-    for (const g of games()) {
-      const key = groupKey(g);
-      if (current === null || key !== current.label) {
-        current = { label: key, games: [], index: result.length };
-        result.push(current);
-      }
-      current.games.push(g);
-    }
-    return result;
-  });
+  // Section objects stay the same while their position and label do, so an
+  // appended page adds cards instead of rebuilding every mounted one (#24).
+  const groupSections = createSectionGrouper();
+  const sections = createMemo<Section[]>(() => groupSections(games(), groupKey));
 
   // Sticky top for separators: tab bar (40px) + toolbar (60px). The collection
   // shelf scrolls away with the content, so it never joins the sticky stack.
@@ -1005,7 +994,7 @@ export function Library(props: { onUseForKids: (playlistId: number) => void }) {
                     </div>
                   </Show>
                   <div class="game-grid game-section">
-                    <For each={section.games}>
+                    <For each={section.games()}>
                       {(game) => (
                         <GameCard
                           game={game}
