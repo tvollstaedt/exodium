@@ -635,3 +635,9 @@
 - Why: signing by hand per release is a step to forget, and the updater tarball would otherwise stay unsigned.
 - Gotcha: OpenSSL 3 writes a p12 macOS refuses ("MAC verification failed"); the legacy PBE-SHA1-3DES/sha1 flags fix it. Not yet run on CI.
 
+## 2026-11-29 - The signed DOSBox Staging carries the allow-jit entitlement
+- Decision: `src-tauri/Entitlements.plist` holds `com.apple.security.cs.allow-jit` and is set as `bundle.macOS.entitlements`, so Tauri signs the app and the sidecar with it; `scripts/sign-macos.sh` refuses to notarize unless the sidecar has it and starts with `core=dynamic`.
+- Rejected: no hardened runtime on the sidecar (notarization demands it for every executable); `allow-unsigned-executable-memory` (broader, and `allow-jit` alone was measured to be enough).
+- Why: with the runtime and no entitlement the dynamic core cannot map its code cache. Measured on the first signed build: `core=dynamic` aborts at start, `core=auto` (nearly every eXoDOS conf) when the game enters protected mode (DOOM), both with `DYNCACHE: Failed memory-mapping cache memory because: Invalid argument`.
+- Gotcha: notarization and `spctl` accept the broken build, so a Gatekeeper check does not cover this; read the sidecar's entitlements (`codesign -d --entitlements -`) on a CI-built DMG too.
+

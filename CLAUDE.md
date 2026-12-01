@@ -479,6 +479,8 @@ DOSBox Staging ships as a Tauri `externalBin` in `src-tauri/binaries/`. Platform
 
 Variant distribution: ~63% classic `dosbox`, ~27% ECE4230, ~9% Staging - all handled by DOSBox Staging.
 
+**The signed macOS sidecar needs `com.apple.security.cs.allow-jit`** (`src-tauri/Entitlements.plist`): without it the hardened runtime denies the dynamic core its code cache and Staging aborts as soon as a `core=auto` game enters protected mode, while notarization and `spctl` still pass.
+
 **Shaders are TWO staged dirs, and the second one is silent when it is
 missing.** `shaders/` carries the fallback Staging aborts without ("Error
 setting fallback shaders"); `shader-presets/` carries the variants `crt-auto`

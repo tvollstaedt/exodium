@@ -56,6 +56,9 @@
     "externalBin": [
       "binaries/dosbox-staging"
     ],
+    "macOS": {
+      "entitlements": "Entitlements.plist"
+    },
     "resources": {
       "../metadata": "metadata",
       "../torrents": "torrents",

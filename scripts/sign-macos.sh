@@ -60,6 +60,20 @@ details="$(codesign -dv --verbose=2 "$APP" 2>&1)"
 grep -E "Authority=Developer ID Application|TeamIdentifier|flags=" <<<"$details"
 grep -q "flags=.*runtime" <<<"$details" || { echo "hardened runtime is not set"; exit 1; }
 
+# Without allow-jit the hardened runtime refuses the dynamic core its code
+# cache and DOSBox aborts mid-game; neither notarization nor spctl notices.
+echo "== DOSBox JIT"
+SIDECAR="$PWD/$APP/Contents/MacOS/dosbox-staging"
+entitlements="$(codesign -d --entitlements - --xml "$SIDECAR" 2>/dev/null)"
+grep -q "com.apple.security.cs.allow-jit" <<<"$entitlements" \
+  || { echo "dosbox-staging lacks the allow-jit entitlement"; exit 1; }
+PROBE="$(mktemp -d)"
+( cd "$PROBE" && SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy "$SIDECAR" \
+    --noprimaryconf --nolocalconf --set core=dynamic --set output=texture -c exit >log 2>&1 ) \
+  || { tail -3 "$PROBE/log"; echo "dosbox-staging does not start with core=dynamic"; exit 1; }
+rm -rf "$PROBE"
+echo "core=dynamic starts"
+
 if [[ "$NOTARIZE" -eq 1 ]]; then
   echo "== notarize $(basename "$DMG")"
   codesign --force --timestamp --sign "$IDENTITY" "$DMG"
