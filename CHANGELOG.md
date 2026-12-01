@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.17.0 - unreleased
+## 0.17.0 - 2026-12-01
 
 ### Added
 
@@ -16,10 +16,11 @@
 - Updating an existing eXoWin9x library: the catalogue refreshes on the
   first start. A game eXo removed stays in your library if you installed or
   played it and keeps working, but can no longer be downloaded; every other
-  removed game disappears. The Windows 9x system files download once more
-  with your next Windows 9x game, and the game configurations are replaced
-  by the ones of the new volume. If an old game does not start, use Reset
-  in its details to unpack it again.
+  removed game disappears. The Windows 9x system files download once more,
+  with your next Windows 9x download or when you press Play on a game you
+  already have, and the game configurations are replaced by the ones of the
+  new volume. If an old game does not start, use Reset in its details to
+  unpack it again.
 - Windows 9x games share one DOSBox-X. Playing over the network against
   other people is not offered in this volume yet.
 - Browse: loading more games, or a finished download, no longer rebuilds
