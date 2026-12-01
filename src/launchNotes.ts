@@ -427,12 +427,18 @@ export function launchNote(ctx: NoteContext): PanelNote | null {
   if (support?.phase === "downloading") {
     return supportProgressNote(support, "Windows 9x", ctx.isWindows ? "OS images + emulators" : "OS images");
   }
-  if (support?.phase === "missing" && !ctx.installed && !ctx.downloading) {
-    return {
-      key: "win9x-support-size",
-      text: "Downloading this game also fetches the shared Windows 9x support files"
-        + `${oneTime(support.total_bytes)} - every Windows 9x game uses them.`,
-    };
+  if (support?.phase === "missing" && !ctx.downloading) {
+    return ctx.installed
+      ? {
+        key: "win9x-support-missing",
+        text: "The Windows 9x support files are not on disk yet. Play fetches them first"
+          + `${oneTime(support.total_bytes)}.`,
+      }
+      : {
+        key: "win9x-support-size",
+        text: "Downloading this game also fetches the shared Windows 9x support files"
+          + `${oneTime(support.total_bytes)} - every Windows 9x game uses them.`,
+      };
   }
   if (ctx.printingUnavailable) {
     return {

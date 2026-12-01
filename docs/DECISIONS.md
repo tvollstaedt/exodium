@@ -641,3 +641,7 @@
 - Why: with the runtime and no entitlement the dynamic core cannot map its code cache. Measured on the first signed build: `core=dynamic` aborts at start, `core=auto` (nearly every eXoDOS conf) when the game enters protected mode (DOOM), both with `DYNCACHE: Failed memory-mapping cache memory because: Invalid argument`.
 - Gotcha: notarization and `spctl` accept the broken build, so a Gatekeeper check does not cover this; read the sidecar's entitlements (`codesign -d --entitlements -`) on a CI-built DMG too.
 
+## 2026-12-01 - Play fetches the Windows 9x support files, as for the Apple IIGS
+- Decision: a Win9x launch whose support files are not ready queues `utilWin9x.zip` (`ensure_queued`) and asks to press Play again; offline it says to go online. The panel says "Play fetches them first" for an installed game.
+- Rejected: queueing the new zip at startup for every install that has the old one (2.9 GB without a click, also for users who no longer play Win9x games).
+- Why: an install from the 1994-1996 pack has the old zip at the same path; `rearm` finds it "present on disk", but nothing selects it, so the watcher waits forever and only downloading a NEW Win9x game ever fetched the 1995-1997 payload. Every installed game answered "re-download any Win9x game".

@@ -190,12 +190,15 @@ describe("launchNote", () => {
     const x98 = (over: Partial<NoteContext> = {}) =>
       ctx({ game: game({ torrent_source: "eXoWin9x", dosbox_variant: "x98" }), ...over });
 
-    it("announces the one-time payload before the first download only", () => {
+    it("announces the one-time payload before the first download, and Play as the remedy after", () => {
       const missing = { phase: "missing" as const, progress: 0, total_bytes: 2_500_000_000 };
       const n = launchNote(x98({ support: missing }));
       expect(n?.key).toBe("win9x-support-size");
       expect(n?.text).toContain("one-time 2.5 GB");
-      expect(key(x98({ support: missing, installed: true }))).toBe("x98-boot");
+      // Installed from the old pack: the payload is stale, Play fetches it.
+      const upgraded = launchNote(x98({ support: missing, installed: true }));
+      expect(upgraded?.key).toBe("win9x-support-missing");
+      expect(upgraded?.blocking).toBeFalsy();
       expect(key(x98({ support: missing, downloading: true }))).toBe("x98-boot");
     });
     it("multiplayer notes outrank the boot note", () => {

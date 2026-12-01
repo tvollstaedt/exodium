@@ -957,12 +957,20 @@ pub(crate) async fn launch_win9x_game(
     }
 
     if !win9x_support_ready(&torrent_root, Some(variant)) {
-        return Err(
-            "Windows 9x support files (OS images + emulators) are not installed yet. \
-             They download automatically with the first Win9x game - check the \
-             download progress, or re-download any Win9x game to restart it."
-                .to_string(),
-        );
+        // Play is the remedy, as for the Apple IIGS: an install from the
+        // 1994-1996 pack has the old util zip on disk, which nothing else
+        // would ever replace for a game that is already installed.
+        let manager = app.state::<TorrentState>().0.read().await.get(source).cloned();
+        return Err(match manager {
+            Some(mgr) => {
+                crate::support_files::ensure_queued(&crate::support_files::WIN9X_SUPPORT, &mgr).await;
+                "Downloading the Windows 9x support files (OS images + emulators) - press Play \
+                 again once they are in."
+            }
+            None => "The Windows 9x support files (OS images + emulators) are not on disk, and they \
+                     download only online. Go online in Settings → Network, then press Play again.",
+        }
+        .to_string());
     }
 
     let app_path = game
