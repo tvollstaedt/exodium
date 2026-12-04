@@ -29,6 +29,11 @@ pub(crate) fn rename_retry(from: &Path, to: &Path) -> std::io::Result<()> {
     retry(|| std::fs::rename(from, to), |_| {})
 }
 
+/// `remove_file` with the same retry policy.
+pub(crate) fn remove_file_retry(path: &Path) -> std::io::Result<()> {
+    retry(|| std::fs::remove_file(path), |_| {})
+}
+
 fn retry(
     mut op: impl FnMut() -> std::io::Result<()>,
     mut on_err: impl FnMut(&std::io::Error),

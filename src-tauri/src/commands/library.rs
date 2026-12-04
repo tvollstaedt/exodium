@@ -13,7 +13,7 @@ use crate::torrent::TorrentIndex;
 use super::collections::{collection_rel_game_dir, collection_rel_zip, COLLECTION_MAP};
 use super::games::{configured_data_dir, game_op_lock, running_game_key, running_games};
 use super::install::extract_game_zip;
-use super::user_data::{back_up_user_data, remove_tree, SaveBackup};
+use super::user_data::{back_up_user_data, remove_file_retry, remove_tree, SaveBackup};
 use super::paths::{bundled_torrent_path, game_root};
 use super::{DbState, TorrentState};
 
@@ -1609,14 +1609,30 @@ pub async fn reset_game_data(
     // Opening the archive reads its central directory, which is exactly what
     // distinguishes a real ZIP from librqbit's 0-byte placeholder or a piece
     // fragment. Without one the reset becomes wipe + download.
-    let archive_ok = std::fs::File::open(&zip)
+    let archive_opens = std::fs::File::open(&zip)
         .ok()
         .and_then(|f| zip::ZipArchive::new(f).ok())
         .is_some();
+    let mgr = if crate::commands::setup::is_offline(&db_state.0) {
+        None
+    } else {
+        torrent_state.0.read().await.get(source).cloned()
+    };
     // Nothing is wiped unless the download that replaces it can start.
-    let can_redownload = game.game_torrent_index.is_some()
-        && !crate::commands::setup::is_offline(&db_state.0)
-        && torrent_state.0.read().await.contains_key(source);
+    let can_redownload = game.game_torrent_index.is_some() && mgr.is_some();
+    // An archive whose length is not the torrent's is from a pack the
+    // catalogue no longer describes (§16): unpacking it again restores the
+    // very install that fails.
+    let stale_index = match (game.game_torrent_index, mgr.as_ref()) {
+        (Some(idx), Some(m)) if archive_opens => m
+            .index()
+            .files
+            .get(idx as usize)
+            .filter(|f| std::fs::metadata(&zip).is_ok_and(|meta| meta.len() != f.size))
+            .map(|_| idx as usize),
+        _ => None,
+    };
+    let archive_ok = archive_opens && stale_index.is_none();
     if !archive_ok && !can_redownload {
         return Err(format!(
             "The ZIP for '{title}' is not on disk and it cannot be downloaded right now, \
@@ -1652,6 +1668,15 @@ pub async fn reset_game_data(
         Some(base_id) => Some(game_op_lock(base_id).lock_owned().await),
         None => None,
     };
+
+    if let (Some(idx), Some(m)) = (stale_index, mgr.as_ref()) {
+        // Out of the session before the file goes: it may hold it open, and
+        // the download's re-add creates it again at the torrent's length.
+        if let Err(e) = m.invalidate_after_file_delete(&[idx], &[idx]).await {
+            log::warn!("Failed to reset {source} torrent state before replacing an archive: {e}");
+        }
+    }
+    let stale_zip = stale_index.map(|_| zip.clone());
 
     // Err carries whether the game directory is already gone, so the row
     // cannot stay `installed` over an empty folder.
@@ -1691,6 +1716,11 @@ pub async fn reset_game_data(
                 .map_err(|e| (format!("Failed to remove the save backup {}: {e}", save_dir.display()), true))?;
         }
         let _ = std::fs::remove_file(super::user_data::whole_dir_marker(&save_dir));
+        if let Some(stale) = stale_zip.as_deref() {
+            remove_file_retry(stale).map_err(|e| {
+                (format!("Could not remove the outdated archive {}: {e}", stale.display()), true)
+            })?;
+        }
         if !archive_ok {
             return Ok(true);
         }
