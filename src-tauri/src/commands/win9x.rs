@@ -1147,6 +1147,33 @@ fn launch_dosbox_x(
     )
 }
 
+/// Disk and image paths of a per-game 86Box cfg as a non-Windows host opens
+/// them: eXo spells some with backslashes (6 of 50 cfgs), which 86Box treats
+/// as part of the file name there, and the case is resolved like a play.conf
+/// token. Relative values are relative to the emulator dir.
+fn patch_86box_cfg(content: &str, emul_dir: &Path) -> String {
+    let mut out = String::with_capacity(content.len() + 256);
+    for line in content.lines() {
+        let path_value = line.split_once('=').and_then(|(key, value)| {
+            let (key, value) = (key.trim(), value.trim());
+            let is_path = key.ends_with("_fn") || key.ends_with("_image_path");
+            (is_path && !value.is_empty()).then_some((key, value))
+        });
+        match path_value {
+            Some((key, value)) => {
+                let path = value.replace('\\', "/");
+                let path = super::games::resolve_ignoring_case(&emul_dir.join(&path))
+                    .map(|p| p.to_string_lossy().into_owned())
+                    .unwrap_or(path);
+                out.push_str(&format!("{key} = {path}"));
+            }
+            None => out.push_str(line),
+        }
+        out.push('\n');
+    }
+    out
+}
+
 #[allow(clippy::too_many_arguments)]
 fn launch_86box(
     app: &AppHandle,
@@ -1194,7 +1221,13 @@ fn launch_86box(
     let game_cfg = find_file_ci(conf_dir, cfg_name)
         .ok_or_else(|| format!("{} not found in {}", cfg_name, conf_dir.display()))?;
     let active_cfg = emul_dir.join("play.cfg");
-    std::fs::copy(&game_cfg, &active_cfg).map_err(|e| e.to_string())?;
+    if cfg!(windows) {
+        std::fs::copy(&game_cfg, &active_cfg).map_err(|e| e.to_string())?;
+    } else {
+        let content = std::fs::read(&game_cfg).map_err(|e| e.to_string())?;
+        let patched = patch_86box_cfg(&String::from_utf8_lossy(&content), &emul_dir);
+        std::fs::write(&active_cfg, patched).map_err(|e| e.to_string())?;
+    }
 
     let (mut cmd, bin) = engine.command(exo_dir);
     cmd.current_dir(exo_dir)
@@ -1292,6 +1325,45 @@ mod tests {
         assert!(out.contains(r"C:\Windows\regedit /L:C:\Windows\SYSTEM.DAT G:\COMPNAME.REG"), "{out}");
         assert!(dir.join("emulators/dosbox/netboot/NET.BAT").is_file());
         assert!(dir.join("emulators/dosbox/netboot/COMPNAME.REG").is_file());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// Rebel Moon Rising's cfg shape: backslash separators, and an image name
+    /// in another case than the file on disk.
+    #[test]
+    fn cfg_disk_paths_open_off_windows() {
+        let dir = std::env::temp_dir().join(format!("exodium_86boxcfg_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        let emul = dir.join("emulators/86Box98");
+        let game = dir.join("eXoWin9x/1997/Rebel Moon Rising (1997)");
+        std::fs::create_dir_all(&emul).unwrap();
+        std::fs::create_dir_all(&game).unwrap();
+        std::fs::write(emul.join("W98-C.vhd"), b"x").unwrap();
+        std::fs::write(game.join("Rebel Moon Rising (1997).vhd"), b"x").unwrap();
+        std::fs::write(game.join("Rebel Moon Rising WERTA.cue"), b"x").unwrap();
+
+        let cfg = [
+            "[Hard disks]",
+            "hdd_01_fn = W98-C.vhd",
+            r"hdd_02_fn = ../../eXoWin9x\1997\Rebel Moon Rising (1997)\Rebel Moon Rising (1997).vhd",
+            "hdd_02_speed = 1997_5400rpm",
+            "",
+            "[Storage controllers]",
+            r"cdrom_01_image_path = ../../eXoWin9x\1997\Rebel Moon Rising (1997)\rebel moon rising werta.cue",
+        ]
+        .join("\r\n");
+        let out = patch_86box_cfg(&cfg, &emul);
+        let value = |key: &str| {
+            out.lines()
+                .find_map(|l| l.strip_prefix(key)?.strip_prefix(" = "))
+                .unwrap_or_else(|| panic!("{key} missing in {out}"))
+                .to_string()
+        };
+
+        for key in ["hdd_01_fn", "hdd_02_fn", "cdrom_01_image_path"] {
+            assert!(Path::new(&value(key)).is_file(), "{key}: {out}");
+        }
+        assert!(out.contains("hdd_02_speed = 1997_5400rpm\n\n[Storage controllers]\n"), "{out}");
         let _ = std::fs::remove_dir_all(&dir);
     }
 
