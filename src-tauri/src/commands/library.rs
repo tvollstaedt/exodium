@@ -1669,13 +1669,6 @@ pub async fn reset_game_data(
         None => None,
     };
 
-    if let (Some(idx), Some(m)) = (stale_index, mgr.as_ref()) {
-        // Out of the session before the file goes: it may hold it open, and
-        // the download's re-add creates it again at the torrent's length.
-        if let Err(e) = m.invalidate_after_file_delete(&[idx], &[idx]).await {
-            log::warn!("Failed to reset {source} torrent state before replacing an archive: {e}");
-        }
-    }
     let stale_zip = stale_index.map(|_| zip.clone());
 
     // Err carries whether the game directory is already gone, so the row
@@ -1748,6 +1741,14 @@ pub async fn reset_game_data(
             return Err(message);
         }
     };
+    if let (Some(idx), Some(m)) = (stale_index, mgr.as_ref()) {
+        // Only after the file is gone, as on uninstall: the re-add this
+        // triggers creates the missing file, whereas a file deleted behind a
+        // live torrent fails its first write and the torrent with it.
+        if let Err(e) = m.invalidate_after_file_delete(&[idx], &[idx]).await {
+            log::warn!("Failed to reset {source} torrent state after replacing an archive: {e}");
+        }
+    }
     {
         let conn = db_state.lock()?;
         let _ = queries::set_game_installed(&conn, id, !redownload);

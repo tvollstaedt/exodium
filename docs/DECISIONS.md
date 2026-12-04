@@ -647,7 +647,7 @@
 - Why: an install from the 1994-1996 pack has the old zip at the same path; `rearm` finds it "present on disk", but nothing selects it, so the watcher waits forever and only downloading a NEW Win9x game ever fetched the 1995-1997 payload. Every installed game answered "re-download any Win9x game".
 
 ## 2026-12-04 - Reset replaces an archive from the retired Win9x pack
-- Decision: `reset_game_data` treats an archive whose length differs from the bundled torrent's file as stale when it can download: torrent out of the session (`invalidate_after_file_delete`), zip deleted, `redownload: true`.
+- Decision: `reset_game_data` treats an archive whose length differs from the bundled torrent's file as stale when it can download: zip deleted with the game dir, THEN `invalidate_after_file_delete` (its re-add creates the missing file), `redownload: true`.
 - Rejected: marking every old-pack install for re-download at startup (GBs, and many old installs still run, e.g. Gabriel Knight); trusting the zip because it opens.
 - Why: FX Fighter Turbo from the 1994-1996 pack boots to an empty desktop under the new conf, and Reset unpacked the same old zip again. The fresh archive runs (measured on Linux, 2026-12-04).
-- Gotcha: never delete a torrent file behind a live session - librqbit's lazy open then fails the whole torrent FATAL ("error opening … read/write"), as moving the zip by hand did in that test.
+- Gotcha: a torrent file deleted behind a live session fails its first write and the whole torrent FATAL ("error opening … read/write") - also right after an invalidation, whose immediate re-add still found the file. The first v0.17.1 build had that order; measured with Blast Doors.
