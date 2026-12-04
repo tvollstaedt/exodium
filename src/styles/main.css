@@ -1598,9 +1598,16 @@ body {
   gap: 2px;
 }
 
-/* Card without thumbnail - show body at bottom of fixed-height card */
+/* Card without thumbnail - show body at bottom of fixed-height card. The art
+   wrapper is the click target and the body's anchor, so it takes the card's
+   whole box; in flow it would collapse to 0px around the absolute body. */
 .game-card:not(:has(.game-card-thumb)) {
   aspect-ratio: 3 / 4;
+}
+
+.game-card:not(:has(.game-card-thumb)) .game-card-art {
+  position: absolute;
+  inset: 0;
 }
 
 .game-card:not(:has(.game-card-thumb)) .game-card-body {
