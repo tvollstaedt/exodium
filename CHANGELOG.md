@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.17.0 - 2026-12-01
+## 0.17.1 - 2026-12-04
 
 ### Added
 
@@ -19,8 +19,8 @@
   removed game disappears. The Windows 9x system files download once more,
   with your next Windows 9x download or when you press Play on a game you
   already have, and the game configurations are replaced by the ones of the
-  new volume. If an old game does not start, use Reset in its details to
-  unpack it again.
+  new volume. If a game you installed from the old volume does not start,
+  use Reset in its details: it downloads the game again from the new one.
 - Windows 9x games share one DOSBox-X. Playing over the network against
   other people is not offered in this volume yet.
 - Browse: loading more games, or a finished download, no longer rebuilds
@@ -31,6 +31,8 @@
 - eXoWin3x: "JumpStart Pre-K" starts JumpStart Preschool, because eXo's
   archive carries the wrong game under that name. The game's description
   now says so. (#62)
+- A game with no cover art at all showed an empty card that could not be
+  clicked. It shows its title again.
 
 ## 0.16.1 - 2026-11-11
 
