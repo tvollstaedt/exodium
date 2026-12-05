@@ -68,14 +68,6 @@ def main() -> int:
             "",
             "Everything else (`.sig`, `latest.json`, `.app.tar.gz`) is auto-update plumbing, and the `Exodium-windows/-macos/-linux` files are permalink copies for the README download buttons - you don't need any of them.",
             "",
-            "### macOS: \"Exodium is damaged\" on first launch",
-            "",
-            "Only releases before v0.17.0 were unsigned. If you still run one, remove the quarantine attribute once after dragging it to Applications:",
-            "",
-            "```",
-            "xattr -cr /Applications/Exodium.app",
-            "```",
-            "",
             # NOTE: GitHub renders release bodies like comments - single
             # newlines become visible <br> breaks. Keep each paragraph on ONE
             # line, and end the body exactly at "---" with no trailing blank

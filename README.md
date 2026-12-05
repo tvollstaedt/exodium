@@ -103,13 +103,7 @@ Download the binary for your platform from the [latest release](https://github.c
 
 ### macOS
 
-The `.dmg` of v0.17.0 and later is signed with an Apple Developer ID and notarized by Apple: open it, drag Exodium to Applications, and start it. Apple Silicon only.
-
-Earlier releases were not signed, and macOS blocked them on first launch with "Exodium is damaged and cannot be opened". If you still run one of those, remove the quarantine attribute once:
-
-```bash
-xattr -cr /Applications/Exodium.app
-```
+The `.dmg` is signed with an Apple Developer ID and notarized by Apple: open it, drag Exodium to Applications, and start it. Apple Silicon only.
 
 ### Linux
 
