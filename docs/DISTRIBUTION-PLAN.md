@@ -16,9 +16,8 @@ No third-party review gate, all fed automatically by the release workflow.
 
 - [ ] **Homebrew tap** (`tvollstaedt/homebrew-exodium`): a cask wrapping the
       DMG. The official `homebrew/cask` tap has a popularity threshold the
-      project does not meet and discourages unsigned apps; an own tap has
-      neither gate. Until the app is notarized, users still see Gatekeeper's
-      "damaged app" dialog and need `--no-quarantine` - the cask should say so.
+      project does not meet; an own tap has no gate. The DMG is signed and
+      notarized since v0.17.2, so the cask needs no `--no-quarantine`.
 - [ ] **AUR `exodium-bin`**: PKGBUILD extracting the .deb (or the AppImage),
       depending on `webkit2gtk-4.1`, `gstreamer` plugins and `dosbox-staging`
       from the repos. A source PKGBUILD (`exodium`) is possible later; the AUR
@@ -55,10 +54,10 @@ on a machine, and to any future source build (AUR source package, Flatpak).
       at runtime (install prefix under `/usr`, `/opt/homebrew`, AppImage vs
       not), and hide the update prompt with a "managed by your package
       manager" note in Settings → About.
-- [ ] **Code signing.** macOS notarization and Windows Authenticode are what
-      make the Homebrew and winget channels actually pleasant; without them
-      every channel inherits the first-run warning. Tracked with the v1.0
-      release plan, not here.
+- [ ] **Windows code signing.** macOS is signed and notarized since v0.17.2;
+      Windows Authenticode is what makes the winget and Scoop channels
+      pleasant, without it every Windows channel inherits SmartScreen's
+      first-run warning. Tracked with the v1.0 release plan, not here.
 
 ## Tier 2 - Flathub (later)
 
